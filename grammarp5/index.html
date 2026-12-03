@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>قواعد اللغة العربية — الصف الخامس الابتدائي | اللوح المحاور</title>
+<meta name="description" content="كتاب قواعد اللغة العربية لـالصف الخامس الابتدائي على شكل لعبة مراحل ونجوم، مجانًا في منصة اللوح المحاور.">
+<meta name="theme-color" content="#c2410c">
+<link rel="preload" href="fonts/noto-naskh-arabic-arabic-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:Naskh;src:url(fonts/noto-naskh-arabic-arabic-500-normal.woff2) format('woff2');font-weight:400 500;font-display:swap}
+@font-face{font-family:Naskh;src:url(fonts/noto-naskh-arabic-arabic-700-normal.woff2) format('woff2');font-weight:600 900;font-display:swap}
+@font-face{font-family:Kid;src:url(fonts/andika-latin-400-normal.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Kid;src:url(fonts/andika-latin-700-normal.woff2) format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:Mushaf;src:url(fonts/scheherazade-new-arabic-400-normal.woff2) format('woff2');font-display:swap}
+:root{--a:#e5484d;--b:#3aa0e0;--soft:#fff5f5;--ink:#2b2140;--card:#fff;--ok:#2f9e44;--bad:#e03131;--gold:#fab005;--r:22px}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;min-height:100%}
+body{font-family:Naskh,Kid,Tahoma,sans-serif;color:var(--ink);background:linear-gradient(180deg,var(--soft),#fff 60%);font-size:19px;line-height:1.75;overscroll-behavior:none}
+body.big{font-size:22px}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+.en{font-family:Kid,Tahoma,sans-serif;direction:ltr;unicode-bidi:isolate}
+.hide{display:none!important}
+#app{max-width:980px;margin:0 auto;padding:0 12px 120px}
+/* الشريط العلوي */
+.top{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:8px;padding:8px 4px;background:rgba(255,255,255,.88);backdrop-filter:blur(8px);border-bottom:2px solid #0000000d;margin:0 -12px 10px;padding-inline:12px}
+.top .ib{width:46px;height:46px;border-radius:14px;background:#fff;box-shadow:0 2px 0 #0002,0 0 0 2px #0000000f inset;font-size:22px;display:grid;place-items:center}
+.top .ttl{flex:1;font-weight:800;font-size:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chip{display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:99px;background:#fff;box-shadow:0 0 0 2px #0000000f inset;font-weight:800;font-size:16px}
+.chip.st{color:#b07800}.chip.co{color:#c2410c}
+/* البطل */
+.hero{display:flex;align-items:center;gap:14px;padding:14px;border-radius:var(--r);background:linear-gradient(135deg,var(--a),var(--b));color:#fff;box-shadow:0 8px 0 #0000001f;margin:6px 0 16px;position:relative;overflow:hidden}
+.hero:after{content:'';position:absolute;inset:auto -40px -60px auto;width:180px;height:180px;border-radius:50%;background:#ffffff26}
+.av{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;font-size:42px;background:var(--bg,#fff3bf);box-shadow:0 0 0 4px #fff,0 6px 0 #0003;flex:none}
+.hero h1{margin:0;font-size:24px;line-height:1.3}
+.hero p{margin:2px 0 0;opacity:.95;font-size:16px}
+.hero .lv{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.hero .chip{background:#ffffffe6;color:var(--ink)}
+.xpbar{height:12px;border-radius:9px;background:#ffffff55;margin-top:8px;overflow:hidden}.xpbar i{display:block;height:100%;background:#fff;border-radius:9px}
+/* العوالم */
+.world{border-radius:28px;padding:16px 12px 22px;margin:0 0 20px;position:relative;overflow:hidden;background:var(--wbg);box-shadow:0 8px 0 #0000001a}
+.world .wh{display:flex;align-items:center;gap:10px;position:relative;z-index:2;background:#ffffffd9;border-radius:18px;padding:8px 12px}
+.world .wh .we{font-size:38px}
+.world .wh b{display:block;font-size:19px;line-height:1.4}
+.world .wh small{display:block;opacity:.75;font-size:15px}
+.world .ring{margin-inline-start:auto;font-weight:900;font-size:15px;background:#fff;border-radius:99px;padding:3px 10px;white-space:nowrap}
+.deco{position:absolute;font-size:34px;opacity:.55;pointer-events:none;z-index:1;animation:bob 5s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-8px) rotate(6deg)}}
+.path{position:relative;z-index:2;padding-top:10px}
+.path svg.line{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.node{position:relative;display:flex;flex-direction:column;align-items:center;width:150px;margin:6px auto 4px;text-align:center}
+.node .dot{width:86px;height:86px;border-radius:50%;display:grid;place-items:center;font-size:36px;background:#fff;box-shadow:0 7px 0 var(--nc,#c92a2a),0 0 0 6px #ffffffb3;transition:transform .15s;position:relative}
+.node:active .dot{transform:translateY(5px);box-shadow:0 2px 0 var(--nc),0 0 0 6px #ffffffb3}
+.node.done .dot{background:#fff9db}
+.node.cur .dot{animation:pulse 1.6s infinite}
+@keyframes pulse{50%{box-shadow:0 7px 0 var(--nc),0 0 0 14px #ffffff80}}
+.node .n{position:absolute;top:-6px;inset-inline-start:-6px;background:var(--nc);color:#fff;border-radius:99px;min-width:30px;height:30px;font-size:15px;font-weight:900;display:grid;place-items:center;box-shadow:0 0 0 3px #fff}
+.node .nt{margin-top:8px;font-weight:800;font-size:15px;line-height:1.35;background:#ffffffe6;border-radius:12px;padding:2px 8px;max-width:170px}
+.stars{color:#ced4da;font-size:20px;letter-spacing:1px;line-height:1}.stars .on{color:var(--gold);text-shadow:0 2px 0 #b07800}
+.node .me{position:absolute;top:-34px;font-size:34px;filter:drop-shadow(0 3px 0 #0003);animation:hop 1.2s infinite}
+@keyframes hop{50%{transform:translateY(-8px)}}
+.node.boss .dot{border-radius:26px;width:100px;height:92px;font-size:44px;background:linear-gradient(#fff3bf,#ffd43b)}
+/* الأزرار */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:58px;padding:8px 22px;border-radius:18px;font-weight:800;font-size:20px;background:var(--a);color:#fff;box-shadow:0 6px 0 #0000003b;transition:transform .1s}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 #0000003b}
+.btn.alt{background:#fff;color:var(--ink);box-shadow:0 6px 0 #0002,0 0 0 2px #0000001a inset}
+.btn.go{background:var(--ok)}
+.btn.gold{background:linear-gradient(#ffd43b,#fab005);color:#4a2c00}
+.row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:16px 0}
+/* التعلّم */
+.stagehead{display:flex;align-items:center;gap:12px;margin:4px 0 12px}
+.stagehead .em{font-size:44px}
+.stagehead h2{margin:0;font-size:23px;line-height:1.35}
+.stagehead small{opacity:.7;font-size:15px}
+.tabs{display:flex;gap:8px;margin-bottom:12px}
+.tabs button{flex:1;min-height:54px;border-radius:16px;background:#fff;font-weight:800;box-shadow:0 0 0 2px #0000001a inset}
+.tabs button[aria-pressed=true]{background:var(--b);color:#fff;box-shadow:0 5px 0 #0003}
+.card{background:var(--card);border-radius:var(--r);padding:14px 16px;margin:0 0 12px;box-shadow:0 5px 0 #0000001a,0 0 0 2px #0000000d inset;position:relative}
+.card .say{position:absolute;top:8px;inset-inline-end:8px;width:44px;height:44px;border-radius:50%;background:var(--soft);font-size:20px}
+.card.p{padding-inline-end:60px}
+.card.rule{background:linear-gradient(135deg,#fff9db,#fff);box-shadow:0 5px 0 #f0c419,0 0 0 2px #f0c41955 inset}
+.card.rule:before{content:'💡';font-size:26px;margin-inline-end:6px}
+.card.eg{background:#e7f5ff}
+.card.eg:before{content:'مثال';display:inline-block;background:#1c7ed6;color:#fff;border-radius:9px;padding:0 10px;font-size:15px;margin-inline-end:8px;font-weight:800}
+.card.word{display:flex;gap:10px;align-items:center;background:#f3f0ff}
+.card.word b{font-size:24px;color:#5f3dc4}
+.card.list ul{margin:6px 0 0;padding-inline-start:22px}
+.card.list li{margin:4px 0}
+.card h3{margin:0 0 4px;font-size:19px}
+.ayah{font-family:Mushaf,Naskh,serif;font-size:30px;line-height:2.1;text-align:center;background:linear-gradient(#fffdf5,#fff8e6);box-shadow:0 5px 0 #e9c46a,0 0 0 3px #e9c46a66 inset}
+.ayah .am{font-size:.8em;color:#9c6b00}
+.ayah .rec{display:block;font-family:Naskh;font-size:14px;opacity:.75;margin-top:4px}
+.card.en{background:#edf2ff;font-size:21px}
+.card.en .ar{display:block;direction:rtl;font-family:Naskh;font-size:16px;opacity:.75}
+.tablec{overflow:auto}
+.tablec table{border-collapse:collapse;width:100%;font-size:17px}
+.tablec td,.tablec th{border:2px solid #e9ecef;padding:6px 8px;text-align:center}
+.tablec th{background:var(--soft)}
+/* اللعب */
+.playtop{display:flex;align-items:center;gap:10px;margin:4px 0 10px}
+.prog{flex:1;height:18px;border-radius:12px;background:#e9ecef;overflow:hidden;box-shadow:0 0 0 2px #0000000f inset}
+.prog i{display:block;height:100%;background:linear-gradient(90deg,var(--b),var(--a));border-radius:12px;transition:width .4s}
+.qbox{background:#fff;border-radius:26px;padding:16px 16px 18px;box-shadow:0 7px 0 #0000001c,0 0 0 2px #0000000d inset;position:relative;min-height:300px}
+.qtag{display:inline-flex;gap:6px;align-items:center;background:var(--soft);border-radius:99px;padding:2px 12px;font-weight:800;font-size:15px;margin-bottom:6px}
+.qtext{font-size:23px;font-weight:700;line-height:1.7;margin:4px 0 14px;padding-inline-end:52px}
+.qtext.en,.opt.en{font-size:24px}
+.qbox .say{position:absolute;top:14px;inset-inline-end:14px;width:50px;height:50px;border-radius:50%;background:var(--soft);font-size:24px}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}
+.opt{min-height:66px;border-radius:18px;background:#fff;padding:10px 14px;font-weight:700;font-size:21px;box-shadow:0 6px 0 #0000002b,0 0 0 3px #0000001a inset;text-align:center;line-height:1.5;transition:transform .12s,background .2s}
+.opt:active{transform:translateY(4px)}
+.opt.ok{background:#d3f9d8;box-shadow:0 6px 0 #2b8a3e,0 0 0 3px #2b8a3e inset}
+.opt.no{background:#ffe3e3;box-shadow:0 6px 0 #c92a2a,0 0 0 3px #c92a2a inset;opacity:.75}
+.opt.hint{animation:glow 1s infinite}
+@keyframes glow{50%{box-shadow:0 6px 0 #2b8a3e,0 0 0 6px #69db7c inset;background:#ebfbee}}
+.shake{animation:shake .45s}
+@keyframes shake{20%{transform:translateX(-9px)}40%{transform:translateX(8px)}60%{transform:translateX(-6px)}80%{transform:translateX(4px)}}
+/* بالونات */
+.balloons{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;padding:8px 0 4px}
+.bal{width:min(44%,190px);min-height:150px;border-radius:50% 50% 46% 46%/55% 55% 45% 45%;color:#fff;font-weight:800;font-size:20px;padding:20px 12px;display:grid;place-items:center;position:relative;box-shadow:inset -12px -16px 0 #0000001f,inset 10px 10px 0 #ffffff3d;animation:float 3.2s ease-in-out infinite;text-shadow:0 2px 0 #0004;line-height:1.4}
+.bal:after{content:'';position:absolute;bottom:-26px;left:50%;width:2px;height:26px;background:#8888}
+.bal:nth-child(2){animation-delay:.6s}.bal:nth-child(3){animation-delay:1.2s}.bal:nth-child(4){animation-delay:1.8s}
+@keyframes float{50%{transform:translateY(-12px)}}
+.bal.ok{animation:pop .5s forwards}
+@keyframes pop{60%{transform:scale(1.25)}100%{transform:scale(0);opacity:0}}
+.bal.no{filter:grayscale(.8);opacity:.6}
+.bal.hint{outline:6px solid #69db7c;outline-offset:4px}
+/* صناديق */
+.chest{display:flex;flex-direction:column;align-items:center;gap:4px;padding:12px;border-radius:20px;background:linear-gradient(#a0522d,#7a3e1f);color:#fff;box-shadow:0 7px 0 #4a2511;font-weight:800;font-size:20px;min-height:90px;justify-content:center;text-align:center}
+.chest:before{content:'🔒';font-size:26px}
+.chest.ok{background:linear-gradient(#ffe066,#fab005);color:#4a2c00}.chest.ok:before{content:'💎'}
+.chest.no{opacity:.55}.chest.hint{outline:6px solid #69db7c;outline-offset:3px}
+/* صح وخطأ */
+.tf{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.tf .opt{min-height:120px;font-size:30px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.tf .opt span{font-size:52px;line-height:1}
+.tf .t{background:#ebfbee}.tf .f{background:#fff5f5}
+/* توصيل */
+.match{display:grid;grid-template-columns:1fr 1fr;gap:10px 26px;position:relative}
+.match .col{display:flex;flex-direction:column;gap:10px}
+.match .opt{min-height:60px;font-size:19px}
+.match .opt.sel{background:#fff3bf;box-shadow:0 6px 0 #f08c00,0 0 0 3px #f08c00 inset}
+.match .opt.done{opacity:.95}
+.mem{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.mem .opt{min-height:96px;font-size:18px;perspective:600px}
+.mem .opt.back{background:linear-gradient(135deg,var(--a),var(--b));color:transparent;text-shadow:none}
+.mem .opt.back:after{content:'❓';color:#fff;font-size:34px}
+/* ترتيب وإكمال */
+.slots{display:flex;flex-wrap:wrap;gap:8px;min-height:74px;padding:10px;border-radius:18px;background:#f1f3f5;box-shadow:0 0 0 3px #dee2e6 inset;margin-bottom:12px;align-items:center}
+.slots.train .opt{border-radius:14px 14px 22px 22px;background:#fff3bf}
+.slots.train .opt:after{content:'⚫ ⚫';display:block;font-size:11px;letter-spacing:8px;margin-top:2px}
+.slots .ph{opacity:.5;font-size:16px;padding:0 6px}
+.pool{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.pool .opt,.slots .opt{min-height:56px;padding:8px 14px;font-size:20px}
+.pool .opt.used{visibility:hidden}
+.sentence{font-size:24px;line-height:2.2;font-weight:700;margin:6px 0 14px}
+.blank{display:inline-block;min-width:110px;border-bottom:4px dashed var(--b);text-align:center;color:var(--b);padding:0 6px}
+.blank.ok{border-bottom-color:var(--ok);color:var(--ok);border-bottom-style:solid}
+/* السلال */
+.sortq{display:flex;justify-content:center;margin:8px 0 18px;min-height:76px}
+.sortq .opt{font-size:22px;padding:10px 24px;background:#fff9db;animation:float 2.6s infinite}
+.bins{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.bin{min-height:130px;border-radius:12px 12px 34px 34px;background:linear-gradient(#ffd8a8,#f59f00);box-shadow:0 7px 0 #b35c00;padding:10px;font-weight:800;font-size:19px;display:flex;flex-direction:column;align-items:center;gap:6px;color:#4a2c00}
+.bin:before{content:'🧺';font-size:34px}
+.bin .got{display:flex;flex-wrap:wrap;gap:4px;justify-content:center}
+.bin .got span{background:#fff;border-radius:9px;padding:0 8px;font-size:14px}
+.bin.hint{outline:6px solid #69db7c;outline-offset:3px}
+/* الأرقام */
+.numdisp{font-size:clamp(26px,7vw,42px);font-weight:900;text-align:center;min-height:72px;border-radius:18px;background:#f1f3f5;margin-bottom:12px;letter-spacing:3px;box-shadow:0 0 0 3px #dee2e6 inset;direction:ltr}
+.numdisp.ok{background:#d3f9d8}.numdisp.no{background:#ffe3e3}
+.pad{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;direction:ltr;max-width:460px;margin:0 auto}
+.pad button{min-height:62px;border-radius:16px;background:#fff;font-size:28px;font-weight:900;box-shadow:0 5px 0 #0003,0 0 0 2px #0000001a inset}
+.pad button:active{transform:translateY(3px)}
+.pad .k-ok{background:var(--ok);color:#fff}.pad .k-del{background:#ffe3e3}
+.expl{margin-top:14px;padding:10px 14px;border-radius:16px;background:#e7f5ff;font-size:18px;box-shadow:0 0 0 2px #74c0fc inset}
+.nextbar{position:fixed;inset:auto 0 0 0;z-index:40;padding:12px;display:flex;justify-content:center;background:linear-gradient(transparent,#fff 40%)}
+.nextbar .btn{min-width:240px}
+/* النتيجة */
+.result{text-align:center;padding:20px 8px}
+.result .big{font-size:90px;line-height:1.1;animation:pop2 .8s}
+@keyframes pop2{0%{transform:scale(.2) rotate(-20deg)}70%{transform:scale(1.15)}100%{transform:none}}
+.result .stars{font-size:62px}
+.result .stars span{display:inline-block;animation:pop2 .6s backwards}
+.result .stars span:nth-child(2){animation-delay:.25s}.result .stars span:nth-child(3){animation-delay:.5s}
+.result h2{margin:8px 0;font-size:28px}
+.feedback{position:fixed;top:40%;left:50%;transform:translate(-50%,-50%);z-index:60;font-size:34px;font-weight:900;background:#fff;border-radius:22px;padding:10px 26px;box-shadow:0 10px 0 #0002;pointer-events:none;animation:fb .9s forwards}
+@keyframes fb{0%{transform:translate(-50%,-50%) scale(.3)}20%{transform:translate(-50%,-50%) scale(1.1)}80%{opacity:1}100%{opacity:0;transform:translate(-50%,-70%)}}
+.conf{position:fixed;z-index:70;pointer-events:none;font-size:22px;top:-30px;animation:fall 1.6s linear forwards}
+@keyframes fall{to{transform:translateY(105vh) rotate(540deg)}}
+/* ملف الطالب */
+dialog{border:0;border-radius:26px;padding:18px;max-width:440px;width:92vw;box-shadow:0 20px 60px #0005}
+dialog::backdrop{background:#0006}
+dialog input{width:100%;font:inherit;font-size:22px;padding:10px 14px;border-radius:14px;border:3px solid #dee2e6;margin:8px 0}
+.avs{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:8px 0 14px}
+.avs button{aspect-ratio:1;border-radius:50%;font-size:28px;background:var(--bg)}
+.avs button[aria-pressed=true]{box-shadow:0 0 0 4px var(--a)}
+.foot{text-align:center;font-size:14px;opacity:.7;margin-top:30px}
+.toolbar{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:6px 0 14px}
+.toolbar .chip{min-height:40px;cursor:pointer}
+@media (max-width:520px){.qtext{font-size:21px}.opt{font-size:19px}.node{width:130px}.node .dot{width:76px;height:76px;font-size:32px}.ayah{font-size:26px}.bal{min-height:130px;font-size:18px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+body.calm .deco,body.calm .conf{display:none}
+</style></head>
+<body><main id="app"></main>
+<script>window.BOOK={"id":"grammarp5","grade":"p5","subject":"grammar","edition":"الطبعة السادسة عشرة 1446هـ / 2024م","units":[{"no":1,"title":"الفعل والفاعل والمفعول به","lessons":[{"id":"u1-l1","title":"أقسام الفعل","pages":"4-9","e":"🌾","learn":[{"t":"p","x":"أضاء القمر حقل المزرعة، فتمايلت الشتلات فرحة بوصول الماء لتسقي عطشها. وأمسك الفلاح مسحاته ليغيّر مجرى الماء وهو يقول: يا ربِّ زِدْ وبارِكْ وارحمْ."},{"t":"p","x":"الكلمات: أضاء، اختلط، تمايل، تسقي، يرقب، كلٌّ منها دلّ على حدث حصل في زمن معيّن، ونسمّيها أفعالًا."},{"t":"rule","x":"يُقسم الفعل من حيث الزمن على ثلاثة أقسام: ماضٍ ومضارع وأمر."},{"t":"rule","x":"الفعل الماضي: ما دلّ على حصول عمل في زمن مضى قبل التكلم، مثل: دَرَسَ، كَتَبَ. ويُعرب: فعل ماضٍ مبني على الفتح."},{"t":"rule","x":"الفعل المضارع: ما يدل على حصول عمل في زمن التكلم أو بعده (الحال أو الاستقبال)، مثل: يفهمُ، يذهبُ. ويُعرب: فعل مضارع مرفوع وعلامة رفعه الضمة."},{"t":"rule","x":"فعل الأمر: ما يُطلب به حصول عمل من الأعمال في المستقبل، مثل: احفظْ، أكرمْ. ويُعرب: فعل أمر مبني على السكون."},{"t":"eg","x":"ماضٍ: قرأ التلميذُ الدرسَ، جاء أحمدُ. مضارع: يقضي التلاميذُ أوقات فراغهم في المكتبة. أمر: واظبْ على الدوام، أحسنْ إلى الفقراء."},{"t":"ayah","s":31,"a":17,"b":17,"text":"يَٰبُنَىَّ أَقِمِ ٱلصَّلَوٰةَ وَأْمُرْ بِٱلْمَعْرُوفِ وَٱنْهَ عَنِ ٱلْمُنكَرِ وَٱصْبِرْ عَلَىٰ مَآ أَصَابَكَ ۖ إِنَّ ذَٰلِكَ مِنْ عَزْمِ ٱلْأُمُورِ <span class=\"am\">﴿١٧﴾</span>","files":["q-031017.mp3"],"ref":"سُورَةُ لُقۡمَانَ ١٧"},{"t":"table","title":"تمرين محلول","head":["الماضي","المضارع","الأمر"],"rows":[["ركبَ","يركبُ","اركبْ"],["لعبَ","يلعبُ","العبْ"],["شربَ","يشربُ","اشربْ"],["نجحَ","ينجحُ","انجحْ"],["قرأَ","يقرأُ","اقرأْ"]]}],"q":[{"k":"mcq","q":"ما الفعل الذي دلّ على حصول عمل في زمن مضى قبل التكلم؟","o":["الفعل الماضي","الفعل المضارع","فعل الأمر"],"a":0},{"k":"tf","q":"الفعل المضارع يدل على حصول عمل في الحال أو الاستقبال.","a":true},{"k":"tf","q":"فعل الأمر مبني على الفتح.","a":false,"h":"فعل الأمر مبني على السكون."},{"k":"fill","q":"يُعرب الفعل الماضي: فعل ماضٍ مبني على ___.","o":["الفتح","السكون","الضم"],"a":0},{"k":"mcq","q":"كيف يُعرب الفعل المضارع؟","o":["مرفوع وعلامة رفعه الضمة","مبني على الفتح","مبني على السكون"],"a":0},{"k":"sort","q":"صنّف الأفعال الواردة في قصة أحمد وأخيه:","bins":["ماضٍ","مضارع","أمر"],"items":[["لاحَ",0],["طلعَ",0],["شكرَ",0],["تدبُّ",1],["تقولُ",1],["تُشرقَ",1],["استيقظْ",2],["انهضْ",2]]},{"k":"match","q":"صِل كل فعل ماضٍ بفعل الأمر منه:","p":[["ركبَ","اركبْ"],["لعبَ","العبْ"],["شربَ","اشربْ"],["نجحَ","انجحْ"]]},{"k":"mcq","q":"ما الفعل المضارع من «القراءة»؟","o":["يقرأُ","قرأَ","اقرأْ"],"a":0},{"k":"mcq","q":"عبّر عن «نجاح التلميذ» بجملة فعلية فعلها مضارع:","o":["ينجحُ التلميذُ.","نجحَ التلميذُ.","انجحْ يا تلميذُ."],"a":0},{"k":"mcq","q":"«اطلبْ إلى زميلك أن يقرأ قصة قصيرة». ماذا تقول لزميلك؟","o":["اقرأْ قصةً قصيرةً.","قرأَ قصةً قصيرةً.","يقرأُ قصةً قصيرةً."],"a":0},{"k":"fill","q":"ضع فعلًا ماضيًا: ___ التلميذُ منظرًا جميلًا.","o":["رسمَ","يرسمُ","ارسمْ"],"a":0},{"k":"mcq","q":"ما نوع الفعل «يقضي» في: يقضي التلاميذُ أوقات فراغهم في المكتبة؟","o":["مضارع","ماضٍ","أمر"],"a":0}]},{"id":"u1-l2","title":"الفاعل","pages":"10-17","e":"🐈","learn":[{"t":"p","x":"تصاحب قطّان أبيض وأسود. وجد الأبيض قطعة جبن صغيرة، ووجد الأسود قطعة كبيرة، فتجادلا على الكبيرة."},{"t":"p","x":"جاء القرد ليفضّ النزاع، فصار يقضم من القطعتين حتى أكلهما، فنظر القطّان أحدهما إلى الآخر بأسف ولاما نفسيهما."},{"t":"p","x":"في جملة «وجدَ القطُّ الأبيضُ قطعةَ جبنٍ» من الذي وجد القطعة؟ القطُّ، فهو الفاعل؛ لأنه دلّ على من قام بالفعل."},{"t":"rule","x":"الفاعل: اسم مرفوع تقدّمه فعل، ودلّ على الذي فعل الفعل، وعلامة رفعه الضمة. مثل: يحرصُ العاملُ على زيادة الإنتاج."},{"t":"rule","x":"إذا كان الفاعل مؤنثًا تزاد تاء أول الفعل المضارع، وتاء طويلة ساكنة آخر الفعل الماضي."},{"t":"eg","x":"تحفظُ زينبُ القصيدةَ. أنشدتْ فاطمةُ الشعرَ. نجحتْ هندُ في دراستها."},{"t":"ayah","s":110,"a":1,"b":1,"text":"بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ إِذَا جَآءَ نَصْرُ ٱللَّهِ وَٱلْفَتْحُ <span class=\"am\">﴿١﴾</span>","files":["q-110001.mp3"],"ref":"سُورَةُ النَّصۡرِ ١"},{"t":"eg","x":"إعراب «انتصرَ الحقُّ»: انتصرَ: فعل ماضٍ مبني على الفتح. الحقُّ: فاعل مرفوع وعلامة رفعه الضمة الظاهرة على آخره."}],"q":[{"k":"mcq","q":"ما الفاعل في: يحافظُ رجالُ الشرطةِ على الأمن؟","o":["رجالُ","الشرطةِ","الأمن"],"a":0},{"k":"mcq","q":"ما الفاعل في: تقعُ البصرةُ على شطّ العرب؟","o":["البصرةُ","شطّ","العرب"],"a":0},{"k":"mcq","q":"ما الفاعل في: شاركتْ زهراءُ في خدمة وطنها؟","o":["زهراءُ","خدمة","وطنها"],"a":0},{"k":"mcq","q":"ما علامة رفع الفاعل في: يتقدّمُ البلدُ بسواعدِ أبنائه؟","o":["الضمة","الفتحة","الكسرة"],"a":0},{"k":"tf","q":"الفاعل اسم منصوب.","a":false,"h":"الفاعل اسم مرفوع."},{"k":"tf","q":"إذا كان الفاعل مؤنثًا تزاد تاء طويلة ساكنة في آخر الفعل الماضي.","a":true},{"k":"match","q":"صِل كل فاعل بالفعل المناسب له:","p":[["البلبلُ","يغرّدُ"],["الشمسُ","تشرقُ"],["الحقُّ","ينتصرُ"]]},{"k":"fill","q":"أنّث الفاعل: ___ العاملةُ بجدٍّ ونشاط.","o":["تعملُ","يعملُ"],"a":0},{"k":"fill","q":"أنّث الفاعل: ___ المهندسةُ المشروعَ.","o":["خطّطتْ","خطّطَ"],"a":0},{"k":"order","q":"رتّب الكلمات لتكوّن جملة فعلية:","o":["يبني","العلمُ","الحياةَ"]},{"k":"mcq","q":"ما إعراب «الحقُّ» في: انتصرَ الحقُّ؟","o":["فاعل مرفوع وعلامة رفعه الضمة","مفعول به منصوب","فعل ماضٍ مبني على الفتح"],"a":0},{"k":"mcq","q":"من الذي أكل قطعتي الجبن في القصة؟","o":["القرد","القط الأبيض","القط الأسود"],"a":0}]},{"id":"u1-l3","title":"المفعول به","pages":"18-23","e":"💻","learn":[{"t":"p","x":"فتح المعلّمُ الحاسوبَ، فأضاء الجهاز لوحة العرض بعنوان الدرس، وطلب المعلّمُ إلى طلابه التنبّهَ. وسجّل أحمدُ ملاحظتين حول الدرس."},{"t":"p","x":"في «فتحَ المعلّمُ الحاسوبَ»: المعلّم فاعل. ولو سألت: ماذا فتح المعلّم؟ كان الجواب: الحاسوبَ، فهو الذي وقع عليه فعل الفاعل، ويسمى مفعولًا به."},{"t":"rule","x":"المفعول به: اسم منصوب وقع عليه فعل الفاعل، وعلامة نصبه الفتحة."},{"t":"eg","x":"تساعدُ الممرضاتُ الأطباءَ. قرأَ التلميذُ الدرسَ. يقدّسُ الناسُ العلمَ. سجّل اللاعبُ هدفًا."},{"t":"eg","x":"إعراب «حفظَ المؤمنُ العهدَ»: حفظَ: فعل ماضٍ مبني على الفتح. المؤمنُ: فاعل مرفوع وعلامة رفعه الضمة. العهدَ: مفعول به منصوب وعلامة نصبه الفتحة الظاهرة على آخره."}],"q":[{"k":"mcq","q":"ما المفعول به في: يعلّمُ المعلّمُ التجويدَ؟","o":["التجويدَ","المعلّمُ","يعلّمُ"],"a":0},{"k":"mcq","q":"ما المفعول به في: يحترمُ الصغيرُ الكبيرَ؟","o":["الكبيرَ","الصغيرُ","يحترمُ"],"a":0},{"k":"mcq","q":"ما علامة نصب «الوطنَ» في: صانَ العراقيُّ الوطنَ؟","o":["الفتحة","الضمة","الكسرة"],"a":0},{"k":"tf","q":"المفعول به اسم مرفوع وقع عليه فعل الفاعل.","a":false,"h":"المفعول به اسم منصوب."},{"k":"tf","q":"في جملة «فتحَ المعلّمُ الحاسوبَ» الحاسوبَ مفعول به.","a":true},{"k":"fill","q":"حقّقَ المثابرُ ___.","o":["النجاحَ","النجاحُ","النجاحِ"],"a":0},{"k":"fill","q":"زارَ السائحُ ___.","o":["المتحفَ","المتحفُ","المتحفِ"],"a":0},{"k":"sort","q":"صنّف الكلمات المخطوطة في الجمل:","bins":["فاعل","مفعول به"],"items":[["الشاعرُ (أنشدَ الشاعرُ قصيدةً)",0],["قصيدةً (أنشدَ الشاعرُ قصيدةً)",1],["الأولادُ (يمارسُ الأولادُ الرياضةَ)",0],["الرياضةَ (يمارسُ الأولادُ الرياضةَ)",1],["الناسُ (يكافحُ الناسُ الذبابَ)",0],["الذبابَ (يكافحُ الناسُ الذبابَ)",1]]},{"k":"match","q":"صِل كل كلمة من «يزرعُ الفلاحُ القمحَ» بإعرابها:","p":[["يزرعُ","فعل مضارع مرفوع"],["الفلاحُ","فاعل مرفوع"],["القمحَ","مفعول به منصوب"]]},{"k":"mcq","q":"ما إعراب «القصةَ» في: قرأتْ سناءُ القصةَ؟","o":["مفعول به منصوب وعلامة نصبه الفتحة","فاعل مرفوع وعلامة رفعه الضمة","فعل ماضٍ"],"a":0},{"k":"order","q":"رتّب الكلمات لتكوّن جملة:","o":["قرأتْ","سناءُ","القصةَ"]}]}]},{"no":2,"title":"المبتدأ والخبر وكان وإنّ والجارّ والمجرور","lessons":[{"id":"u2-l1","title":"المبتدأ والخبر","pages":"24-30","e":"🎤","learn":[{"t":"p","x":"تقدّمت التلميذة سعاد نحو المنصة في مهرجان تحية العلم، فقالت: الوطنُ عزيزٌ، وحمايتُه واجبةٌ. والجدُّ والاجتهادُ طريقُ الحماية، والنجاحُ في دروسنا دليلُ إخلاصنا له."},{"t":"p","x":"جملة «الوطنُ عزيزٌ» اسمية لأنها مبدوءة باسم. الاسم الأول «الوطنُ» ابتدأنا به الجملة فهو مبتدأ، والثاني «عزيزٌ» أخبرنا به عن المبتدأ فهو خبر."},{"t":"rule","x":"تتكون الجملة الاسمية من المبتدأ والخبر."},{"t":"rule","x":"المبتدأ: اسم مرفوع يقع في أول الجملة ويحتاج إلى خبر. مثل: الحقُّ واضحٌ."},{"t":"rule","x":"الخبر: اسم مرفوع يكوّن مع المبتدأ جملة مفيدة. مثل: الصادقُ محبوبٌ. وعلامة رفع المبتدأ والخبر الضمة."},{"t":"eg","x":"النظافةُ واجبةٌ. الأرضُ مستديرةٌ. الصدقُ نافعٌ. العلمُ خيرٌ من المال."},{"t":"eg","x":"إعراب «المؤمنُ محبوبٌ»: المؤمنُ: مبتدأ مرفوع وعلامة رفعه الضمة الظاهرة على آخره. محبوبٌ: خبر مرفوع وعلامة رفعه الضمة الظاهرة على آخره."}],"q":[{"k":"mcq","q":"ممَّ تتكون الجملة الاسمية؟","o":["من المبتدأ والخبر","من الفعل والفاعل","من الفعل والمفعول به"],"a":0},{"k":"mcq","q":"ما المبتدأ في: العراقيُّ شجاعٌ؟","o":["العراقيُّ","شجاعٌ"],"a":0},{"k":"mcq","q":"ما الخبر في: العدلُ أساسُ الملك؟","o":["أساسُ","العدلُ","الملك"],"a":0},{"k":"tf","q":"المبتدأ اسم مرفوع، والخبر اسم منصوب.","a":false,"h":"المبتدأ والخبر مرفوعان."},{"k":"tf","q":"علامة رفع المبتدأ والخبر الضمة.","a":true},{"k":"match","q":"اجعل كل كلمة مبتدأً وصِلها بخبر مناسب:","p":[["العلمُ","نورٌ"],["السماءُ","صافيةٌ"],["الثمارُ","ناضجةٌ"],["الجهلُ","ظلامٌ"],["العراقُ","حرٌّ"]]},{"k":"fill","q":"الكلمةُ الطيبةُ ___.","o":["صدقةٌ","صدقةً","صدقةٍ"],"a":0},{"k":"fill","q":"___ شاعرةٌ.","o":["الخنساءُ","الخنساءَ","الخنساءِ"],"a":0},{"k":"sort","q":"صنّف الكلمات بحسب موقعها في الجملة:","bins":["مبتدأ","خبر"],"items":[["فلسطينُ (فلسطينُ عربيةٌ)",0],["عربيةٌ (فلسطينُ عربيةٌ)",1],["المياهُ (المياهُ ثروةٌ)",0],["ثروةٌ (المياهُ ثروةٌ)",1],["العراقُ (العراقُ موحّدٌ)",0],["موحّدٌ (العراقُ موحّدٌ)",1]]},{"k":"mcq","q":"ما إعراب «نافعٌ» في: العلمُ نافعٌ؟","o":["خبر مرفوع وعلامة رفعه الضمة","مبتدأ مرفوع","فاعل مرفوع"],"a":0},{"k":"tf","q":"لو قلت «الوطنُ» ثم سكتّ لم يكن قولك جملة مفيدة.","a":true,"h":"المبتدأ يحتاج إلى خبر."},{"k":"order","q":"رتّب الكلمات لتكوّن جملة اسمية:","o":["الصدقُ","نافعٌ"]}]},{"id":"u2-l2","title":"كان وأخواتها","pages":"31-38","e":"🌅","learn":[{"t":"p","x":"أصبح تحصيلُ العلم ضرورةً في حياة الناس، وصار العالمُ قريةً صغيرةً بعد أن كان الإنسانُ بعيدًا من أخيه الإنسان. فقد أمسى الكتابُ مصباحًا ينير طريق الدنيا، وليس الإهمالُ إلا ضياعًا وخسارة."},{"t":"p","x":"هذه الجمل كانت في الأصل جملًا اسمية من مبتدأ وخبر مرفوعين. وحين دخلت عليها الأفعال: أصبح، وصار، وكان، وأمسى، وليس، بقي المبتدأ مرفوعًا وسُمّي اسمًا لها، ونُصب الخبر وسُمّي خبرًا لها."},{"t":"rule","x":"كان: فعل ماضٍ ناقص تدخل على المبتدأ والخبر فترفع المبتدأ اسمًا لها، وتنصب الخبر خبرًا لها. ولها أخوات تشبهها في ذلك هي: أصبح، وأمسى، وصار، وليس. مثل: أمستِ الريحُ هادئةً."},{"t":"rule","x":"لكل فعل من هذه الأفعال معنى خاص به."},{"t":"list","title":"معاني كان وأخواتها","items":["كان: تفيد التوقيت في الزمن الماضي، مثل: كان السفرُ شاقًّا.","أصبح: تفيد التوقيت في الصباح، مثل: أصبحت الوردةُ متفتحةً.","أمسى: تفيد التوقيت في المساء، مثل: أمسى البردُ شديدًا.","صار: تفيد تحويل الجملة من حالة إلى أخرى، مثل: صار الماءُ ثلجًا.","ليس: تفيد النفي، مثل: ليس الإهمالُ مفيدًا."]},{"t":"eg","x":"إعراب «أصبح الماءُ ثلجًا»: أصبح: فعل ماضٍ يفيد التوقيت في الصباح، يرفع المبتدأ وينصب الخبر. الماءُ: اسم أصبح مرفوع وعلامة رفعه الضمة. ثلجًا: خبر أصبح منصوب وعلامة نصبه الفتحة."}],"q":[{"k":"match","q":"صِل كل فعل بمعناه:","p":[["كان","التوقيت في الزمن الماضي"],["أصبح","التوقيت في الصباح"],["أمسى","التوقيت في المساء"],["صار","التحويل"],["ليس","النفي"]]},{"k":"tf","q":"كان ترفع المبتدأ اسمًا لها وتنصب الخبر خبرًا لها.","a":true},{"k":"tf","q":"خبر كان وأخواتها مرفوع.","a":false,"h":"خبر كان منصوب وعلامة نصبه الفتحة."},{"k":"mcq","q":"ابدأ جملة «الرازيُّ طبيبٌ» بفعل يفيد التوقيت في الزمن الماضي:","o":["كان الرازيُّ طبيبًا.","كان الرازيُّ طبيبٌ.","كان الرازيَّ طبيبٌ."],"a":0},{"k":"mcq","q":"ابدأ جملة «النهرُ فائضٌ» بفعل يفيد النفي:","o":["ليس النهرُ فائضًا.","صار النهرُ فائضًا.","ليس النهرَ فائضٌ."],"a":0},{"k":"mcq","q":"ابدأ جملة «القمحُ دقيقٌ» بفعل يفيد التحوّل:","o":["صار القمحُ دقيقًا.","أمسى القمحُ دقيقًا.","صار القمحَ دقيقٌ."],"a":0},{"k":"mcq","q":"ما اسم صار في: صار التعليمُ مجانًا في العراق؟","o":["التعليمُ","مجانًا","العراق"],"a":0},{"k":"mcq","q":"ما خبر أمسى في: أمستِ السفينةُ راسيةً؟","o":["راسيةً","السفينةُ"],"a":0},{"k":"fill","q":"أصبح الإنسانُ ___ في الفضاء.","o":["محلّقًا","محلّقٌ","محلّقٍ"],"a":0},{"k":"mcq","q":"احذف كان واضبط: كان العالمُ محترمًا.","o":["العالمُ محترمٌ.","العالمَ محترمًا.","العالمُ محترمًا."],"a":0},{"k":"mcq","q":"ما إعراب «نشيطًا» في: أصبح التلميذُ نشيطًا؟","o":["خبر أصبح منصوب وعلامة نصبه الفتحة","اسم أصبح مرفوع","مفعول به منصوب"],"a":0},{"k":"mcq","q":"ما معنى «ليس» في: ليس العملُ متعبًا؟","o":["النفي","التحويل","التوقيت في الصباح"],"a":0}]},{"id":"u2-l3","title":"إنّ وكأنّ","pages":"39-45","e":"🤝","learn":[{"t":"p","x":"أوصى المعلّم تلاميذه قائلًا: إنّ الصداقةَ عنوانُ المحبة وشعارُ الإخلاص، فحافظوا على ديمومتها. وكأنّ الصداقةَ حبلٌ متينٌ، وكأنّ الصديقَ جدارٌ ثابتٌ يُستند إليه بأمان."},{"t":"p","x":"أصل «إنّ الصداقةَ عنوانٌ»: الصداقةُ عنوانٌ. بعد دخول إنّ نُصب المبتدأ «الصداقةَ» وصار اسمًا لإنّ، وبقي الخبر «عنوانٌ» مرفوعًا خبرًا لها. ومثلها كأنّ."},{"t":"rule","x":"إنّ: حرف يدخل على المبتدأ والخبر فينصب المبتدأ اسمًا له، ويرفع خبر المبتدأ خبرًا له. ومن أخواتها الحرف كأنّ، مثل: كأنّ النجومَ مصابيحُ."},{"t":"rule","x":"تُستعمل إنّ للتوكيد، وتُستعمل كأنّ للتشبيه."},{"t":"eg","x":"عرفتُ أنّ العراقيَّ أخٌ للعراقيّ. إنّ وعدَ اللهِ حقٌّ. كأنّ الكتابَ أستاذٌ. كأنّ الماءَ مرآةٌ."},{"t":"eg","x":"إعراب «إنّ النصرَ قريبٌ»: إنّ: حرف يفيد التوكيد ينصب المبتدأ اسمًا له ويرفع الخبر خبرًا له. النصرَ: اسم إنّ منصوب وعلامة نصبه الفتحة. قريبٌ: خبر إنّ مرفوع وعلامة رفعه الضمة."}],"q":[{"k":"mcq","q":"ماذا تفيد «كأنّ»؟","o":["التشبيه","التوكيد","النفي"],"a":0},{"k":"tf","q":"إنّ تنصب المبتدأ اسمًا لها وترفع الخبر خبرًا لها.","a":true},{"k":"tf","q":"خبر إنّ منصوب وعلامة نصبه الفتحة.","a":false,"h":"خبر إنّ مرفوع وعلامة رفعه الضمة."},{"k":"fill","q":"___ إتقانَ العملِ واجبٌ.","o":["إنّ","كأنّ"],"a":0},{"k":"fill","q":"___ زئيرَ الأسدِ رعدٌ.","o":["كأنّ","إنّ"],"a":0},{"k":"fill","q":"___ المعلمةَ أمٌّ.","o":["كأنّ","إنّ"],"a":0},{"k":"mcq","q":"أكّد جملة «المعلمُ محترمٌ» بإنّ:","o":["إنّ المعلمَ محترمٌ.","إنّ المعلمُ محترمٌ.","إنّ المعلمَ محترمًا."],"a":0},{"k":"mcq","q":"شبّه القطّ بالنمر مستعملًا كأنّ:","o":["كأنّ القطَّ نمرٌ.","كأنّ القطُّ نمرٌ.","كأنّ القطَّ نمرًا."],"a":0},{"k":"mcq","q":"احذف كأنّ واضبط: كأنّ الشجاعَ أسدٌ.","o":["الشجاعُ أسدٌ.","الشجاعَ أسدٌ.","الشجاعُ أسدًا."],"a":0},{"k":"sort","q":"صنّف الكلمات:","bins":["اسم إنّ أو كأنّ","خبر إنّ أو كأنّ"],"items":[["القصةَ (إنّ القصةَ مسليةٌ)",0],["مسليةٌ (إنّ القصةَ مسليةٌ)",1],["المعلمَ (كأنّ المعلمَ أبٌ)",0],["أبٌ (كأنّ المعلمَ أبٌ)",1],["الحقَّ (إنّ الحقَّ منتصرٌ)",0],["منتصرٌ (إنّ الحقَّ منتصرٌ)",1]]},{"k":"mcq","q":"ما علامة نصب «الادخارَ» في: إنّ الادخارَ نافعٌ؟","o":["الفتحة","الضمة","الكسرة"],"a":0},{"k":"mcq","q":"ما الجملة الصحيحة الضبط؟","o":["كان الحقُّ واضحًا، وإنّ الحقَّ واضحٌ.","كان الحقَّ واضحٌ، وإنّ الحقُّ واضحًا.","كان الحقُّ واضحٌ، وإنّ الحقُّ واضحٌ."],"a":0}]},{"id":"u2-l4","title":"الجارّ والمجرور","pages":"46-51","e":"🎓","learn":[{"t":"p","x":"شارك التلميذ زيدون في مهرجان الخطابة الذي أُقيم لمناسبة العام الدراسي الجديد، وأثنى على زملائه الذين وقفوا كالبنيان المرصوص وهم يتطلعون إلى الصفوف."},{"t":"p","x":"الحرف «في» جاء قبل كلمة «مهرجان» ويسمى حرف جر؛ لأن الكلمة بعده جاءت مجرورة به، وعلامة جرها الكسرة."},{"t":"rule","x":"يُجرّ الاسم إذا سبقه أحد حروف الجر، وعلامة الجر الكسرة."},{"t":"list","title":"من حروف الجر","items":["إلى","في","على","عن","من","الباء","اللام","الكاف"]},{"t":"rule","x":"يسمى حرف الجر والاسم المجرور به: جارًّا ومجرورًا."},{"t":"eg","x":"العراقُ غنيٌّ بالنفطِ والمياهِ. سافرنا إلى المصيفِ. عادت زينبُ من المدرسةِ. قضينا العطلةَ في الأهوارِ."},{"t":"eg","x":"إعراب «يسافرُ سعيدٌ إلى الموصلِ»: إلى: حرف جر. الموصلِ: اسم مجرور بإلى وعلامة جره الكسرة الظاهرة في آخره."}],"q":[{"k":"tf","q":"علامة الجر الكسرة.","a":true},{"k":"tf","q":"يُنصب الاسم إذا سبقه حرف جر.","a":false,"h":"يُجرّ الاسم إذا سبقه حرف جر."},{"k":"sort","q":"صنّف الكلمات:","bins":["حرف جر","ليس حرف جر"],"items":[["في",0],["على",0],["عن",0],["إلى",0],["كان",1],["إنّ",1],["ليس",1]]},{"k":"fill","q":"تُصنع الملابسُ الصوفيةُ ___ الصوفِ.","o":["من","على","إلى"],"a":0},{"k":"fill","q":"يثني المعلّمُ ___ المؤدّبِ.","o":["على","في","من"],"a":0},{"k":"fill","q":"عادت زينبُ من ___.","o":["المدرسةِ","المدرسةُ","المدرسةَ"],"a":0},{"k":"mcq","q":"ما الاسم المجرور في: سافرنا إلى المصيفِ؟","o":["المصيفِ","إلى","سافرنا"],"a":0},{"k":"mcq","q":"ما حرف الجر في: وقفوا كالبنيانِ المرصوص؟","o":["الكاف","الباء","اللام"],"a":0},{"k":"mcq","q":"ما إعراب «الموصلِ» في: يسافرُ سعيدٌ إلى الموصلِ؟","o":["اسم مجرور وعلامة جره الكسرة","فاعل مرفوع","مفعول به منصوب"],"a":0},{"k":"match","q":"صِل كل جملة بحرف الجر الذي فيها:","p":[["قضينا العطلةَ في الأهوار","في"],["عادت زينبُ من المدرسة","من"],["أثنى على زملائه","على"],["العراقُ غنيٌّ بالنفط","الباء"]]},{"k":"mcq","q":"ماذا يسمى حرف الجر والاسم المجرور به معًا؟","o":["جارًّا ومجرورًا","مبتدأً وخبرًا","فعلًا وفاعلًا"],"a":0},{"k":"mcq","q":"متى تُوقد المصابيح؟ اختر الجواب الذي فيه جار ومجرور كما في الكتاب:","o":["تُوقد المصابيحُ في الليلِ.","تُوقد المصابيحُ ليلًا.","المصابيحُ تُوقد."],"a":0}]}]},{"no":3,"title":"المثنى والجمع السالم والعطف","lessons":[{"id":"u3-l1","title":"الاسم المثنى وإعرابه","pages":"52-60","e":"🏆","learn":[{"t":"p","x":"شارك التلميذان خالد ونبراس في مسابقتين لمجلة الأطفال، وحصلا على جائزتين: الأولى نسخة من القرآن الكريم، والثانية مجموعة قصصية. فعرض الفائزان الجائزتين أمام التلاميذ، وتمنّوا للزميلين التوفيق."},{"t":"rule","x":"المثنى: اسم يدل على اثنين أو اثنتين، بزيادة ألف ونون أو ياء ونون على مفرده. ونون المثنى مكسورة دائمًا."},{"t":"eg","x":"التلميذان مثنى التلميذ، والجائزتين مثنى الجائزة، والزميلين مثنى الزميل."},{"t":"rule","x":"يُرفع المثنى وتكون علامة رفعه الألف، مثل: الفلاحانِ مجدّانِ."},{"t":"rule","x":"يُنصب المثنى وتكون علامة نصبه الياء، مثل: يكرّم المديرُ اللاعبَينِ الماهرَينِ. ويُجرّ وتكون علامة جره الياء أيضًا، مثل: أثنيتُ على الكاتبَينِ المجيدَينِ."},{"t":"eg","x":"الصديقانِ مخلصانِ. اتفق الشريكانِ. قرأ التلميذُ صفحتَينِ من الكتاب. إنّ الشارعَينِ معبّدانِ."},{"t":"eg","x":"إعراب «الوالدانِ محترمانِ»: الوالدانِ: مبتدأ مرفوع وعلامة رفعه الألف لأنه مثنى. محترمانِ: خبر مرفوع وعلامة رفعه الألف لأنه مثنى."}],"q":[{"k":"mcq","q":"المثنى اسم يدل على:","o":["اثنين أو اثنتين","ثلاثة فأكثر","واحد"],"a":0},{"k":"tf","q":"نون المثنى مفتوحة دائمًا.","a":false,"h":"نون المثنى مكسورة دائمًا."},{"k":"tf","q":"يُنصب المثنى وعلامة نصبه الياء.","a":true},{"k":"mcq","q":"ما علامة رفع «الجنديانِ» في: الجنديانِ شجاعانِ؟","o":["الألف","الياء","الضمة"],"a":0},{"k":"mcq","q":"ما علامة نصب «القصتَينِ» في: إنّ القصتَينِ مفيدتانِ؟","o":["الياء","الألف","الفتحة"],"a":0},{"k":"match","q":"صِل كل مثنى بمفرده:","p":[["تلميذان","تلميذ"],["عاملتان","عاملة"],["فلاحتان","فلاحة"],["عالمان","عالم"]]},{"k":"fill","q":"الصيادُ يصيدُ السمكَ ← ___ يصيدانِ السمكَ.","o":["الصيادانِ","الصيادَينِ","الصيادونَ"],"a":0},{"k":"fill","q":"يتقنُ العاملُ عملَه ← يتقنُ ___ عملَهما.","o":["العاملانِ","العاملَينِ","العاملونَ"],"a":0},{"k":"fill","q":"إنّ العراقيَّ مخلصٌ في عمله ← إنّ العراقيَّينِ ___ في عملهما.","o":["مخلصانِ","مخلصَينِ","مخلصونَ"],"a":0},{"k":"mcq","q":"أكّد بإنّ: المنظرانِ جميلانِ.","o":["إنّ المنظرَينِ جميلانِ.","إنّ المنظرانِ جميلانِ.","إنّ المنظرَينِ جميلَينِ."],"a":0},{"k":"mcq","q":"أدخل «أصبح» على: العاملانِ نشيطانِ.","o":["أصبح العاملانِ نشيطَينِ.","أصبح العاملَينِ نشيطانِ.","أصبح العاملانِ نشيطانِ."],"a":0},{"k":"sort","q":"صنّف المثنى بحسب علامة إعرابه:","bins":["علامته الألف","علامته الياء"],"items":[["الوالدانِ عزيزانِ",0],["العاملانِ نشيطانِ",0],["وقف التلاميذ في صفَّينِ",1],["قدّمت المعلمةُ هديتَينِ",1],["حلّقت طائرتانِ في السماء",0],["حفظ وليدٌ قصيدتَينِ",1]]}]},{"id":"u3-l2","title":"جمع المذكر السالم وإعرابه","pages":"61-69","e":"👨‍🏫","learn":[{"t":"p","x":"اجتمع المعلمون مع المدير لمناقشة الخطة السنوية، فقرروا أن تكرّم المدرسة المتفوقين. وأوصى المديرُ المعلمين برعاية التلاميذ، وأثنى على المتميزين، متمنيًا للمجدّين كل خير."},{"t":"rule","x":"جمع المذكر السالم: اسم يدل على أكثر من اثنين بزيادة واو ونون أو ياء ونون على مفرده. ونون جمع المذكر السالم مفتوحة دائمًا."},{"t":"rule","x":"يُرفع جمع المذكر السالم وعلامة رفعه الواو، مثل: الأولادُ مطيعونَ لآبائهم."},{"t":"rule","x":"يُنصب وعلامة نصبه الياء، مثل: يحترمُ الشعبُ المخلصينَ. ويُجرّ وعلامة جره الياء أيضًا، مثل: يصفّق الجمهورُ للاعبينَ."},{"t":"eg","x":"السائحونَ كثيرونَ. يحبّ الناسُ المخلصينَ. نعتزّ بالمبدعينَ. يحتفل الفلاحونَ بعيدهم."},{"t":"eg","x":"إعراب «يقدّمُ المخلصونَ المساعدةَ إلى المحتاجينَ»: المخلصونَ: فاعل مرفوع وعلامة رفعه الواو لأنه جمع مذكر سالم. المحتاجينَ: اسم مجرور بإلى وعلامة جره الياء لأنه جمع مذكر سالم."}],"q":[{"k":"tf","q":"نون جمع المذكر السالم مفتوحة دائمًا.","a":true},{"k":"tf","q":"يُرفع جمع المذكر السالم وعلامة رفعه الألف.","a":false,"h":"علامة رفعه الواو."},{"k":"mcq","q":"ما مفرد «المجتهدونَ»؟","o":["المجتهد","المجتهدة","المجتهدان"],"a":0},{"k":"mcq","q":"ما علامة إعراب «المبدعينَ» في: يحترم الناسُ المبدعينَ؟","o":["الياء","الواو","الفتحة"],"a":0},{"k":"mcq","q":"ما موقع «المواطنونَ» في: احتفل المواطنونَ بالمولد النبوي الشريف؟","o":["فاعل مرفوع","مفعول به منصوب","مبتدأ مرفوع"],"a":0},{"k":"fill","q":"اجعل ما تحته خط جمعًا: يحترمُ الناسُ المخلصَ في العمل ← يحترمُ الناسُ ___ في العمل.","o":["المخلصينَ","المخلصونَ","المخلصانِ"],"a":0},{"k":"fill","q":"الطيارُ يقودُ طائرتَه ← ___ يقودونَ طائراتِهم.","o":["الطيارونَ","الطيارينَ"],"a":0},{"k":"fill","q":"إنّ العراقيَّ محبٌّ لوطنه ← إنّ العراقيّينَ ___ لوطنهم.","o":["محبّونَ","محبّينَ"],"a":0},{"k":"fill","q":"كان الزائرُ مسرورًا ← كان الزائرونَ ___ في المتحف العراقي.","o":["مسرورينَ","مسرورونَ"],"a":0},{"k":"sort","q":"صنّف جمع المذكر السالم بحسب علامة إعرابه:","bins":["علامته الواو","علامته الياء"],"items":[["المجتهدونَ ناجحونَ",0],["يخلص المعلمونَ في عملهم",0],["أثنى المدير على المتفوقينَ",1],["يرضى الله عن المحسنينَ",1],["اشتهر المكتشفونَ في الحضارة العربية",0],["يحبّ المعلمُ المجتهدينَ",1]]},{"k":"mcq","q":"ما مفرد «اللاعبونَ» في: يجري اللاعبونَ في الساحة؟","o":["اللاعب","اللاعبة","الملعب"],"a":0},{"k":"mcq","q":"ما إعراب «فرحينَ» في: أمسى الفائزونَ فرحينَ؟","o":["خبر أمسى منصوب وعلامة نصبه الياء","اسم أمسى مرفوع وعلامة رفعه الواو","مفعول به منصوب"],"a":0}]},{"id":"u3-l3","title":"جمع المؤنث السالم وإعرابه","pages":"70-77","e":"👩‍⚕️","learn":[{"t":"p","x":"عالجت الممرضاتُ المصابين في الردهات بعناية وحنان، وهنّ يسعين كالحمامات البيض. واستمرّت العاملاتُ بتعقيم الأماكن، إذ تقتلُ النظافةُ المكروباتِ. فأوصى المدير بتقديم الشكر لهنّ، وزاد من المكافآت."},{"t":"rule","x":"جمع المؤنث السالم: اسم يدل على أكثر من اثنتين بزيادة ألف وتاء طويلة على مفرده، مثل: ممرضة ← ممرضات، ردهة ← ردهات."},{"t":"rule","x":"يُرفع جمع المؤنث السالم وعلامة رفعه الضمة، مثل: نهضتِ الصناعاتُ في العراق."},{"t":"rule","x":"يُنصب وعلامة نصبه الكسرة بدل الفتحة، مثل: إنّ المؤمناتِ صابراتٌ. ويُجرّ وعلامة جره الكسرة أيضًا، مثل: نعتزّ بالطالباتِ المجدّاتِ."},{"t":"eg","x":"يسقي الفلاحُ الشجيراتِ. البطاتُ سابحاتٌ. تحلبُ المرأةُ البقراتِ. يلعبُ الأولادُ بالكراتِ."},{"t":"eg","x":"إعراب «المعلماتُ رحيماتٌ»: المعلماتُ: مبتدأ مرفوع وعلامة رفعه الضمة. رحيماتٌ: خبر مرفوع وعلامة رفعه الضمة."}],"q":[{"k":"mcq","q":"يُجمع الاسم جمع مؤنث سالمًا بزيادة:","o":["ألف وتاء طويلة","واو ونون","ألف ونون"],"a":0},{"k":"tf","q":"يُنصب جمع المؤنث السالم وعلامة نصبه الفتحة.","a":false,"h":"علامة نصبه الكسرة بدل الفتحة."},{"k":"tf","q":"يُرفع جمع المؤنث السالم وعلامة رفعه الضمة.","a":true},{"k":"mcq","q":"ما علامة نصب «المكروباتِ» في: تقتلُ النظافةُ المكروباتِ؟","o":["الكسرة بدل الفتحة","الفتحة","الياء"],"a":0},{"k":"mcq","q":"ما مفرد «الفتيات»؟","o":["الفتاة","الفتى","الفتيان"],"a":0},{"k":"mcq","q":"ما موقع «مثقفاتٍ» في: أصبحتِ العراقياتُ مثقفاتٍ؟","o":["خبر أصبح منصوب","اسم أصبح مرفوع","مفعول به منصوب"],"a":0},{"k":"fill","q":"كافأتِ المديرةُ ___ المتفوقاتِ.","o":["التلميذاتِ","التلميذاتُ","التلميذاتَ"],"a":0},{"k":"fill","q":"التفاحةُ لذيذةٌ ← التفاحاتُ ___.","o":["لذيذاتٌ","لذيذاتٍ","لذيذاتَ"],"a":0},{"k":"fill","q":"إنّ المعلمةَ رحيمةٌ بالطالبات ← إنّ المعلماتِ ___ بالطالبات.","o":["رحيماتٌ","رحيماتٍ"],"a":0},{"k":"fill","q":"تشارك المهندسةُ في إنشاء المشروع ← تشارك ___ في إنشاء المشروع.","o":["المهندساتُ","المهندساتِ"],"a":0},{"k":"sort","q":"صنّف الجموع:","bins":["جمع مذكر سالم","جمع مؤنث سالم"],"items":[["المتواضعات",1],["المؤدّبون",0],["المواظبين",0],["الطائرات",1],["المؤمنات",1],["المعلمون",0]]},{"k":"match","q":"صِل كل جمع بمفرده:","p":[["الممرضات","ممرضة"],["الردهات","ردهة"],["الحمامات","حمامة"],["العاملات","عاملة"]]}]},{"id":"u3-l4","title":"العطف","pages":"78-83","e":"✏️","learn":[{"t":"p","x":"كتب المعلّم على السبورة بيتًا للشاعر المتنبي، وطلب إلى تلاميذه قراءته بطريقته وأسلوبه. فقرأ وليدٌ فحمزةُ فعبدُالله، ثم أوصاهم بحفظه ثمّ معرفة مضمونه."},{"t":"rule","x":"المعطوف عليه والمعطوف: كلمتان بينهما أحد أحرف العطف للدلالة على اشتراكهما في أمر من الأمور، وهما متطابقان في الإعراب."},{"t":"list","title":"من حروف العطف","items":["الواو: للمشاركة، مثل: أحضرتُ القلمَ والقرطاسَ.","الفاء: للترتيب، مثل: السبّاقُ في الإخلاص محمدٌ فعليٌّ.","ثُمّ: للترتيب مع التراخي في الزمن، مثل: حضر المتسابقون ثمّ المحكّمون."]},{"t":"eg","x":"في أموال الكرام حقٌّ للسائلِ والمحرومِ. أغلقتُ البابَ ثمّ النافذةَ. وصل إلى المدرسة عليٌّ فخالدٌ."},{"t":"eg","x":"إعراب «تسودُ الأممُ بالعلمِ والأخلاقِ»: الواو: حرف عطف. الأخلاقِ: اسم معطوف على العلم مجرور وعلامة جره الكسرة."}],"q":[{"k":"mcq","q":"ما حرف العطف الذي يفيد الترتيب مع التراخي في الزمن؟","o":["ثُمّ","الفاء","الواو"],"a":0},{"k":"match","q":"صِل كل حرف عطف بمعناه:","p":[["الواو","المشاركة"],["الفاء","الترتيب"],["ثُمّ","الترتيب مع التراخي"]]},{"k":"tf","q":"المعطوف والمعطوف عليه متطابقان في الإعراب.","a":true},{"k":"tf","q":"الفاء تفيد الترتيب مع التراخي في الزمن.","a":false,"h":"الفاء للترتيب، وثُمّ للترتيب مع التراخي."},{"k":"mcq","q":"ما المعطوف في: بالعلمِ والعملِ نبني الوطنَ؟","o":["العملِ","العلمِ","الوطنَ"],"a":0},{"k":"mcq","q":"ما المعطوف عليه في: سلّمتُ على خالدٍ فمحمودٍ؟","o":["خالدٍ","محمودٍ"],"a":0},{"k":"mcq","q":"ما حرف العطف في: بذرَ الفلاحُ الحبَّ ثمّ سقاه؟","o":["ثُمّ","الواو","الفاء"],"a":0},{"k":"mcq","q":"إذا أردت أن تعبّر عن إجابتك السريعة بعد السؤال مباشرة فماذا تقول؟","o":["أفكّرُ فأجيبُ.","أفكّرُ ثمّ أجيبُ."],"a":0,"h":"الفاء للترتيب دون مهلة."},{"k":"fill","q":"يبذرُ الفلاحُ الحبَّ ___ يحصدُ الزرعَ.","o":["ثُمّ","الواو"],"a":0,"h":"بين البذر والحصاد مدة طويلة."},{"k":"fill","q":"يحبُّ العراقيون العلمَ و___.","o":["الأدبَ","الأدبُ","الأدبِ"],"a":0,"h":"المعطوف على المنصوب منصوب."},{"k":"fill","q":"أكلَ الطفلُ تفاحًا ثمّ ___.","o":["عنبًا","عنبٌ","عنبٍ"],"a":0},{"k":"mcq","q":"ما إعراب «الليلُ» في: الخيلُ والليلُ والبيداءُ تعرفني؟","o":["معطوف على الخيل مرفوع","مفعول به منصوب","اسم مجرور"],"a":0},{"k":"order","q":"قرأ التلاميذ البيت بهذا الترتيب (فقرأ وليدٌ فحمزةُ فعبدُالله). رتّبهم:","o":["وليد","حمزة","عبدالله"]}]}]}],"title":"قواعد اللغة العربية","color":"#c2410c","color2":"#f59f00","soft":"#fff4e6","gradeName":"الصف الخامس الابتدائي","digits":"ar"};</script>
+<script>/* Copyright (c) 2026 Prof. Dr. Imad Mohammed Farhan Aldulaimi (GitHub: imadmfas). All rights reserved.
+ * حقوق الملكية الفكرية محفوظة © 2026 — المؤلف والمطوّر: أ.د. عماد محمد فرحان الدليمي
+ * محرك كتب الألعاب للصفوف الابتدائية (الثاني إلى الخامس) في «اللوح المحاور».
+ * البيانات في window.BOOK، والتقدّم في localStorage على مفتاح kg-prog-<id> بالصيغة التي تقرؤها البوابة. */
+(() => {
+'use strict';
+const B = window.BOOK;
+const $ = (s, r = document) => r.querySelector(s);
+const el = (t, c, h) => { const e = document.createElement(t); if (c) e.className = c; if (h != null) e.innerHTML = h; return e; };
+const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const IND = B.digits !== 'latin';
+const dg = (s) => (IND ? String(s).replace(/[0-9]/g, (d) => '٠١٢٣٤٥٦٧٨٩'[d]) : String(s));
+const AR = (n) => String(n).replace(/[0-9]/g, (d) => '٠١٢٣٤٥٦٧٨٩'[d]);
+const latin = (s) => /[A-Za-z]/.test(s || '') && !/[؀-ۿ]/.test(s || '');
+const T = (s) => { const t = dg(esc(s)); return latin(s) ? `<span class="en">${t}</span>` : t; };
+const shuffle = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const EN = B.subject === 'english';
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} },
+};
+const PK = 'kg-prog-' + B.id, SK = 'pg-settings', CK = 'pg-coins';
+let prog = store.get(PK, {});
+let sets = Object.assign({ sound: true, voice: true, calm: false, big: false }, store.get(SK, {}));
+const saveSets = () => { store.set(SK, sets); document.body.classList.toggle('calm', sets.calm); document.body.classList.toggle('big', sets.big); };
+const AVATARS = [['🦁', '#ffe8cc'], ['🐯', '#fff3bf'], ['🐼', '#e9ecef'], ['🦊', '#ffe3e3'], ['🐰', '#f3d9fa'], ['🐢', '#d3f9d8'], ['🦉', '#e5dbff'], ['🐬', '#d0ebff'], ['🐝', '#fff9db'], ['🦋', '#c5f6fa'], ['🚀', '#dbe4ff'], ['⭐', '#fff0f6']];
+let profile = store.get('allawh-profile', null);
+
+/* ---------- الأصوات ---------- */
+let AC = null;
+const beep = (f, d = 0.12, type = 'sine', vol = 0.12, to = null, delay = 0) => {
+  if (!sets.sound) return;
+  try {
+    AC = AC || new (window.AudioContext || window.webkitAudioContext)();
+    const o = AC.createOscillator(), g = AC.createGain(), t = AC.currentTime + delay;
+    o.type = type; o.frequency.setValueAtTime(f, t); if (to) o.frequency.exponentialRampToValueAtTime(to, t + d);
+    g.gain.setValueAtTime(vol, t); g.gain.exponentialRampToValueAtTime(0.001, t + d);
+    o.connect(g); g.connect(AC.destination); o.start(t); o.stop(t + d + 0.02);
+  } catch (e) {}
+};
+const SFX = {
+  tap: () => beep(660, 0.06, 'triangle', 0.07),
+  ok: () => [784, 988, 1319].forEach((f, i) => beep(f, 0.16, 'sine', 0.1, null, i * 0.07)),
+  no: () => { beep(220, 0.18, 'sawtooth', 0.05, 150); },
+  pop: () => { beep(900, 0.08, 'square', 0.05, 200); },
+  win: () => [523, 659, 784, 1047, 1319, 1568].forEach((f, i) => beep(f, 0.22, 'triangle', 0.09, null, i * 0.1)),
+  coin: () => { beep(988, 0.08, 'square', 0.05); beep(1319, 0.2, 'square', 0.05, null, 0.08); },
+  whoosh: () => beep(300, 0.25, 'sine', 0.05, 1200),
+};
+// نطق النصوص بصوت الجهاز. الآيات لا تُنطق آليًا أبدًا: لها تسجيل الشيخ عبد الباسط عبد الصمد.
+const Voice = {
+  audio: new Audio(),
+  stop() { try { speechSynthesis.cancel(); } catch (e) {} try { this.audio.pause(); } catch (e) {} },
+  say(text, lang) {
+    if (!sets.voice || !text || !window.speechSynthesis) return;
+    this.stop();
+    const clean = String(text).replace(/___+/g, lang === 'en' ? ' blank ' : ' فراغ ').replace(/[﴿﴾«»]/g, '');
+    const u = new SpeechSynthesisUtterance(clean);
+    u.lang = lang === 'en' ? 'en-US' : 'ar-SA';
+    const vs = speechSynthesis.getVoices();
+    const v = vs.find((x) => x.lang && x.lang.toLowerCase().startsWith(lang === 'en' ? 'en' : 'ar') && /female|zira|salma|laila|hoda|mariam|samantha|google/i.test(x.name)) || vs.find((x) => x.lang && x.lang.toLowerCase().startsWith(lang === 'en' ? 'en' : 'ar'));
+    if (v) u.voice = v;
+    u.rate = lang === 'en' ? 0.85 : 0.9;
+    try { speechSynthesis.speak(u); } catch (e) {}
+  },
+  auto(text) { this.say(text, latin(text) ? 'en' : 'ar'); },
+  file(src) { this.stop(); this.audio.src = src; const p = this.audio.play(); if (p && p.catch) p.catch(() => {}); },
+};
+try { speechSynthesis.getVoices(); speechSynthesis.onvoiceschanged = () => {}; } catch (e) {}
+
+/* ---------- التقدّم ---------- */
+const lessons = [];
+B.units.forEach((u, ui) => u.lessons.forEach((l, li) => { l._u = ui; l._i = li; lessons.push(l); }));
+const starsOf = (id) => ((prog[id] && prog[id].stars) || []).length;
+const totalStars = () => Object.values(prog).reduce((n, x) => n + ((x && x.stars) || []).length, 0);
+const maxStars = () => (lessons.length + B.units.length) * 3;
+const coins = () => store.get(CK, 0);
+const addCoins = (n) => store.set(CK, coins() + n);
+const level = () => 1 + Math.floor(totalStars() / 12);
+function record(id, stars) {
+  const old = starsOf(id);
+  if (stars > old) prog[id] = { stars: Array(stars).fill(1), t: Date.now() };
+  else prog[id] = Object.assign(prog[id] || {}, { t: Date.now(), stars: (prog[id] && prog[id].stars) || [] });
+  store.set(PK, prog);
+  return Math.max(0, stars - old);
+}
+const nextLesson = () => lessons.find((l) => !starsOf(l.id)) || null;
+
+/* ---------- العوالم ---------- */
+const WORLDS = [
+  { n: 'الغابة المسحورة', e: '🌳', bg: 'linear-gradient(160deg,#d3f9d8,#8ce99a)', c: '#2b8a3e', d: ['🌲', '🍄', '🦋', '🌼'] },
+  { n: 'مملكة البحر', e: '🐠', bg: 'linear-gradient(160deg,#d0ebff,#74c0fc)', c: '#1971c2', d: ['🐚', '🐙', '🫧', '🐳'] },
+  { n: 'مدينة الفضاء', e: '🚀', bg: 'linear-gradient(160deg,#dbe4ff,#9775fa)', c: '#5f3dc4', d: ['🪐', '⭐', '🌙', '☄️'] },
+  { n: 'واحة الصحراء', e: '🐪', bg: 'linear-gradient(160deg,#fff3bf,#ffc078)', c: '#d9480f', d: ['🌴', '🏜️', '☀️', '🦂'] },
+  { n: 'مملكة الحلوى', e: '🍭', bg: 'linear-gradient(160deg,#fff0f6,#faa2c1)', c: '#c2255c', d: ['🍬', '🧁', '🍩', '🍓'] },
+  { n: 'القلعة الملكية', e: '🏰', bg: 'linear-gradient(160deg,#f3f0ff,#b197fc)', c: '#6741d9', d: ['👑', '🛡️', '🗝️', '🚩'] },
+  { n: 'جبال الثلج', e: '⛄', bg: 'linear-gradient(160deg,#e3fafc,#99e9f2)', c: '#0c8599', d: ['❄️', '🏔️', '🐧', '🎿'] },
+  { n: 'وادي الديناصورات', e: '🦕', bg: 'linear-gradient(160deg,#ebfbee,#c0eb75)', c: '#5c940d', d: ['🦖', '🌋', '🥚', '🌿'] },
+  { n: 'جزيرة الكنز', e: '🏝️', bg: 'linear-gradient(160deg,#fff9db,#ffe066)', c: '#e67700', d: ['💰', '🦜', '⚓', '🗺️'] },
+  { n: 'مدينة العلوم', e: '🔭', bg: 'linear-gradient(160deg,#e7f5ff,#a5d8ff)', c: '#1864ab', d: ['🔬', '🧪', '⚙️', '💡'] },
+  { n: 'حديقة الأزهار', e: '🌷', bg: 'linear-gradient(160deg,#fff5f5,#ffc9c9)', c: '#e03131', d: ['🌸', '🐞', '🌻', '🐝'] },
+  { n: 'جزر السحاب', e: '☁️', bg: 'linear-gradient(160deg,#f8f9fa,#d0bfff)', c: '#7048e8', d: ['🌈', '🎈', '🕊️', '☁️'] },
+];
+const QUIET = B.subject === 'islamic';
+const worldOf = (ui) => WORLDS[(ui + (B.worldShift || 0)) % WORLDS.length];
+
+/* ---------- الواجهة العامة ---------- */
+const app = $('#app');
+function topbar(title, back) {
+  return `<div class="top">${back ? `<button class="ib" data-go="${back}" aria-label="رجوع">➡️</button>` : ''}<span class="ttl">${esc(title)}</span>
+  <span class="chip st">⭐ ${AR(totalStars())}</span><span class="chip co">🪙 ${AR(coins())}</span>
+  <button class="ib" id="snd" aria-label="الصوت">${sets.voice ? '🔊' : '🔇'}</button><button class="ib" id="opt" aria-label="الإعدادات">⚙️</button></div>`;
+}
+function bindTop() {
+  app.querySelectorAll('[data-go]').forEach((b) => (b.onclick = () => { SFX.tap(); Voice.stop(); location.hash = b.dataset.go; }));
+  const s = $('#snd'); if (s) s.onclick = () => { sets.voice = !sets.voice; sets.sound = sets.voice; saveSets(); s.textContent = sets.voice ? '🔊' : '🔇'; if (!sets.voice) Voice.stop(); };
+  const o = $('#opt'); if (o) o.onclick = openSettings;
+}
+function avHTML() {
+  const [e, bg] = AVATARS[(profile && profile.av) || 0] || AVATARS[0];
+  return `<span class="av" style="--bg:${bg}">${e}</span>`;
+}
+function confetti(n = 26) {
+  if (sets.calm || QUIET) return;
+  const E = ['🎉', '⭐', '✨', '🎈', '🌟', '💫', '🍬'];
+  for (let i = 0; i < n; i++) {
+    const c = el('span', 'conf', E[i % E.length]);
+    c.style.left = Math.random() * 100 + 'vw'; c.style.animationDelay = Math.random() * 0.5 + 's'; c.style.fontSize = 16 + Math.random() * 20 + 'px';
+    document.body.appendChild(c); setTimeout(() => c.remove(), 2400);
+  }
+}
+function flash(text, col) { const f = el('div', 'feedback', text); if (col) f.style.color = col; document.body.appendChild(f); setTimeout(() => f.remove(), 950); }
+const PRAISE = EN ? ['Great!', 'Well done!', 'Super!', 'Excellent!'] : ['أحسنت!', 'رائع!', 'ممتاز!', 'بطل!', 'مذهل!'];
+const TRY = EN ? 'Try again' : 'حاول مرة أخرى';
+
+/* ---------- الخريطة ---------- */
+function viewMap() {
+  const nx = nextLesson();
+  const ts = totalStars(), lv = level();
+  let h = topbar(B.title + ' — ' + B.gradeName, '');
+  h += `<div class="hero">${avHTML()}<div style="flex:1;position:relative;z-index:1"><h1>${profile ? 'أهلًا ' + esc(profile.name) : 'أهلًا بك يا بطل'}!</h1>
+    <p>${esc(B.title)} · ${esc(B.gradeName)}</p>
+    <div class="lv"><span class="chip">🏅 المستوى ${AR(lv)}</span><span class="chip st">⭐ ${AR(ts)} من ${AR(maxStars())}</span></div>
+    <div class="xpbar"><i style="width:${Math.min(100, Math.round((ts / maxStars()) * 100))}%"></i></div></div></div>
+    <div class="row" style="margin-top:0">${nx ? `<button class="btn go" data-go="#/s/${nx.id}">▶ تابع: ${esc(nx.title)}</button>` : '<span class="chip st">🏆 أنهيت كل المراحل!</span>'}<button class="btn alt" data-go="#/bag">🎒 حقيبتي</button>${profile ? '' : '<button class="btn alt" id="mkp">✏️ اكتب اسمك</button>'}</div>`;
+  B.units.forEach((u, ui) => {
+    const w = worldOf(ui);
+    const done = u.lessons.filter((l) => starsOf(l.id)).length;
+    h += `<section class="world" style="--wbg:${w.bg}" id="w${ui}">
+      ${w.d.map((d, i) => `<span class="deco" style="top:${15 + ((i * 23) % 70)}%;${i % 2 ? 'left' : 'right'}:${4 + ((i * 7) % 12)}%;animation-delay:${i * 0.7}s">${d}</span>`).join('')}
+      <div class="wh"><span class="we">${w.e}</span><div><b>${esc(u.title)}</b><small>${w.n}</small></div><span class="ring">${AR(done)} / ${AR(u.lessons.length)}</span></div>
+      <div class="path">`;
+    u.lessons.forEach((l, li) => {
+      const s = starsOf(l.id), off = [0, 60, 0, -60][li % 4];
+      const isNext = nx && nx.id === l.id;
+      h += `<a class="node ${s ? 'done' : ''} ${isNext ? 'cur' : ''}" href="#/s/${l.id}" style="--nc:${w.c};transform:translateX(${off}px)">
+        ${isNext ? `<span class="me">${AVATARS[(profile && profile.av) || 0][0]}</span>` : ''}
+        <span class="dot"><span class="n">${AR(li + 1)}</span>${l.e || w.e}</span>
+        <span class="stars">${[1, 2, 3].map((k) => `<span class="${k <= s ? 'on' : ''}">★</span>`).join('')}</span>
+        <span class="nt">${T(l.title)}</span></a>`;
+    });
+    const bs = starsOf('boss' + ui);
+    h += `<a class="node boss ${bs ? 'done' : ''}" href="#/b/${ui}" style="--nc:#e67700"><span class="dot">${bs ? '🏆' : '👑'}</span>
+      <span class="stars">${[1, 2, 3].map((k) => `<span class="${k <= bs ? 'on' : ''}">★</span>`).join('')}</span><span class="nt">تحدّي ${esc(w.n)}</span></a></div></section>`;
+  });
+  h += `<p class="foot">${esc(B.sourceNote || '')}<br>إعداد البروفيسور عماد محمد فرحان، باستعمال المساعد الذكي كلاود (Claude)</p>`;
+  app.innerHTML = h; bindTop();
+  const m = $('#mkp'); if (m) m.onclick = openProfile;
+  app.querySelectorAll('.path').forEach(drawPath);
+  if (nx && !sessionStorage.getItem('pg-scrolled-' + B.id)) { sessionStorage.setItem('pg-scrolled-' + B.id, 1); const n = app.querySelector('.node.cur'); if (n) setTimeout(() => n.scrollIntoView({ block: 'center', behavior: 'smooth' }), 300); }
+}
+function drawPath(p) {
+  const nodes = [...p.querySelectorAll('.dot')]; if (nodes.length < 2) return;
+  const r0 = p.getBoundingClientRect();
+  const pts = nodes.map((d) => { const r = d.getBoundingClientRect(); return [r.left - r0.left + r.width / 2, r.top - r0.top + r.height / 2]; });
+  let d = `M${pts[0][0]} ${pts[0][1]}`;
+  for (let i = 1; i < pts.length; i++) { const [x0, y0] = pts[i - 1], [x1, y1] = pts[i]; const my = (y0 + y1) / 2; d += ` C${x0} ${my} ${x1} ${my} ${x1} ${y1}`; }
+  const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); s.setAttribute('class', 'line');
+  s.innerHTML = `<path d="${d}" fill="none" stroke="#ffffffcc" stroke-width="14" stroke-linecap="round"/><path d="${d}" fill="none" stroke="#00000030" stroke-width="5" stroke-dasharray="2 14" stroke-linecap="round"/>`;
+  p.prepend(s);
+}
+
+/* ---------- الحقيبة: الملصقات والكؤوس ---------- */
+function viewBag() {
+  let h = topbar('🎒 حقيبتي', '#/');
+  const got = lessons.filter((l) => starsOf(l.id));
+  h += `<div class="hero">${avHTML()}<div style="position:relative;z-index:1"><h1>حقيبة ${profile ? esc(profile.name) : 'البطل'}</h1><p>${AR(got.length)} ملصقًا من ${AR(lessons.length)} · ${AR(B.units.filter((u, ui) => starsOf('boss' + ui)).length)} كأسًا من ${AR(B.units.length)}</p></div></div>`;
+  B.units.forEach((u, ui) => {
+    const w = worldOf(ui), bs = starsOf('boss' + ui);
+    h += `<div class="card"><h3>${w.e} ${esc(u.title)}</h3><div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px">${u.lessons.map((l) => {
+      const s = starsOf(l.id);
+      return `<a href="#/s/${l.id}" title="${esc(l.title)}" style="width:64px;height:64px;border-radius:16px;display:grid;place-items:center;font-size:34px;background:${s ? '#fff9db' : '#f1f3f5'};box-shadow:0 4px 0 ${s ? '#f0c419' : '#dee2e6'};${s ? '' : 'filter:grayscale(1);opacity:.45'}">${l.e || w.e}</a>`;
+    }).join('')}<a href="#/b/${ui}" style="width:64px;height:64px;border-radius:16px;display:grid;place-items:center;font-size:34px;background:${bs ? '#ffe066' : '#f1f3f5'};${bs ? '' : 'filter:grayscale(1);opacity:.45'}">🏆</a></div></div>`;
+  });
+  app.innerHTML = h; bindTop(); window.scrollTo(0, 0);
+}
+
+/* ---------- المرحلة: تعلّم ---------- */
+function learnCard(c) {
+  const say = (t, lang) => `<button class="say" data-say="${esc(t)}" data-lang="${lang || (latin(t) ? 'en' : 'ar')}" aria-label="استمع">🔊</button>`;
+  switch (c.t) {
+    case 'ayah': {
+      const txt = c.text || '';
+      return `<div class="card ayah">${txt}<button class="say" data-ayah="${esc((c.files || []).join(','))}" aria-label="استمع إلى التلاوة">🔊</button><span class="rec">${esc(c.ref || '')} — بصوت الشيخ عبد الباسط عبد الصمد</span></div>`;
+    }
+    case 'word': return `<div class="card word">${say(c.w + '. ' + (c.d || ''))}<b>${T(c.w)}</b><span>${T(c.d || '')}</span></div>`;
+    case 'rule': return `<div class="card rule p">${say(c.x)}${T(c.x)}</div>`;
+    case 'eg': return `<div class="card eg p">${say(c.x)}${T(c.x)}</div>`;
+    case 'en': return `<div class="card en p">${say(c.x, 'en')}<span class="en">${esc(c.x)}</span>${c.ar ? `<span class="ar">${T(c.ar)}</span>` : ''}</div>`;
+    case 'list': return `<div class="card list p">${say((c.title || '') + '. ' + (c.items || []).join('. '))}${c.title ? `<h3>${T(c.title)}</h3>` : ''}<ul>${(c.items || []).map((x) => `<li>${T(x)}</li>`).join('')}</ul></div>`;
+    case 'table': return `<div class="card tablec">${c.title ? `<h3>${T(c.title)}</h3>` : ''}<table>${c.head ? `<tr>${c.head.map((x) => `<th>${T(x)}</th>`).join('')}</tr>` : ''}${(c.rows || []).map((r) => `<tr>${r.map((x) => `<td>${T(x)}</td>`).join('')}</tr>`).join('')}</table></div>`;
+    case 'h': return `<h3 style="margin:16px 4px 8px;font-size:21px">${T(c.x)}</h3>`;
+    default: return `<div class="card p">${say(c.x || '')}${T(c.x || '')}</div>`;
+  }
+}
+function bindSay(root) {
+  root.querySelectorAll('[data-say]').forEach((b) => (b.onclick = (e) => { e.stopPropagation(); SFX.tap(); Voice.say(b.dataset.say, b.dataset.lang); }));
+  root.querySelectorAll('[data-ayah]').forEach((b) => (b.onclick = (e) => {
+    e.stopPropagation(); const fs = b.dataset.ayah.split(',').filter(Boolean); let i = 0;
+    const next = () => { if (i >= fs.length) return; Voice.file('audio/' + fs[i++]); Voice.audio.onended = next; };
+    Voice.audio.onended = null; next();
+  }));
+}
+function viewStage(id, tab) {
+  const l = lessons.find((x) => x.id === id); if (!l) return viewMap();
+  const w = worldOf(l._u), s = starsOf(l.id);
+  const hasLearn = l.learn && l.learn.length;
+  tab = tab || (hasLearn ? 'learn' : 'play');
+  let h = topbar(B.title, '#/');
+  h += `<div class="stagehead"><span class="em">${l.e || w.e}</span><div><h2>${T(l.title)}</h2><small>${esc(B.units[l._u].title)}${l.pages ? ' · صفحات الكتاب ' + dg(l.pages) : ''}</small>
+    <div class="stars">${[1, 2, 3].map((k) => `<span class="${k <= s ? 'on' : ''}">★</span>`).join('')}</div></div></div>`;
+  if (hasLearn) h += `<div class="tabs"><button aria-pressed="${tab === 'learn'}" data-tab="learn">📖 تعلّم</button><button aria-pressed="${tab === 'play'}" data-tab="play">🎮 العب (${AR(l.q.length)})</button></div>`;
+  if (tab === 'learn') {
+    h += `<div id="learn">${l.learn.map(learnCard).join('')}</div><div class="row"><button class="btn go" id="toPlay">🎮 هيا نلعب</button></div>`;
+  } else {
+    h += `<div class="card" style="text-align:center"><div style="font-size:60px">${w.e}</div><b style="font-size:22px">${AR(l.q.length)} ${l.q.length > 10 ? 'تحديًا' : 'تحديات'} في ${esc(w.n)}</b>
+      <p style="margin:6px 0">أجب من المحاولة الأولى لتجمع ثلاث نجوم ⭐⭐⭐</p><button class="btn go" id="start">▶ ابدأ اللعب</button></div>`;
+  }
+  app.innerHTML = h; bindTop(); bindSay(app);
+  app.querySelectorAll('[data-tab]').forEach((b) => (b.onclick = () => { SFX.tap(); Voice.stop(); viewStage(id, b.dataset.tab); }));
+  const tp = $('#toPlay'); if (tp) tp.onclick = () => { SFX.whoosh(); Voice.stop(); play(l.q, { id: l.id, title: l.title, back: '#/s/' + l.id, next: true, l }); };
+  const st = $('#start'); if (st) st.onclick = () => { SFX.whoosh(); play(l.q, { id: l.id, title: l.title, back: '#/s/' + l.id, next: true, l }); };
+  window.scrollTo(0, 0);
+}
+function viewBoss(ui) {
+  const u = B.units[ui]; if (!u) return viewMap();
+  const pool = shuffle(u.lessons.flatMap((l) => l.q.filter((q) => q.k !== 'match' && q.k !== 'sort')));
+  const qs = pool.slice(0, Math.min(10, pool.length));
+  play(qs, { id: 'boss' + ui, title: 'تحدّي ' + worldOf(ui).n, back: '#/', boss: true });
+}
+
+/* ---------- اللعب ---------- */
+let run = null;
+function play(qs, meta) {
+  run = { qs, meta, i: 0, perfect: 0, wrong: 0 };
+  location.hash = '#/p';
+}
+function viewPlay() {
+  if (!run) return viewMap();
+  const { qs, i } = run;
+  if (i >= qs.length) return finish();
+  const q = qs[i];
+  let h = topbar(run.meta.title, run.meta.back);
+  h += `<div class="playtop"><div class="prog"><i style="width:${Math.round((i / qs.length) * 100)}%"></i></div><b>${AR(i + 1)} / ${AR(qs.length)}</b></div><div class="qbox" id="qb"></div><div class="nextbar hide" id="nx"><button class="btn go">${EN ? 'Next ◀' : 'التالي ◀'}</button></div>`;
+  app.innerHTML = h; bindTop();
+  const box = $('#qb');
+  const ctx = { tries: 0, box, done: (first) => answered(q, first) };
+  (TPL[q.k] || TPL.mcq)(q, box, ctx);
+  bindSay(box);
+  if (sets.voice) setTimeout(() => { const qt = q.say || q.q; if (qt && run && run.qs[run.i] === q) Voice.auto(qt); }, 350);
+  window.scrollTo(0, 0);
+}
+function answered(q, first) {
+  if (first) { run.perfect++; SFX.ok(); flash(PRAISE[Math.floor(Math.random() * PRAISE.length)], '#2b8a3e'); confetti(10); }
+  else { run.wrong++; SFX.ok(); }
+  if (q.h) { const e = el('div', 'expl', '💡 ' + T(q.h)); $('#qb').appendChild(e); }
+  const nx = $('#nx'); nx.classList.remove('hide');
+  nx.querySelector('button').onclick = () => { SFX.tap(); Voice.stop(); run.i++; viewPlay(); };
+}
+function finish() {
+  const { qs, perfect, meta } = run;
+  const miss = qs.length - perfect;
+  const stars = miss <= Math.max(1, Math.round(qs.length * 0.1)) ? 3 : miss <= Math.round(qs.length * 0.35) ? 2 : 1;
+  const gained = record(meta.id, stars);
+  const c = stars * 5 + gained * 5 + (meta.boss ? 10 : 0); addCoins(c);
+  const nl = meta.l ? lessons[lessons.indexOf(meta.l) + 1] : null;
+  let h = topbar(meta.title, '#/');
+  h += `<div class="result"><div class="big">${meta.boss ? '🏆' : stars === 3 ? '🥇' : stars === 2 ? '🥈' : '🥉'}</div>
+    <div class="stars">${[1, 2, 3].map((k) => `<span class="${k <= stars ? 'on' : ''}">★</span>`).join('')}</div>
+    <h2>${stars === 3 ? 'مذهل! ثلاث نجوم' : stars === 2 ? 'رائع! نجمتان' : 'أحسنت! نجمة'}${profile ? ' يا ' + esc(profile.name) : ''}</h2>
+    <p>أجبت ${AR(perfect)} من ${AR(qs.length)} من المحاولة الأولى · ربحت 🪙 ${AR(c)}</p>
+    ${meta.l && meta.l.e ? `<div class="card" style="display:inline-block;padding:10px 26px"><span style="font-size:48px">${meta.l.e}</span><br><b>ملصق جديد في حقيبتك</b></div>` : ''}
+    <div class="row">${nl ? `<button class="btn go" data-go="#/s/${nl.id}">▶ المرحلة التالية</button>` : ''}<button class="btn alt" id="again">🔁 العب مرة أخرى</button><button class="btn alt" data-go="#/">🗺️ الخريطة</button></div></div>`;
+  app.innerHTML = h; bindTop(); SFX.win(); confetti(40);
+  if (sets.voice) Voice.say(stars === 3 ? 'مذهل! ثلاث نجوم' : 'أحسنت!', 'ar');
+  $('#again').onclick = () => { run = { qs: shuffle(qs), meta, i: 0, perfect: 0, wrong: 0 }; viewPlay(); };
+  run = null; history.replaceState(null, '', '#/r');
+}
+
+/* ---------- القوالب ---------- */
+const qHead = (q, tag) => `<span class="qtag">${tag}</span><button class="say" data-say="${esc(q.say || q.q || '')}" data-lang="${latin(q.say || q.q) ? 'en' : 'ar'}" aria-label="استمع">🔊</button>${q.q ? `<div class="qtext ${latin(q.q) ? 'en' : ''}">${T(q.q)}</div>` : ''}`;
+const COLORS = ['#e64980', '#4c6ef5', '#12b886', '#fd7e14', '#7950f2', '#f59f00'];
+function wrongFx(node, ctx) { ctx.tries++; SFX.no(); node.classList.add('shake'); setTimeout(() => node.classList.remove('shake'), 460); if (ctx.tries === 1) flash(TRY, '#c92a2a'); }
+const TPL = {
+  mcq(q, box, ctx) {
+    const skin = q.o.every((o) => String(o).length <= 18) && q.o.length <= 4 ? ['bal', 'cards', 'chest'][Math.floor(Math.random() * 3)] : 'cards';
+    const tag = skin === 'bal' ? '🎈 فرقع البالون الصحيح' : skin === 'chest' ? '💎 افتح الصندوق الصحيح' : '👆 اختر الجواب';
+    box.innerHTML = qHead(q, EN ? (skin === 'bal' ? '🎈 Pop the right balloon' : '👆 Choose') : tag);
+    const order = shuffle(q.o.map((o, i) => i));
+    const wrap = el('div', skin === 'bal' ? 'balloons' : 'opts');
+    order.forEach((oi, k) => {
+      const b = el('button', skin === 'bal' ? 'bal' : skin === 'chest' ? 'chest' : 'opt' + (latin(q.o[oi]) ? ' en' : ''), T(q.o[oi]));
+      if (skin === 'bal') b.style.background = COLORS[k % COLORS.length];
+      b.onclick = () => {
+        if (ctx.over) return;
+        Voice.stop();
+        if (oi === q.a) { ctx.over = true; b.classList.add('ok'); if (skin === 'bal') SFX.pop(); ctx.done(ctx.tries === 0); wrap.querySelectorAll('button').forEach((x) => (x.disabled = true)); }
+        else { b.classList.add('no'); b.disabled = true; wrongFx(b, ctx); if (ctx.tries >= 2) { const c = [...wrap.children][order.indexOf(q.a)]; c.classList.add('hint'); } }
+      };
+      wrap.appendChild(b);
+    });
+    box.appendChild(wrap);
+  },
+  tf(q, box, ctx) {
+    box.innerHTML = qHead(q, EN ? '✔️ True or False?' : '🚪 صح أم خطأ؟');
+    const w = el('div', 'tf');
+    [[true, EN ? 'True' : 'صح', '✅', 't'], [false, EN ? 'False' : 'خطأ', '❌', 'f']].forEach(([v, lab, ic, c]) => {
+      const b = el('button', 'opt ' + c, `<span>${ic}</span>${lab}`);
+      b.onclick = () => {
+        if (ctx.over) return;
+        if (v === q.a) { ctx.over = true; b.classList.add('ok'); ctx.done(ctx.tries === 0); }
+        else { b.classList.add('no'); wrongFx(b, ctx); ctx.tries = 2; ctx.over = true; [...w.children].find((x) => x !== b).classList.add('ok'); ctx.done(false); }
+      };
+      w.appendChild(b);
+    });
+    box.appendChild(w);
+  },
+  match(q, box, ctx) {
+    const mem = q.p.length >= 3 && q.p.length <= 5 && q.p.every((p) => String(p[0]).length < 24 && String(p[1]).length < 24) && Math.random() < 0.35;
+    if (mem) return TPL.memory(q, box, ctx);
+    box.innerHTML = qHead(q, EN ? '🔗 Match' : '🔗 صِل كل كلمة بما يناسبها');
+    const m = el('div', 'match'), L = el('div', 'col'), R = el('div', 'col');
+    const left = shuffle(q.p.map((p, i) => i)), right = shuffle(q.p.map((p, i) => i));
+    let sel = null, left_ok = 0;
+    const mk = (i, side) => {
+      const b = el('button', 'opt' + (latin(q.p[i][side]) ? ' en' : ''), T(q.p[i][side])); b.dataset.i = i; b.dataset.s = side;
+      b.onclick = () => {
+        if (b.classList.contains('ok')) return;
+        SFX.tap(); Voice.auto(q.p[i][side]);
+        if (!sel || sel.dataset.s === b.dataset.s) { if (sel) sel.classList.remove('sel'); sel = b; b.classList.add('sel'); return; }
+        if (sel.dataset.i === b.dataset.i) {
+          [sel, b].forEach((x) => { x.classList.remove('sel'); x.classList.add('ok'); x.style.background = ['#d3f9d8', '#d0ebff', '#fff3bf', '#f3d9fa', '#ffe8cc', '#c5f6fa'][left_ok % 6]; });
+          sel = null; left_ok++; SFX.coin();
+          if (left_ok === q.p.length) ctx.done(ctx.tries <= 1);
+        } else { const s0 = sel; sel.classList.remove('sel'); sel = null; wrongFx(b, ctx); wrongFx(s0, { tries: 5 }); }
+      };
+      return b;
+    };
+    left.forEach((i) => L.appendChild(mk(i, 0))); right.forEach((i) => R.appendChild(mk(i, 1)));
+    m.append(L, R); box.appendChild(m);
+  },
+  memory(q, box, ctx) {
+    box.innerHTML = qHead(q, EN ? '🧠 Memory: find the pairs' : '🧠 لعبة الذاكرة: اقلب بطاقتين متناسبتين');
+    const cards = shuffle(q.p.flatMap((p, i) => [[i, 0], [i, 1]]));
+    const g = el('div', 'mem'); let open = [], found = 0, busy = false;
+    cards.forEach(([i, s]) => {
+      const b = el('button', 'opt back' + (latin(q.p[i][s]) ? ' en' : ''), T(q.p[i][s]));
+      b.onclick = () => {
+        if (busy || !b.classList.contains('back')) return;
+        SFX.tap(); b.classList.remove('back'); Voice.auto(q.p[i][s]); open.push([b, i]);
+        if (open.length === 2) {
+          busy = true;
+          const [[b1, i1], [b2, i2]] = open; open = [];
+          if (i1 === i2 && b1 !== b2) { setTimeout(() => { b1.classList.add('ok'); b2.classList.add('ok'); SFX.coin(); busy = false; found++; if (found === q.p.length) ctx.done(ctx.tries <= q.p.length); }, 350); }
+          else { ctx.tries++; setTimeout(() => { b1.classList.add('back'); b2.classList.add('back'); busy = false; }, 900); }
+        }
+      };
+      g.appendChild(b);
+    });
+    box.appendChild(g);
+  },
+  order(q, box, ctx) {
+    box.innerHTML = qHead(q, EN ? '🚂 Put in order' : '🚂 رتّب عربات القطار');
+    const slots = el('div', 'slots train'), pool = el('div', 'pool');
+    slots.innerHTML = `<span class="ph">🚂</span>`;
+    const picked = [];
+    const items = shuffle(q.o.map((o, i) => i));
+    const check = () => {
+      if (picked.length < q.o.length) return;
+      if (picked.every((v, k) => q.o[v] === q.o[k])) { ctx.over = true; slots.querySelectorAll('.opt').forEach((x) => x.classList.add('ok')); ctx.done(ctx.tries === 0); }
+      else {
+        wrongFx(slots, ctx);
+        if (ctx.tries >= 2) { ctx.over = true; slots.innerHTML = '<span class="ph">🚂</span>' + q.o.map((o) => `<span class="opt ok">${T(o)}</span>`).join(''); pool.innerHTML = ''; ctx.done(false); }
+        else setTimeout(() => { picked.length = 0; slots.querySelectorAll('.opt').forEach((x) => x.remove()); pool.querySelectorAll('.opt').forEach((x) => x.classList.remove('used')); }, 600);
+      }
+    };
+    items.forEach((i) => {
+      const b = el('button', 'opt' + (latin(q.o[i]) ? ' en' : ''), T(q.o[i]));
+      b.onclick = () => {
+        if (ctx.over || b.classList.contains('used')) return;
+        SFX.tap(); b.classList.add('used'); picked.push(i);
+        const c = el('button', 'opt' + (latin(q.o[i]) ? ' en' : ''), T(q.o[i]));
+        c.onclick = () => { if (ctx.over) return; const k = picked.indexOf(i); if (k >= 0) picked.splice(k, 1); c.remove(); b.classList.remove('used'); };
+        slots.appendChild(c); check();
+      };
+      pool.appendChild(b);
+    });
+    box.append(slots, pool);
+  },
+  fill(q, box, ctx) {
+    const parts = String(q.q).split(/_{3,}/);
+    const qq = Object.assign({}, q, { q: '' });
+    box.innerHTML = qHead(Object.assign(qq, { say: q.q }), EN ? '✏️ Fill in the blank' : '✏️ أكمل الفراغ');
+    const s = el('div', 'sentence' + (latin(q.q) ? ' en' : ''), T(parts[0]) + '<span class="blank">؟</span>' + T(parts.slice(1).join(' ')));
+    const pool = el('div', 'pool');
+    const order = shuffle(q.o.map((o, i) => i));
+    order.forEach((oi) => {
+      const b = el('button', 'opt' + (latin(q.o[oi]) ? ' en' : ''), T(q.o[oi]));
+      b.onclick = () => {
+        if (ctx.over) return;
+        if (oi === q.a) { ctx.over = true; const bl = s.querySelector('.blank'); bl.innerHTML = T(q.o[oi]); bl.classList.add('ok'); b.classList.add('ok'); ctx.done(ctx.tries === 0); }
+        else { b.classList.add('no'); b.disabled = true; wrongFx(b, ctx); if (ctx.tries >= 2) [...pool.children][order.indexOf(q.a)].classList.add('hint'); }
+      };
+      pool.appendChild(b);
+    });
+    box.append(s, pool);
+  },
+  sort(q, box, ctx) {
+    box.innerHTML = qHead(q, EN ? '🧺 Sort into baskets' : '🧺 ضع كل بطاقة في سلّتها');
+    const items = shuffle(q.items.map((x, i) => i));
+    const cur = el('div', 'sortq'), bins = el('div', 'bins');
+    let k = 0, miss = 0, wrongHere = 0;
+    const show = () => {
+      if (k >= items.length) { ctx.done(miss === 0); return; }
+      const it = q.items[items[k]]; wrongHere = 0;
+      cur.innerHTML = `<span class="opt${latin(it[0]) ? ' en' : ''}">${T(it[0])}</span>`;
+      if (sets.voice) Voice.auto(it[0]);
+    };
+    q.bins.forEach((bn, bi) => {
+      const b = el('button', 'bin', `${T(bn)}<span class="got"></span>`);
+      b.onclick = () => {
+        if (k >= items.length) return;
+        const it = q.items[items[k]];
+        if (it[1] === bi) { SFX.coin(); b.querySelector('.got').insertAdjacentHTML('beforeend', `<span>${T(it[0])}</span>`); bins.querySelectorAll('.bin').forEach((x) => x.classList.remove('hint')); k++; show(); }
+        else { wrongHere++; if (wrongHere === 1) miss++; ctx.tries++; SFX.no(); b.classList.add('shake'); setTimeout(() => b.classList.remove('shake'), 460); if (wrongHere >= 2) bins.children[it[1]].classList.add('hint'); }
+      };
+      bins.appendChild(b);
+    });
+    box.append(cur, bins); show();
+  },
+  num(q, box, ctx) {
+    box.innerHTML = qHead(q, EN ? '🔢 Type the answer' : '🔢 اكتب الجواب');
+    const ans = String(q.a).replace(/[٠-٩]/g, (d) => '٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/\s/g, '');
+    const disp = el('div', 'numdisp', '&nbsp;'); let v = '';
+    const extra = [...new Set(ans.replace(/[0-9]/g, '').split(''))];
+    const keys = ['7', '8', '9', 'del', '4', '5', '6', ...extra.slice(0, 1), '1', '2', '3', 'ok', '0', ...extra.slice(1, 3)];
+    if (!extra.length) keys.splice(7, 0, '');
+    const pad = el('div', 'pad');
+    const paint = () => { disp.textContent = v ? dg(v) : ' '; };
+    keys.forEach((k) => {
+      if (k === '') { pad.appendChild(el('span')); return; }
+      const b = el('button', k === 'ok' ? 'k-ok' : k === 'del' ? 'k-del' : '', k === 'ok' ? '✔' : k === 'del' ? '⌫' : dg(k));
+      if (k === 'ok') b.style.gridRow = 'span 2';
+      b.onclick = () => {
+        if (ctx.over) return; SFX.tap();
+        if (k === 'del') v = v.slice(0, -1);
+        else if (k === 'ok') {
+          if (!v) return;
+          if (v === ans || (+v === +ans && !isNaN(+ans))) { ctx.over = true; disp.classList.add('ok'); ctx.done(ctx.tries === 0); }
+          else { disp.classList.add('no'); wrongFx(disp, ctx); setTimeout(() => disp.classList.remove('no'), 500); v = ''; if (ctx.tries >= 2) { ctx.over = true; v = ans; paint(); disp.classList.add('ok'); ctx.done(false); return; } }
+        } else if (v.length < 14) v += k;
+        paint();
+      };
+      pad.appendChild(b);
+    });
+    paint(); box.append(disp, pad);
+  },
+  spell(q, box, ctx) {
+    box.innerHTML = qHead(q, EN ? '🔤 Spell the word' : '🔤 رتّب الحروف');
+    const word = String(q.a), letters = [...word.replace(/\s/g, '')];
+    const slots = el('div', 'slots' + (latin(word) ? ' en' : '')), pool = el('div', 'pool');
+    if (latin(word)) { slots.style.direction = 'ltr'; pool.style.direction = 'ltr'; }
+    const picked = [];
+    shuffle(letters.map((c, i) => i)).forEach((i) => {
+      const b = el('button', 'opt' + (latin(word) ? ' en' : ''), esc(letters[i]));
+      b.onclick = () => {
+        if (ctx.over || b.classList.contains('used')) return;
+        SFX.tap(); b.classList.add('used'); picked.push(i);
+        const c = el('span', 'opt', esc(letters[i])); slots.appendChild(c);
+        if (picked.length === letters.length) {
+          const got = picked.map((j) => letters[j]).join('');
+          if (got === letters.join('')) { ctx.over = true; slots.querySelectorAll('.opt').forEach((x) => x.classList.add('ok')); Voice.auto(word); ctx.done(ctx.tries === 0); }
+          else {
+            wrongFx(slots, ctx);
+            if (ctx.tries >= 2) { ctx.over = true; slots.innerHTML = letters.map((x) => `<span class="opt ok">${esc(x)}</span>`).join(''); ctx.done(false); }
+            else setTimeout(() => { picked.length = 0; slots.innerHTML = ''; pool.querySelectorAll('.opt').forEach((x) => x.classList.remove('used')); }, 600);
+          }
+        }
+      };
+      pool.appendChild(b);
+    });
+    box.append(slots, pool);
+  },
+};
+
+/* ---------- ملف الطالب والإعدادات ---------- */
+function openProfile() {
+  const d = el('dialog'); let pick = profile ? profile.av : 0;
+  d.innerHTML = `<h2 style="margin:0">اختر اسمك وصورتك</h2><input id="pn" maxlength="20" placeholder="اسمك" value="${esc(profile ? profile.name : '')}">
+    <div class="avs">${AVATARS.map((a, i) => `<button type="button" style="--bg:${a[1]}" data-i="${i}" aria-pressed="${i === pick}">${a[0]}</button>`).join('')}</div>
+    <div class="row"><button class="btn go" id="pok">حفظ</button><button class="btn alt" id="pno">إلغاء</button></div>`;
+  document.body.appendChild(d); d.showModal();
+  d.querySelector('.avs').onclick = (e) => { const b = e.target.closest('button'); if (!b) return; pick = +b.dataset.i; d.querySelectorAll('.avs button').forEach((x) => x.setAttribute('aria-pressed', x === b)); };
+  d.querySelector('#pok').onclick = () => { const n = d.querySelector('#pn').value.trim(); if (!n) return; profile = { name: n, av: pick, since: (profile && profile.since) || Date.now() }; store.set('allawh-profile', profile); d.close(); d.remove(); route(); };
+  d.querySelector('#pno').onclick = () => { d.close(); d.remove(); };
+}
+function openSettings() {
+  const d = el('dialog');
+  const row = (k, lab) => `<label style="display:flex;align-items:center;gap:10px;margin:10px 0;font-size:19px"><input type="checkbox" data-k="${k}" ${sets[k] ? 'checked' : ''} style="width:26px;height:26px;margin:0">${lab}</label>`;
+  d.innerHTML = `<h2 style="margin:0 0 6px">الإعدادات</h2>${row('voice', 'قراءة الأسئلة بصوت مسموع')}${row('sound', 'المؤثرات الصوتية')}${row('calm', 'هدوء: بلا قصاصات ولا زينة متحركة')}${row('big', 'تكبير الخط')}
+    <div class="row"><button class="btn alt" id="prof">✏️ اسمي وصورتي</button><button class="btn go" id="sok">تم</button></div>`;
+  document.body.appendChild(d); d.showModal();
+  d.querySelectorAll('[data-k]').forEach((c) => (c.onchange = () => { sets[c.dataset.k] = c.checked; saveSets(); }));
+  d.querySelector('#sok').onclick = () => { d.close(); d.remove(); route(); };
+  d.querySelector('#prof').onclick = () => { d.close(); d.remove(); openProfile(); };
+}
+
+/* ---------- التوجيه ---------- */
+function route() {
+  profile = store.get('allawh-profile', null); prog = store.get(PK, {});
+  const h = location.hash.replace(/^#\/?/, '').split('/');
+  if (h[0] === 's' && h[1]) return viewStage(decodeURIComponent(h[1]));
+  if (h[0] === 'b' && h[1] != null) return viewBoss(+h[1]);
+  if (h[0] === 'p') return viewPlay();
+  if (h[0] === 'r') return;
+  if (h[0] === 'bag') return viewBag();
+  Voice.stop(); viewMap();
+}
+document.documentElement.style.setProperty('--a', B.color || '#e5484d');
+document.documentElement.style.setProperty('--b', B.color2 || '#3aa0e0');
+document.documentElement.style.setProperty('--soft', B.soft || '#fff5f5');
+saveSets();
+window.addEventListener('hashchange', route);
+route();
+// للاختبار الآلي: يحلّ السؤال الحالي
+window.__pg = { B, TPL, get run() { return run; }, lessons };
+})();
+</script>
+</body></html>

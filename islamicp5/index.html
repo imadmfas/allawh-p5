@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>التربية الإسلامية — الصف الخامس الابتدائي | اللوح المحاور</title>
+<meta name="description" content="كتاب التربية الإسلامية لـالصف الخامس الابتدائي على شكل لعبة مراحل ونجوم، مجانًا في منصة اللوح المحاور.">
+<meta name="theme-color" content="#2b8a3e">
+<link rel="preload" href="fonts/noto-naskh-arabic-arabic-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:Naskh;src:url(fonts/noto-naskh-arabic-arabic-500-normal.woff2) format('woff2');font-weight:400 500;font-display:swap}
+@font-face{font-family:Naskh;src:url(fonts/noto-naskh-arabic-arabic-700-normal.woff2) format('woff2');font-weight:600 900;font-display:swap}
+@font-face{font-family:Kid;src:url(fonts/andika-latin-400-normal.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Kid;src:url(fonts/andika-latin-700-normal.woff2) format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:Mushaf;src:url(fonts/scheherazade-new-arabic-400-normal.woff2) format('woff2');font-display:swap}
+:root{--a:#e5484d;--b:#3aa0e0;--soft:#fff5f5;--ink:#2b2140;--card:#fff;--ok:#2f9e44;--bad:#e03131;--gold:#fab005;--r:22px}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;min-height:100%}
+body{font-family:Naskh,Kid,Tahoma,sans-serif;color:var(--ink);background:linear-gradient(180deg,var(--soft),#fff 60%);font-size:19px;line-height:1.75;overscroll-behavior:none}
+body.big{font-size:22px}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+.en{font-family:Kid,Tahoma,sans-serif;direction:ltr;unicode-bidi:isolate}
+.hide{display:none!important}
+#app{max-width:980px;margin:0 auto;padding:0 12px 120px}
+/* الشريط العلوي */
+.top{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:8px;padding:8px 4px;background:rgba(255,255,255,.88);backdrop-filter:blur(8px);border-bottom:2px solid #0000000d;margin:0 -12px 10px;padding-inline:12px}
+.top .ib{width:46px;height:46px;border-radius:14px;background:#fff;box-shadow:0 2px 0 #0002,0 0 0 2px #0000000f inset;font-size:22px;display:grid;place-items:center}
+.top .ttl{flex:1;font-weight:800;font-size:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chip{display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:99px;background:#fff;box-shadow:0 0 0 2px #0000000f inset;font-weight:800;font-size:16px}
+.chip.st{color:#b07800}.chip.co{color:#c2410c}
+/* البطل */
+.hero{display:flex;align-items:center;gap:14px;padding:14px;border-radius:var(--r);background:linear-gradient(135deg,var(--a),var(--b));color:#fff;box-shadow:0 8px 0 #0000001f;margin:6px 0 16px;position:relative;overflow:hidden}
+.hero:after{content:'';position:absolute;inset:auto -40px -60px auto;width:180px;height:180px;border-radius:50%;background:#ffffff26}
+.av{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;font-size:42px;background:var(--bg,#fff3bf);box-shadow:0 0 0 4px #fff,0 6px 0 #0003;flex:none}
+.hero h1{margin:0;font-size:24px;line-height:1.3}
+.hero p{margin:2px 0 0;opacity:.95;font-size:16px}
+.hero .lv{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.hero .chip{background:#ffffffe6;color:var(--ink)}
+.xpbar{height:12px;border-radius:9px;background:#ffffff55;margin-top:8px;overflow:hidden}.xpbar i{display:block;height:100%;background:#fff;border-radius:9px}
+/* العوالم */
+.world{border-radius:28px;padding:16px 12px 22px;margin:0 0 20px;position:relative;overflow:hidden;background:var(--wbg);box-shadow:0 8px 0 #0000001a}
+.world .wh{display:flex;align-items:center;gap:10px;position:relative;z-index:2;background:#ffffffd9;border-radius:18px;padding:8px 12px}
+.world .wh .we{font-size:38px}
+.world .wh b{display:block;font-size:19px;line-height:1.4}
+.world .wh small{display:block;opacity:.75;font-size:15px}
+.world .ring{margin-inline-start:auto;font-weight:900;font-size:15px;background:#fff;border-radius:99px;padding:3px 10px;white-space:nowrap}
+.deco{position:absolute;font-size:34px;opacity:.55;pointer-events:none;z-index:1;animation:bob 5s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-8px) rotate(6deg)}}
+.path{position:relative;z-index:2;padding-top:10px}
+.path svg.line{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.node{position:relative;display:flex;flex-direction:column;align-items:center;width:150px;margin:6px auto 4px;text-align:center}
+.node .dot{width:86px;height:86px;border-radius:50%;display:grid;place-items:center;font-size:36px;background:#fff;box-shadow:0 7px 0 var(--nc,#c92a2a),0 0 0 6px #ffffffb3;transition:transform .15s;position:relative}
+.node:active .dot{transform:translateY(5px);box-shadow:0 2px 0 var(--nc),0 0 0 6px #ffffffb3}
+.node.done .dot{background:#fff9db}
+.node.cur .dot{animation:pulse 1.6s infinite}
+@keyframes pulse{50%{box-shadow:0 7px 0 var(--nc),0 0 0 14px #ffffff80}}
+.node .n{position:absolute;top:-6px;inset-inline-start:-6px;background:var(--nc);color:#fff;border-radius:99px;min-width:30px;height:30px;font-size:15px;font-weight:900;display:grid;place-items:center;box-shadow:0 0 0 3px #fff}
+.node .nt{margin-top:8px;font-weight:800;font-size:15px;line-height:1.35;background:#ffffffe6;border-radius:12px;padding:2px 8px;max-width:170px}
+.stars{color:#ced4da;font-size:20px;letter-spacing:1px;line-height:1}.stars .on{color:var(--gold);text-shadow:0 2px 0 #b07800}
+.node .me{position:absolute;top:-34px;font-size:34px;filter:drop-shadow(0 3px 0 #0003);animation:hop 1.2s infinite}
+@keyframes hop{50%{transform:translateY(-8px)}}
+.node.boss .dot{border-radius:26px;width:100px;height:92px;font-size:44px;background:linear-gradient(#fff3bf,#ffd43b)}
+/* الأزرار */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:58px;padding:8px 22px;border-radius:18px;font-weight:800;font-size:20px;background:var(--a);color:#fff;box-shadow:0 6px 0 #0000003b;transition:transform .1s}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 #0000003b}
+.btn.alt{background:#fff;color:var(--ink);box-shadow:0 6px 0 #0002,0 0 0 2px #0000001a inset}
+.btn.go{background:var(--ok)}
+.btn.gold{background:linear-gradient(#ffd43b,#fab005);color:#4a2c00}
+.row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:16px 0}
+/* التعلّم */
+.stagehead{display:flex;align-items:center;gap:12px;margin:4px 0 12px}
+.stagehead .em{font-size:44px}
+.stagehead h2{margin:0;font-size:23px;line-height:1.35}
+.stagehead small{opacity:.7;font-size:15px}
+.tabs{display:flex;gap:8px;margin-bottom:12px}
+.tabs button{flex:1;min-height:54px;border-radius:16px;background:#fff;font-weight:800;box-shadow:0 0 0 2px #0000001a inset}
+.tabs button[aria-pressed=true]{background:var(--b);color:#fff;box-shadow:0 5px 0 #0003}
+.card{background:var(--card);border-radius:var(--r);padding:14px 16px;margin:0 0 12px;box-shadow:0 5px 0 #0000001a,0 0 0 2px #0000000d inset;position:relative}
+.card .say{position:absolute;top:8px;inset-inline-end:8px;width:44px;height:44px;border-radius:50%;background:var(--soft);font-size:20px}
+.card.p{padding-inline-end:60px}
+.card.rule{background:linear-gradient(135deg,#fff9db,#fff);box-shadow:0 5px 0 #f0c419,0 0 0 2px #f0c41955 inset}
+.card.rule:before{content:'💡';font-size:26px;margin-inline-end:6px}
+.card.eg{background:#e7f5ff}
+.card.eg:before{content:'مثال';display:inline-block;background:#1c7ed6;color:#fff;border-radius:9px;padding:0 10px;font-size:15px;margin-inline-end:8px;font-weight:800}
+.card.word{display:flex;gap:10px;align-items:center;background:#f3f0ff}
+.card.word b{font-size:24px;color:#5f3dc4}
+.card.list ul{margin:6px 0 0;padding-inline-start:22px}
+.card.list li{margin:4px 0}
+.card h3{margin:0 0 4px;font-size:19px}
+.ayah{font-family:Mushaf,Naskh,serif;font-size:30px;line-height:2.1;text-align:center;background:linear-gradient(#fffdf5,#fff8e6);box-shadow:0 5px 0 #e9c46a,0 0 0 3px #e9c46a66 inset}
+.ayah .am{font-size:.8em;color:#9c6b00}
+.ayah .rec{display:block;font-family:Naskh;font-size:14px;opacity:.75;margin-top:4px}
+.card.en{background:#edf2ff;font-size:21px}
+.card.en .ar{display:block;direction:rtl;font-family:Naskh;font-size:16px;opacity:.75}
+.tablec{overflow:auto}
+.tablec table{border-collapse:collapse;width:100%;font-size:17px}
+.tablec td,.tablec th{border:2px solid #e9ecef;padding:6px 8px;text-align:center}
+.tablec th{background:var(--soft)}
+/* اللعب */
+.playtop{display:flex;align-items:center;gap:10px;margin:4px 0 10px}
+.prog{flex:1;height:18px;border-radius:12px;background:#e9ecef;overflow:hidden;box-shadow:0 0 0 2px #0000000f inset}
+.prog i{display:block;height:100%;background:linear-gradient(90deg,var(--b),var(--a));border-radius:12px;transition:width .4s}
+.qbox{background:#fff;border-radius:26px;padding:16px 16px 18px;box-shadow:0 7px 0 #0000001c,0 0 0 2px #0000000d inset;position:relative;min-height:300px}
+.qtag{display:inline-flex;gap:6px;align-items:center;background:var(--soft);border-radius:99px;padding:2px 12px;font-weight:800;font-size:15px;margin-bottom:6px}
+.qtext{font-size:23px;font-weight:700;line-height:1.7;margin:4px 0 14px;padding-inline-end:52px}
+.qtext.en,.opt.en{font-size:24px}
+.qbox .say{position:absolute;top:14px;inset-inline-end:14px;width:50px;height:50px;border-radius:50%;background:var(--soft);font-size:24px}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}
+.opt{min-height:66px;border-radius:18px;background:#fff;padding:10px 14px;font-weight:700;font-size:21px;box-shadow:0 6px 0 #0000002b,0 0 0 3px #0000001a inset;text-align:center;line-height:1.5;transition:transform .12s,background .2s}
+.opt:active{transform:translateY(4px)}
+.opt.ok{background:#d3f9d8;box-shadow:0 6px 0 #2b8a3e,0 0 0 3px #2b8a3e inset}
+.opt.no{background:#ffe3e3;box-shadow:0 6px 0 #c92a2a,0 0 0 3px #c92a2a inset;opacity:.75}
+.opt.hint{animation:glow 1s infinite}
+@keyframes glow{50%{box-shadow:0 6px 0 #2b8a3e,0 0 0 6px #69db7c inset;background:#ebfbee}}
+.shake{animation:shake .45s}
+@keyframes shake{20%{transform:translateX(-9px)}40%{transform:translateX(8px)}60%{transform:translateX(-6px)}80%{transform:translateX(4px)}}
+/* بالونات */
+.balloons{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;padding:8px 0 4px}
+.bal{width:min(44%,190px);min-height:150px;border-radius:50% 50% 46% 46%/55% 55% 45% 45%;color:#fff;font-weight:800;font-size:20px;padding:20px 12px;display:grid;place-items:center;position:relative;box-shadow:inset -12px -16px 0 #0000001f,inset 10px 10px 0 #ffffff3d;animation:float 3.2s ease-in-out infinite;text-shadow:0 2px 0 #0004;line-height:1.4}
+.bal:after{content:'';position:absolute;bottom:-26px;left:50%;width:2px;height:26px;background:#8888}
+.bal:nth-child(2){animation-delay:.6s}.bal:nth-child(3){animation-delay:1.2s}.bal:nth-child(4){animation-delay:1.8s}
+@keyframes float{50%{transform:translateY(-12px)}}
+.bal.ok{animation:pop .5s forwards}
+@keyframes pop{60%{transform:scale(1.25)}100%{transform:scale(0);opacity:0}}
+.bal.no{filter:grayscale(.8);opacity:.6}
+.bal.hint{outline:6px solid #69db7c;outline-offset:4px}
+/* صناديق */
+.chest{display:flex;flex-direction:column;align-items:center;gap:4px;padding:12px;border-radius:20px;background:linear-gradient(#a0522d,#7a3e1f);color:#fff;box-shadow:0 7px 0 #4a2511;font-weight:800;font-size:20px;min-height:90px;justify-content:center;text-align:center}
+.chest:before{content:'🔒';font-size:26px}
+.chest.ok{background:linear-gradient(#ffe066,#fab005);color:#4a2c00}.chest.ok:before{content:'💎'}
+.chest.no{opacity:.55}.chest.hint{outline:6px solid #69db7c;outline-offset:3px}
+/* صح وخطأ */
+.tf{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.tf .opt{min-height:120px;font-size:30px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.tf .opt span{font-size:52px;line-height:1}
+.tf .t{background:#ebfbee}.tf .f{background:#fff5f5}
+/* توصيل */
+.match{display:grid;grid-template-columns:1fr 1fr;gap:10px 26px;position:relative}
+.match .col{display:flex;flex-direction:column;gap:10px}
+.match .opt{min-height:60px;font-size:19px}
+.match .opt.sel{background:#fff3bf;box-shadow:0 6px 0 #f08c00,0 0 0 3px #f08c00 inset}
+.match .opt.done{opacity:.95}
+.mem{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.mem .opt{min-height:96px;font-size:18px;perspective:600px}
+.mem .opt.back{background:linear-gradient(135deg,var(--a),var(--b));color:transparent;text-shadow:none}
+.mem .opt.back:after{content:'❓';color:#fff;font-size:34px}
+/* ترتيب وإكمال */
+.slots{display:flex;flex-wrap:wrap;gap:8px;min-height:74px;padding:10px;border-radius:18px;background:#f1f3f5;box-shadow:0 0 0 3px #dee2e6 inset;margin-bottom:12px;align-items:center}
+.slots.train .opt{border-radius:14px 14px 22px 22px;background:#fff3bf}
+.slots.train .opt:after{content:'⚫ ⚫';display:block;font-size:11px;letter-spacing:8px;margin-top:2px}
+.slots .ph{opacity:.5;font-size:16px;padding:0 6px}
+.pool{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.pool .opt,.slots .opt{min-height:56px;padding:8px 14px;font-size:20px}
+.pool .opt.used{visibility:hidden}
+.sentence{font-size:24px;line-height:2.2;font-weight:700;margin:6px 0 14px}
+.blank{display:inline-block;min-width:110px;border-bottom:4px dashed var(--b);text-align:center;color:var(--b);padding:0 6px}
+.blank.ok{border-bottom-color:var(--ok);color:var(--ok);border-bottom-style:solid}
+/* السلال */
+.sortq{display:flex;justify-content:center;margin:8px 0 18px;min-height:76px}
+.sortq .opt{font-size:22px;padding:10px 24px;background:#fff9db;animation:float 2.6s infinite}
+.bins{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.bin{min-height:130px;border-radius:12px 12px 34px 34px;background:linear-gradient(#ffd8a8,#f59f00);box-shadow:0 7px 0 #b35c00;padding:10px;font-weight:800;font-size:19px;display:flex;flex-direction:column;align-items:center;gap:6px;color:#4a2c00}
+.bin:before{content:'🧺';font-size:34px}
+.bin .got{display:flex;flex-wrap:wrap;gap:4px;justify-content:center}
+.bin .got span{background:#fff;border-radius:9px;padding:0 8px;font-size:14px}
+.bin.hint{outline:6px solid #69db7c;outline-offset:3px}
+/* الأرقام */
+.numdisp{font-size:clamp(26px,7vw,42px);font-weight:900;text-align:center;min-height:72px;border-radius:18px;background:#f1f3f5;margin-bottom:12px;letter-spacing:3px;box-shadow:0 0 0 3px #dee2e6 inset;direction:ltr}
+.numdisp.ok{background:#d3f9d8}.numdisp.no{background:#ffe3e3}
+.pad{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;direction:ltr;max-width:460px;margin:0 auto}
+.pad button{min-height:62px;border-radius:16px;background:#fff;font-size:28px;font-weight:900;box-shadow:0 5px 0 #0003,0 0 0 2px #0000001a inset}
+.pad button:active{transform:translateY(3px)}
+.pad .k-ok{background:var(--ok);color:#fff}.pad .k-del{background:#ffe3e3}
+.expl{margin-top:14px;padding:10px 14px;border-radius:16px;background:#e7f5ff;font-size:18px;box-shadow:0 0 0 2px #74c0fc inset}
+.nextbar{position:fixed;inset:auto 0 0 0;z-index:40;padding:12px;display:flex;justify-content:center;background:linear-gradient(transparent,#fff 40%)}
+.nextbar .btn{min-width:240px}
+/* النتيجة */
+.result{text-align:center;padding:20px 8px}
+.result .big{font-size:90px;line-height:1.1;animation:pop2 .8s}
+@keyframes pop2{0%{transform:scale(.2) rotate(-20deg)}70%{transform:scale(1.15)}100%{transform:none}}
+.result .stars{font-size:62px}
+.result .stars span{display:inline-block;animation:pop2 .6s backwards}
+.result .stars span:nth-child(2){animation-delay:.25s}.result .stars span:nth-child(3){animation-delay:.5s}
+.result h2{margin:8px 0;font-size:28px}
+.feedback{position:fixed;top:40%;left:50%;transform:translate(-50%,-50%);z-index:60;font-size:34px;font-weight:900;background:#fff;border-radius:22px;padding:10px 26px;box-shadow:0 10px 0 #0002;pointer-events:none;animation:fb .9s forwards}
+@keyframes fb{0%{transform:translate(-50%,-50%) scale(.3)}20%{transform:translate(-50%,-50%) scale(1.1)}80%{opacity:1}100%{opacity:0;transform:translate(-50%,-70%)}}
+.conf{position:fixed;z-index:70;pointer-events:none;font-size:22px;top:-30px;animation:fall 1.6s linear forwards}
+@keyframes fall{to{transform:translateY(105vh) rotate(540deg)}}
+/* ملف الطالب */
+dialog{border:0;border-radius:26px;padding:18px;max-width:440px;width:92vw;box-shadow:0 20px 60px #0005}
+dialog::backdrop{background:#0006}
+dialog input{width:100%;font:inherit;font-size:22px;padding:10px 14px;border-radius:14px;border:3px solid #dee2e6;margin:8px 0}
+.avs{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:8px 0 14px}
+.avs button{aspect-ratio:1;border-radius:50%;font-size:28px;background:var(--bg)}
+.avs button[aria-pressed=true]{box-shadow:0 0 0 4px var(--a)}
+.foot{text-align:center;font-size:14px;opacity:.7;margin-top:30px}
+.toolbar{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:6px 0 14px}
+.toolbar .chip{min-height:40px;cursor:pointer}
+@media (max-width:520px){.qtext{font-size:21px}.opt{font-size:19px}.node{width:130px}.node .dot{width:76px;height:76px;font-size:32px}.ayah{font-size:26px}.bal{min-height:130px;font-size:18px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+body.calm .deco,body.calm .conf{display:none}
+</style></head>
+<body><main id="app"></main>
+<script>window.BOOK={"id":"islamicp5","grade":"p5","subject":"islamic","edition":"الطبعة الثامنة 1446 هـ / 2024 م","units":[{"no":1,"title":"الوحدة الأولى","lessons":[{"id":"u1-l1","title":"من سورة الملك (آيات الحفظ من 1 - 6)","pages":"4-8","e":"📖","learn":[{"t":"ayah","s":67,"a":1,"b":12,"text":"بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ تَبَٰرَكَ ٱلَّذِى بِيَدِهِ ٱلْمُلْكُ وَهُوَ عَلَىٰ كُلِّ شَىْءٍۢ قَدِيرٌ <span class=\"am\">﴿١﴾</span> ٱلَّذِى خَلَقَ ٱلْمَوْتَ وَٱلْحَيَوٰةَ لِيَبْلُوَكُمْ أَيُّكُمْ أَحْسَنُ عَمَلًۭا ۚ وَهُوَ ٱلْعَزِيزُ ٱلْغَفُورُ <span class=\"am\">﴿٢﴾</span> ٱلَّذِى خَلَقَ سَبْعَ سَمَٰوَٰتٍۢ طِبَاقًۭا ۖ مَّا تَرَىٰ فِى خَلْقِ ٱلرَّحْمَٰنِ مِن تَفَٰوُتٍۢ ۖ فَٱرْجِعِ ٱلْبَصَرَ هَلْ تَرَىٰ مِن فُطُورٍۢ <span class=\"am\">﴿٣﴾</span> ثُمَّ ٱرْجِعِ ٱلْبَصَرَ كَرَّتَيْنِ يَنقَلِبْ إِلَيْكَ ٱلْبَصَرُ خَاسِئًۭا وَهُوَ حَسِيرٌۭ <span class=\"am\">﴿٤﴾</span> وَلَقَدْ زَيَّنَّا ٱلسَّمَآءَ ٱلدُّنْيَا بِمَصَٰبِيحَ وَجَعَلْنَٰهَا رُجُومًۭا لِّلشَّيَٰطِينِ ۖ وَأَعْتَدْنَا لَهُمْ عَذَابَ ٱلسَّعِيرِ <span class=\"am\">﴿٥﴾</span> وَلِلَّذِينَ كَفَرُوا۟ بِرَبِّهِمْ عَذَابُ جَهَنَّمَ ۖ وَبِئْسَ ٱلْمَصِيرُ <span class=\"am\">﴿٦﴾</span> إِذَآ أُلْقُوا۟ فِيهَا سَمِعُوا۟ لَهَا شَهِيقًۭا وَهِىَ تَفُورُ <span class=\"am\">﴿٧﴾</span> تَكَادُ تَمَيَّزُ مِنَ ٱلْغَيْظِ ۖ كُلَّمَآ أُلْقِىَ فِيهَا فَوْجٌۭ سَأَلَهُمْ خَزَنَتُهَآ أَلَمْ يَأْتِكُمْ نَذِيرٌۭ <span class=\"am\">﴿٨﴾</span> قَالُوا۟ بَلَىٰ قَدْ جَآءَنَا نَذِيرٌۭ فَكَذَّبْنَا وَقُلْنَا مَا نَزَّلَ ٱللَّهُ مِن شَىْءٍ إِنْ أَنتُمْ إِلَّا فِى ضَلَٰلٍۢ كَبِيرٍۢ <span class=\"am\">﴿٩﴾</span> وَقَالُوا۟ لَوْ كُنَّا نَسْمَعُ أَوْ نَعْقِلُ مَا كُنَّا فِىٓ أَصْحَٰبِ ٱلسَّعِيرِ <span class=\"am\">﴿١٠﴾</span> فَٱعْتَرَفُوا۟ بِذَنۢبِهِمْ فَسُحْقًۭا لِّأَصْحَٰبِ ٱلسَّعِيرِ <span class=\"am\">﴿١١﴾</span> إِنَّ ٱلَّذِينَ يَخْشَوْنَ رَبَّهُم بِٱلْغَيْبِ لَهُم مَّغْفِرَةٌۭ وَأَجْرٌۭ كَبِيرٌۭ <span class=\"am\">﴿١٢﴾</span>","files":["q-067001.mp3","q-067002.mp3","q-067003.mp3","q-067004.mp3","q-067005.mp3","q-067006.mp3","q-067007.mp3","q-067008.mp3","q-067009.mp3","q-067010.mp3","q-067011.mp3","q-067012.mp3"],"ref":"سُورَةُ المُلۡكِ ١–١٢"},{"t":"p","x":"آيات الحفظ من سورة الملك من الآية 1 إلى الآية 6."},{"t":"word","w":"تبارك","d":"كثُر خيره"},{"t":"word","w":"ليبلوكم","d":"ليختبركم"},{"t":"word","w":"العزيز","d":"الذي لا يُغلب"},{"t":"word","w":"طباقًا","d":"طبقة فوق أخرى"},{"t":"word","w":"تفاوت","d":"اختلاف"},{"t":"word","w":"فطور","d":"نقص"},{"t":"word","w":"كرّتين","d":"مرتين"},{"t":"word","w":"ينقلب","d":"يرجع"},{"t":"word","w":"خاسئًا","d":"خائبًا"},{"t":"word","w":"حسير","d":"عاجز"},{"t":"word","w":"رجومًا للشياطين","d":"منعًا للشياطين"},{"t":"word","w":"شهيقًا","d":"صوتًا مرعبًا"},{"t":"word","w":"تكاد تميّز من الغيظ","d":"تكاد تتقطّع من شدة الغضب"},{"t":"word","w":"فوج","d":"جماعة"},{"t":"word","w":"خزنتها","d":"الملائكة المكلفون بالإشراف على جهنم"},{"t":"word","w":"نذير","d":"نبيّ يحذّر من العقاب"},{"t":"word","w":"فسحقًا","d":"دمارًا"},{"t":"word","w":"السعير","d":"النار"},{"t":"list","title":"المعنى العام","items":["سُمّيت السورة بسورة الملك لأنها عرّفتنا أن السماء والشمس والقمر والإنسان والحيوان وكل ما في العالم مُلك الله، يسيّره بقدرته ورحمته، وهو على كل شيء قدير.","خلق الله الموت والحياة ليختبر الناس، فيجزي كل إنسان بعمله، ويعفو عن المذنبين إذا تركوا المعاصي وأطاعوه.","خلق الله سبع سماوات طباقًا بعضها فوق بعض، كاملة في نظامها لا نقص فيها، وذلك دليل على عظمة الله وقدرته.","زيّن الله السماء بالكواكب والنجوم التي تشبه المصابيح، ويستدل بها المسافرون، وتصدر منها الشهب التي تصدّ الشياطين.","يُلقى الكافرون في جهنم جماعة بعد جماعة، فيعترفون بذنوبهم لأنهم لم يتّبعوا الأنبياء.","المؤمنون الذين يخشون ربهم بالغيب لهم المغفرة والجنة والنعيم الكبير."]}],"q":[{"k":"mcq","q":"لماذا سُمّيت سورة الملك بهذا الاسم؟","o":["لأنها عرّفتنا أن كل ما في العالم مُلك الله","لأنها تتحدث عن ملك من الملوك","لأنها أول سورة في القرآن"],"a":0},{"k":"match","q":"صِل كل كلمة بمعناها","p":[["تبارك","كثُر خيره"],["ليبلوكم","ليختبركم"],["فطور","نقص"],["حسير","عاجز"],["السعير","النار"]]},{"k":"mcq","q":"لماذا خلق الله الموت والحياة؟","o":["ليختبر الناس أيهم أحسن عملًا","ليتعب الناس","ليتنافس الناس على المال"],"a":0},{"k":"fill","q":"خلق الله ___ سماوات طباقًا بعضها فوق بعض.","o":["سبع","خمس","ثلاث"],"a":0},{"k":"tf","q":"إذا نظر الإنسان مرات عديدة في السماوات فإنه يجد فيها نقصًا.","a":false,"h":"السماوات كاملة في نظامها لا نقص فيها، وذلك دليل على قدرة الله."},{"k":"mcq","q":"ما مصابيح السماء؟","o":["الكواكب والنجوم","الغيوم","الطيور"],"a":0},{"k":"tf","q":"يستدل المسافرون بالكواكب والنجوم.","a":true},{"k":"mcq","q":"ما الذي يصدّ الشياطين ويمنعها؟","o":["الشهب التي تصدر من الكواكب","المطر","الرياح"],"a":0},{"k":"match","q":"صِل كل كلمة بمعناها","p":[["فوج","جماعة"],["نذير","نبي يحذّر من العقاب"],["فسحقًا","دمارًا"],["شهيقًا","صوتًا مرعبًا"]]},{"k":"mcq","q":"ما مصير المؤمنين الذين يخشون ربهم بالغيب؟","o":["لهم المغفرة والأجر الكبير","لهم عذاب السعير","لا جزاء لهم"],"a":0},{"k":"tf","q":"يستطيع الإنسان أن يُخفي شيئًا عن الله تعالى.","a":false,"h":"الله يعلم كل شيء ولا يخفى عليه شيء."},{"k":"sort","q":"صنّف ما ورد في السورة","bins":["جزاء المؤمنين","جزاء الكافرين"],"items":[["المغفرة",0],["الأجر الكبير",0],["الجنة والنعيم",0],["عذاب جهنم",1],["عذاب السعير",1]]}]},{"id":"u1-l2","title":"في صفات الخالق (الله)","pages":"9-11","e":"☝️","learn":[{"t":"p","x":"خالق هذا الكون العظيم هو الله تعالى الواحد الأحد الذي ليس كمثله شيء. لو كان هناك أكثر من إله لفسد الكون واختلّ نظامه."},{"t":"rule","x":"أصل الإيمان هو توحيد الله تعالى وعدم الإشراك به، وتعظيمه وطاعته. التوحيد هو الأصل الذي يقوم عليه الدين، كما يقوم ساق الشجرة على أصله في الأرض."},{"t":"p","x":"الإيمان بالأنبياء واليوم الآخر والملائكة والكتب السماوية يأتي بعد الإيمان بوحدانية الله، لأن هذه الحقائق كلها صادرة عن الله الواحد الأحد."},{"t":"ayah","s":6,"a":102,"b":102,"text":"ذَٰلِكُمُ ٱللَّهُ رَبُّكُمْ ۖ لَآ إِلَٰهَ إِلَّا هُوَ ۖ خَٰلِقُ كُلِّ شَىْءٍۢ فَٱعْبُدُوهُ ۚ وَهُوَ عَلَىٰ كُلِّ شَىْءٍۢ وَكِيلٌۭ <span class=\"am\">﴿١٠٢﴾</span>","files":["q-006102.mp3"],"ref":"سُورَةُ الأَنۡعَامِ ١٠٢"},{"t":"list","title":"ما نفهمه من الآية","items":["الله هو الإله الواحد، وهو الرب، وخالق كل شيء، والوكيل على كل شيء، وهو وحده يستحق العبادة.","الرب: هو المربّي الذي ربّانا بتعاليمه ونشّأنا بنعمه، ويرعى مصالحنا.","الخالق: الله هو الذي خلقنا وأوجدنا من العدم.","الإله: هو المعبود الذي تتجه إليه المخلوقات جميعها.","العبادة: الخضوع والتذلل لله وحده.","الوكيل: الأمور كلها بيده، فهو الذي يسيّر هذا العالم، فنحن نتوكل عليه وحده.","نرضى بقضاء الله وقدره، فالله لا يفعل إلا الصالح والخير للناس.","نعمل بأوامر الله ونواهيه، فنترك الحرام ونؤدي الواجبات."]},{"t":"rule","x":"نركع ونسجد في الصلاة لله الواحد الأحد، ولا يجوز السجود لغير الله."}],"q":[{"k":"mcq","q":"ما أصل الإيمان؟","o":["توحيد الله تعالى وعدم الإشراك به","كثرة الكلام","جمع المال"],"a":0},{"k":"match","q":"صِل كل اسم بمعناه","p":[["الرب","المربّي الذي ربّانا بنعمه"],["الخالق","الذي أوجدنا من العدم"],["الإله","المعبود"],["الوكيل","الأمور كلها بيده"]]},{"k":"tf","q":"لو كان هناك أكثر من إله لفسد الكون واختلّ نظامه.","a":true},{"k":"tf","q":"يجوز السجود لغير الله تعالى.","a":false,"h":"نسجد لله الواحد الأحد وحده."},{"k":"mcq","q":"ما معنى العبادة؟","o":["الخضوع والتذلل لله وحده","الخوف من الناس","اللعب والمرح"],"a":0},{"k":"fill","q":"التوحيد هو ___ الذي يقوم عليه الدين.","o":["الأصل","الغصن","الثمر"],"a":0},{"k":"tf","q":"الإيمان بالملائكة والكتب يأتي قبل الإيمان بوحدانية الله.","a":false,"h":"يأتي بعد الإيمان بوحدانية الله."},{"k":"mcq","q":"على مَن نتوكل؟","o":["على الله وحده","على أصدقائنا","على المال"],"a":0},{"k":"tf","q":"أوامر الله ونواهيه هي لصالح الإنسان وإنقاذه من الظلم والفساد.","a":true},{"k":"sort","q":"صنّف الأعمال","bins":["من الطاعة","من المعصية"],"items":[["أداء الصلاة",0],["أداء الزكاة",0],["حج بيت الله",0],["السجود لغير الله",1],["فعل الحرام",1]]}]},{"id":"u1-l3","title":"من الحديث الشريف: صفات المؤمن","pages":"12-14","e":"🐝","learn":[{"t":"p","x":"جاء عن النبي ﷺ قوله: (مَن سرّته حسنته وساءته سيّئته فهو مؤمن)."},{"t":"p","x":"المؤمن هو الذي آمن بالله وملائكته وكتبه ورسله واليوم الآخر، ويؤدي الواجبات التي فرضها الله كالصوم والصلاة والحج والزكاة، ويترك المحرّمات كالظلم والكذب والسرقة والخيانة."},{"t":"rule","x":"المؤمن الصادق إذا عمل حسنة شعر بالسرور لأن نفسه تحب الخير، وإذا أخطأ وعمل سيئة تألّم وتاب لأن نفسه تكره الشر والمعصية."},{"t":"rule","x":"مقياس العمل عند المؤمن هو مرضاة الله: ما يُرضي الله يعمله، وما لا يُرضيه يتركه."},{"t":"list","title":"من صفات المؤمن","items":["يعمل بما أمره الله ورسوله ويترك ما نهيا عنه، ويواظب على العبادات.","يحب الخير لنفسه وللآخرين، ويكره الشر والضرر.","يتصف بمكارم الأخلاق: الصدق والأمانة والشجاعة والكرم والإيثار والتعاون والصبر.","إذا أخطأ يندم ويستغفر الله ويتوب إليه.","يهتم بأسرته وأبنائه ويربيهم تربية صالحة.","يحب العلم والمعرفة، مخلص في عمله، لا يقبل الكسل والإهمال.","يحب وطنه وأهله وجيرانه، ويشعر بالأخوة مع أبناء الوطن ولا يفرّق بينهم."]},{"t":"p","x":"المؤمن كالنحلة لا يخرج منه إلا الطيب."}],"q":[{"k":"fill","q":"قال النبي ﷺ: (مَن سرّته حسنته وساءته ___ فهو مؤمن).","o":["سيّئته","صلاته","تجارته"],"a":0},{"k":"mcq","q":"لماذا يفرح المؤمن بحسناته؟","o":["لأن نفسه تحب الخير","لأنه يحب المدح","لأنه يريد المال"],"a":0},{"k":"mcq","q":"ماذا يفعل المؤمن إذا أخطأ؟","o":["يندم ويستغفر الله ويتوب","يفرح بخطئه","يكرّر الخطأ"],"a":0},{"k":"tf","q":"مقياس العمل عند المؤمن هو مرضاة الله.","a":true},{"k":"tf","q":"المؤمن يقبل الكسل والإهمال في عمله.","a":false,"h":"المؤمن مخلص في عمله وجادّ."},{"k":"sort","q":"صنّف الصفات","bins":["من صفات المؤمن","ليست من صفاته"],"items":[["الصدق",0],["الأمانة",0],["الإيثار",0],["الكذب",1],["الخيانة",1],["الكسل",1]]},{"k":"mcq","q":"المؤمن كالنحلة لأنه:","o":["لا يخرج منه إلا الطيب","يطير كثيرًا","يحب الأزهار"],"a":0},{"k":"tf","q":"المؤمن يفرّق بين أبناء وطنه ولا يتعاون معهم.","a":false,"h":"المؤمن يحب وطنه ويشعر بالأخوة مع أبنائه ولا يفرّق بينهم."},{"k":"mcq","q":"أي مما يأتي من المحرّمات التي يتركها المؤمن؟","o":["الظلم","الصلاة","الصوم"],"a":0},{"k":"fill","q":"المؤمن يحب الخير لنفسه و___.","o":["للآخرين","لنفسه فقط","لأصدقائه فقط"],"a":0}]},{"id":"u1-l4","title":"من السيرة النبوية: الدعوة في مكة والمدينة","pages":"15-17","e":"🕋","learn":[{"t":"p","x":"مدة نبوّة الرسول ﷺ ونزول الوحي عليه ثلاث وعشرون سنة: ثلاث عشرة سنة في مكة، وعشر سنوات في المدينة المنورة."},{"t":"rule","x":"السور التي نزلت في مكة قبل الهجرة تُسمّى السور المكية. وفي مكة فرض الله الصلاة، وهي أول عبادة فرضها الله."},{"t":"p","x":"في اليوم الأول من نزول الوحي جاء جبريل إلى النبي ﷺ وأخبره بالنبوّة، وقرأ عليه الآيات الخمس الأولى من سورة العلق."},{"t":"ayah","s":96,"a":1,"b":5,"text":"بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ <span class=\"am\">﴿١﴾</span> خَلَقَ ٱلْإِنسَٰنَ مِنْ عَلَقٍ <span class=\"am\">﴿٢﴾</span> ٱقْرَأْ وَرَبُّكَ ٱلْأَكْرَمُ <span class=\"am\">﴿٣﴾</span> ٱلَّذِى عَلَّمَ بِٱلْقَلَمِ <span class=\"am\">﴿٤﴾</span> عَلَّمَ ٱلْإِنسَٰنَ مَا لَمْ يَعْلَمْ <span class=\"am\">﴿٥﴾</span>","files":["q-096001.mp3","q-096002.mp3","q-096003.mp3","q-096004.mp3","q-096005.mp3"],"ref":"سُورَةُ العَلَقِ ١–٥"},{"t":"p","x":"علّم جبريل النبيَّ ﷺ الوضوء والصلاة، فعلّمهما النبي زوجته خديجة (رض)، ثم ابن عمه علي بن أبي طالب (ع)، ثم بقية أصحابه."},{"t":"h","x":"مرحلتا الدعوة في مكة"},{"t":"list","title":"المرحلة السرية","items":["كان الرسول ﷺ يدعو الناس سرًّا خوفًا على أصحابه من المشركين، فلم يؤمن به إلا قليل.","كان يجمع أصحابه في بيت الأرقم بن أبي الأرقم ويعلّمهم القرآن وأحكام الدين.","كانوا يخرجون إلى شِعاب الجبال خارج مكة لأداء الصلاة.","دامت ثلاث سنوات."]},{"t":"list","title":"المرحلة العلنية","items":["أمر الله نبيّه أن يعلن الدعوة بعد ثلاث سنوات.","بدأت بتظاهرة نظّمها المسلمون في مكة بقيادة الرسول ﷺ، صفّين يعلنون إسلامهم.","أراد المشركون قتل النبي ﷺ، فنام علي (ع) في فراشه، وهاجر النبي إلى المدينة يصاحبه أبو بكر (رض).","دامت عشرين سنة: عشر في مكة وعشر في المدينة."]}],"q":[{"k":"num","q":"كم سنة مدة نبوّة الرسول ﷺ ونزول الوحي عليه؟","a":"23"},{"k":"num","q":"كم سنة نزل الوحي في مكة؟","a":"13"},{"k":"num","q":"كم سنة دامت المرحلة السرية؟","a":"3"},{"k":"num","q":"كم سنة دامت المرحلة العلنية؟","a":"20"},{"k":"mcq","q":"ما أول عبادة فرضها الله تعالى؟","o":["الصلاة","الصوم","الحج"],"a":0},{"k":"mcq","q":"ما اسم السور التي نزلت في مكة قبل الهجرة؟","o":["السور المكية","السور المدنية","السور الطويلة"],"a":0},{"k":"mcq","q":"ما الآيات الأولى التي نزلت على النبي ﷺ؟","o":["الآيات الخمس الأولى من سورة العلق","آيات من سورة الملك","آيات من سورة البلد"],"a":0},{"k":"order","q":"رتّب مَن علّمهم النبي ﷺ الوضوء والصلاة","o":["خديجة (رض)","علي بن أبي طالب (ع)","بقية أصحابه"]},{"k":"fill","q":"كان الرسول ﷺ يجمع أصحابه في بيت ___ بن أبي الأرقم.","o":["الأرقم","خديجة","أبي بكر"],"a":0},{"k":"tf","q":"صاحب أبو بكر (رض) النبيَّ ﷺ في الهجرة إلى المدينة.","a":true},{"k":"mcq","q":"مَن نام في فراش النبي ﷺ ليوهم المشركين؟","o":["علي بن أبي طالب (ع)","أبو بكر (رض)","الأرقم بن أبي الأرقم"],"a":0},{"k":"tf","q":"في المرحلة السرية آمن بالنبي ﷺ عدد كبير من الناس.","a":false,"h":"لم يؤمن به إلا قليل من الناس."},{"k":"sort","q":"صنّف الأحداث","bins":["المرحلة السرية","المرحلة العلنية"],"items":[["الاجتماع في بيت الأرقم",0],["الصلاة في شِعاب الجبال",0],["تظاهرة المسلمين في مكة",1],["الهجرة إلى المدينة",1]]}]},{"id":"u1-l5","title":"من الآداب الإسلامية: المزاح","pages":"18-21","e":"😊","learn":[{"t":"rule","x":"المزاح الجميل المحبّب بين الإخوة والأصدقاء هو الذي لا يكون فيه أذى ولا ضرر ولا شتيمة ولا غيبة ولا إساءة لأحد ولا استخفاف بأحد ولا سخرية من شكل أحد أو ملابسه أو صوته."},{"t":"p","x":"المزاح المحبّب يلطّف الأجواء ويُدخل الفرح والسرور إلى القلب ويزيل القلق. قال الرسول ﷺ: (وتبسُّمك في وجه أخيك صدقة)."},{"t":"p","x":"إذا فقد المزاح شرطًا من هذه الشروط صار مكروهًا قبيحًا، وقد يكون سببًا في العداوة والبغضاء بين الناس."},{"t":"list","title":"آداب المزاح","items":["لا نُكثر من المزاح ولا من الضحك بلا سبب.","نعرف متى نمزح ومع مَن وكيف نمزح.","لا نروّع الإخوة والأصدقاء ولا نخيفهم بحجة المزاح.","لا نسخر من شكل الناس أو هيأتهم، فالشكل من خلق الله.","نبتعد عن المزاح القاسي الذي فيه خطر أو خبر كاذب أو إخفاء شيء مهم."]},{"t":"h","x":"قصة ثامر وعمار"},{"t":"p","x":"ذهب ثامر وأخوه الكبير عمار إلى بستان، فأراد ثامر أن يخفي ثياب فلاح فقير متعب ليمزح معه. فنبّهه عمار أن هذا مزاح سيئ، فأعاد ثامر الملابس."},{"t":"p","x":"ثم وضعا طعامهما وشرابهما قرب ثياب الفلاح مع رسالة تقول إنه هدية للفلاح المثابر. ففرح الفلاح وحمد الله وشكره، وفرح ثامر وعمار، وبارك لهما والدهما فعلهما."}],"q":[{"k":"mcq","q":"كيف يكون المزاح محبّبًا؟","o":["إذا لم يكن فيه أذى ولا سخرية ولا إساءة","إذا أضحك الناس على شكل أحدهم","إذا أخاف الأصدقاء"],"a":0},{"k":"tf","q":"تجوز السخرية من الآخرين بحجة المزاح.","a":false,"h":"أشد أنواع المزاح معصية أن نسخر من شكل الناس."},{"k":"fill","q":"قال الرسول ﷺ: (وتبسُّمك في وجه أخيك ___).","o":["صدقة","عبادة","هدية"],"a":0},{"k":"tf","q":"يُستحب الإكثار من المزاح والضحك بلا سبب.","a":false,"h":"الإكثار من المزاح يقلّل من قيمة الإنسان واحترام الناس له."},{"k":"tf","q":"ترويع الأصدقاء وإخافتهم بحجة المزاح لا يجوز لأنه يؤذيهم.","a":true},{"k":"mcq","q":"ماذا أراد ثامر أن يفعل في البستان؟","o":["أن يخفي ثياب الفلاح ليمزح معه","أن يساعد الفلاح في عمله","أن يأكل وحده"],"a":0},{"k":"mcq","q":"ما الفكرة التي اقترحها عمار؟","o":["وضع الطعام والشراب قرب ثياب الفلاح مع رسالة","إخفاء الثياب تحت الأعشاب","العودة إلى البيت"],"a":0},{"k":"order","q":"رتّب أحداث القصة","o":["أراد ثامر إخفاء ثياب الفلاح","نبّهه عمار فأعاد الملابس","وضعا الطعام قرب الثياب مع رسالة","وجد الفلاح الطعام فحمد الله وفرح"]},{"k":"sort","q":"صنّف أنواع المزاح","bins":["مزاح محبّب","مزاح سيئ"],"items":[["الكلمة الطيبة",0],["إدخال السرور على الآخرين",0],["السخرية من الشكل",1],["إخافة الأصدقاء",1],["الخبر الكاذب",1]]},{"k":"mcq","q":"أي الفكرتين أفضل؟","o":["فكرة عمار لأنها أدخلت السرور على الفلاح","فكرة ثامر لأنها أكثر إضحاكًا"],"a":0},{"k":"fill","q":"إذا زاد الشيء على حدّه انقلب إلى ___.","o":["ضدّه","أحسن منه","مثله"],"a":0}]}]},{"no":2,"title":"الوحدة الثانية","lessons":[{"id":"u2-l1","title":"من سورة القلم (آيات الحفظ من 1 - 7)","pages":"22-26","e":"✒️","learn":[{"t":"ayah","s":68,"a":1,"b":15,"text":"بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ نٓ ۚ وَٱلْقَلَمِ وَمَا يَسْطُرُونَ <span class=\"am\">﴿١﴾</span> مَآ أَنتَ بِنِعْمَةِ رَبِّكَ بِمَجْنُونٍۢ <span class=\"am\">﴿٢﴾</span> وَإِنَّ لَكَ لَأَجْرًا غَيْرَ مَمْنُونٍۢ <span class=\"am\">﴿٣﴾</span> وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيمٍۢ <span class=\"am\">﴿٤﴾</span> فَسَتُبْصِرُ وَيُبْصِرُونَ <span class=\"am\">﴿٥﴾</span> بِأَييِّكُمُ ٱلْمَفْتُونُ <span class=\"am\">﴿٦﴾</span> إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَن ضَلَّ عَن سَبِيلِهِۦ وَهُوَ أَعْلَمُ بِٱلْمُهْتَدِينَ <span class=\"am\">﴿٧﴾</span> فَلَا تُطِعِ ٱلْمُكَذِّبِينَ <span class=\"am\">﴿٨﴾</span> وَدُّوا۟ لَوْ تُدْهِنُ فَيُدْهِنُونَ <span class=\"am\">﴿٩﴾</span> وَلَا تُطِعْ كُلَّ حَلَّافٍۢ مَّهِينٍ <span class=\"am\">﴿١٠﴾</span> هَمَّازٍۢ مَّشَّآءٍۭ بِنَمِيمٍۢ <span class=\"am\">﴿١١﴾</span> مَّنَّاعٍۢ لِّلْخَيْرِ مُعْتَدٍ أَثِيمٍ <span class=\"am\">﴿١٢﴾</span> عُتُلٍّۭ بَعْدَ ذَٰلِكَ زَنِيمٍ <span class=\"am\">﴿١٣﴾</span> أَن كَانَ ذَا مَالٍۢ وَبَنِينَ <span class=\"am\">﴿١٤﴾</span> إِذَا تُتْلَىٰ عَلَيْهِ ءَايَٰتُنَا قَالَ أَسَٰطِيرُ ٱلْأَوَّلِينَ <span class=\"am\">﴿١٥﴾</span>","files":["q-068001.mp3","q-068002.mp3","q-068003.mp3","q-068004.mp3","q-068005.mp3","q-068006.mp3","q-068007.mp3","q-068008.mp3","q-068009.mp3","q-068010.mp3","q-068011.mp3","q-068012.mp3","q-068013.mp3","q-068014.mp3","q-068015.mp3"],"ref":"سُورَةُ القَلَمِ ١–١٥"},{"t":"p","x":"آيات الحفظ من سورة القلم من الآية 1 إلى الآية 7."},{"t":"word","w":"وما يسطرون","d":"وما يكتبون"},{"t":"word","w":"ما أنت بنعمة ربك بمجنون","d":"لستَ مجنونًا يا محمد ﷺ كما يقول الكفار، ولكنك نبي الله بفضله ونعمته عليك"},{"t":"word","w":"لأجرًا غير ممنون","d":"ثوابًا دائمًا"},{"t":"word","w":"وإنك لعلى خلق عظيم","d":"إن أخلاقك عظيمة يا محمد ﷺ"},{"t":"word","w":"بأيّكم المفتون","d":"مَن هو المجنون"},{"t":"word","w":"لو تدهن","d":"لو تتنازل عن بعض دينك"},{"t":"word","w":"فيدهنون","d":"فيقتربون منك"},{"t":"word","w":"حلّاف مهين","d":"يحلف بالكذب والباطل كثيرًا"},{"t":"word","w":"همّاز","d":"مَن يذكر الناس بالسوء"},{"t":"word","w":"مشّاء بنميم","d":"ينقل الكلام بين الناس ليوقع الفتنة بينهم"},{"t":"word","w":"عُتُلّ","d":"سيّئ الخلق والطباع"},{"t":"word","w":"أساطير الأولين","d":"أكاذيب الشعوب القديمة"},{"t":"list","title":"المعنى العام","items":["قال الكفار إن محمدًا ﷺ مجنون، فأقسم الله بالقلم والكتابة التي علّم بها البشر أن محمدًا ﷺ ليس مجنونًا.","النبي ﷺ صاحب خلق عظيم في عقله وقوله وفعله، ويستحق الأجر الدائم، فيجب علينا الاقتداء به.","سيرى الكافرون مصيرهم السيئ وانتصار الإسلام، والله يعلم مَن هو ضالّ ومَن هو مهتدٍ.","أراد الكفار أن يتنازل النبي ﷺ عن بعض دينه فأمره الله ألا يطيعهم.","الكفار سيئو الخلق: يحلفون كثيرًا، ويذكرون الناس بالسوء، وينقلون الكلام للفتنة، ويمنعون الخير، ويقولون عن القرآن إنه قصص قديمة."]}],"q":[{"k":"mcq","q":"بماذا أقسم الله تعالى في أول سورة القلم؟","o":["بالقلم وما يكتبون","بالشمس والقمر","بالليل والنهار"],"a":0},{"k":"mcq","q":"ماذا قال الكافرون عن رسول الله ﷺ؟","o":["إنه مجنون","إنه صادق أمين","إنه معلّم"],"a":0},{"k":"mcq","q":"بماذا وصف الله تعالى خُلق رسوله ﷺ؟","o":["خُلق عظيم","خُلق قليل","خُلق شديد"],"a":0},{"k":"match","q":"صِل كل كلمة بمعناها","p":[["همّاز","مَن يذكر الناس بالسوء"],["مشّاء بنميم","ينقل الكلام للفتنة"],["عُتُلّ","سيّئ الخلق والطباع"],["حلّاف","يحلف بالكذب كثيرًا"]]},{"k":"match","q":"صِل كل كلمة بمعناها","p":[["يسطرون","يكتبون"],["غير ممنون","دائم"],["المفتون","المجنون"],["لو تدهن","لو تتنازل عن بعض دينك"]]},{"k":"mcq","q":"ماذا أراد الكافرون من النبي ﷺ؟","o":["أن يتنازل عن بعض دينه","أن يهاجر معهم","أن يعلّمهم القرآن"],"a":0},{"k":"tf","q":"يجب علينا الاقتداء بالنبي ﷺ وأن نكون على خلق كريم.","a":true},{"k":"tf","q":"قال الكفار عن القرآن إنه حق ونور.","a":false,"h":"قالوا إنه أساطير الأولين وهم كاذبون، والقرآن حق ونور."},{"k":"sort","q":"صنّف الصفات","bins":["من صفات النبي ﷺ","من صفات الكفار في السورة"],"items":[["خُلق عظيم",0],["أجر دائم",0],["حلّاف",1],["همّاز",1],["مشّاء بنميم",1],["منّاع للخير",1]]},{"k":"fill","q":"معنى (أساطير الأولين): ___ الشعوب القديمة.","o":["أكاذيب","حكايات صادقة","كتب"],"a":0},{"k":"tf","q":"الله تعالى أعلم بمَن ضلّ عن سبيله وهو أعلم بالمهتدين.","a":true}]},{"id":"u2-l2","title":"صفات الأنبياء (عليهم السلام) والحكمة من إرسالهم","pages":"27","e":"🌟","learn":[{"t":"rule","x":"يتصف الأنبياء (ع) بالصدق والأمانة والحكمة والذكاء والشجاعة والصبر ومكارم الأخلاق، وهم معصومون لا يعصون الله في شيء."},{"t":"p","x":"أفضل الأنبياء نبيّنا محمد ﷺ، وبه نقتدي ومنه نتعلم. وهو آخر الأنبياء والرسل، لذلك نقول: خاتم الأنبياء والرسل."},{"t":"list","title":"لماذا أرسل الله الأنبياء (ع)؟","items":["ليهدوا الناس إلى عبادة الله الذي خلقهم، ويعرّفوهم أنه واحد أحد لا شريك له.","ليعلّموا الناس مكارم الأخلاق، ويبيّنوا لهم الحلال والحرام، ويزيلوا الخلاف بين الناس ويوحّدوهم.","حاربوا الطواغيت والحكام الظالمين لنصرة المستضعفين وتحريرهم.","لكي لا يحتجّ الناس على الله يوم الحساب بأنهم لا يعرفون الله ولا الدين ولا الحلال والحرام."]},{"t":"p","x":"الأنبياء يبلّغون الناس أوامر الله ونواهيه، ويحذّرونهم من عذاب الآخرة، ويبشّرونهم بالجنة والنعيم إذا أطاعوا الله."}],"q":[{"k":"sort","q":"صنّف الصفات","bins":["من صفات الأنبياء","ليست من صفاتهم"],"items":[["الصدق",0],["الأمانة",0],["الشجاعة",0],["الصبر",0],["الكذب",1],["الخيانة",1]]},{"k":"mcq","q":"مَن أفضل الأنبياء؟","o":["نبيّنا محمد ﷺ","نبي الله أيوب (ع)","نبي الله موسى (ع)"],"a":0},{"k":"fill","q":"نقول عن النبي محمد ﷺ: خاتم ___ والرسل.","o":["الأنبياء","الملائكة","الصحابة"],"a":0},{"k":"tf","q":"الأنبياء معصومون لا يعصون الله في شيء.","a":true},{"k":"tf","q":"أرسل الله الأنبياء ليزيدوا الخلاف بين الناس.","a":false,"h":"أرسلهم ليزيلوا الخلاف بين الناس ويوحّدوهم."},{"k":"mcq","q":"لماذا حارب الأنبياء الطواغيت والحكام الظالمين؟","o":["لنصرة المستضعفين وتحريرهم","لجمع الأموال","للتفاخر"],"a":0},{"k":"mcq","q":"أي مما يأتي من الحكمة في إرسال الأنبياء؟","o":["هداية الناس إلى عبادة الله","تعليم الناس السحر","بناء القصور"],"a":0},{"k":"tf","q":"أرسل الله الأنبياء لكي لا يحتجّ الناس على الله يوم الحساب بأنهم لا يعرفون الدين.","a":true},{"k":"mcq","q":"بماذا يبشّر الأنبياء الناس إذا أطاعوا الله؟","o":["بالجنة والنعيم","بكثرة المال","بطول العمر"],"a":0}]},{"id":"u2-l3","title":"من الحديث النبوي الشريف: في فضل طلب العلم","pages":"28-32","e":"📚","learn":[{"t":"p","x":"قال رسول الله ﷺ: (مَن سلك طريقًا يلتمس فيه علمًا سهّل الله له طريقًا إلى الجنة)."},{"t":"word","w":"سلك طريقًا","d":"سار في طريق"},{"t":"word","w":"يلتمس","d":"يريد، يطلب"},{"t":"rule","x":"يحثّنا رسول الله ﷺ على طلب العلم، فبالعلم تزدهر الشعوب وتتقدم الأمم، وبه نعرف عظمة الله وبديع خلقه، ونعرف حقوقنا وواجباتنا، فننتفع وننفع الآخرين."},{"t":"p","x":"رأى أحمد أباه يقف باحترام أمام رجل كبير كأنه تلميذ. قال الأب: إنه معلّمي الذي أنار لي طريق حياتي، وهو يستحق الحب والاحترام والتقدير. ورسول الله ﷺ هو المعلّم الأول."},{"t":"list","title":"آداب المتعلم (التلميذ)","items":["أن يكون مخلصًا لا يشغل نفسه باللهو والكلام.","أن يجدّ ويجتهد في دراسته.","أن يتحلّى بالأخلاق الفاضلة.","أن يحترم معلّمه ويوقّره ولا يرفع صوته بحضوره، ولا يتحدث دون استئذانه.","أن يحترم زملاءه ولا يسيء إليهم.","أن يجلس بأدب ويتابع باهتمام.","أن ينفّذ الواجبات المدرسية.","أن يسأل عمّا لا يفهمه بأدب دون خوف.","أن يحافظ على بيئة المدرسة نظيفة ولا يتلف ممتلكاتها وأشجارها."]},{"t":"rule","x":"العلم سبيل النجاة في الدنيا والآخرة: في الدنيا ترتفع مكانتنا ونحصل على عمل، وفي الآخرة نُؤجَر على طلبنا العلم."}],"q":[{"k":"fill","q":"قال رسول الله ﷺ: (مَن سلك طريقًا يلتمس فيه علمًا سهّل الله له طريقًا إلى ___).","o":["الجنة","السوق","المدرسة"],"a":0},{"k":"match","q":"صِل كل كلمة بمعناها","p":[["سلك طريقًا","سار في طريق"],["يلتمس","يطلب"]]},{"k":"mcq","q":"مَن الرجل الذي قابله والد أحمد في الطريق؟","o":["معلّمه","جاره","جدّ أحمد"],"a":0},{"k":"mcq","q":"مَن المعلّم الأول الذي يقتدي به كل المعلمين؟","o":["رسول الله ﷺ","معلّم والد أحمد","الشاعر"],"a":0},{"k":"tf","q":"من آداب التلميذ أن يرفع صوته بحضور معلّمه.","a":false,"h":"يحترم معلّمه ويوقّره ولا يرفع صوته بحضوره."},{"k":"tf","q":"من آداب التلميذ أن يسأل عمّا لا يفهمه بأدب دون خوف.","a":true},{"k":"sort","q":"صنّف السلوك","bins":["من آداب المتعلم","يخالف آداب المتعلم"],"items":[["تنفيذ الواجبات المدرسية",0],["الجلوس بأدب",0],["احترام الزملاء",0],["العبث بأشجار المدرسة",1],["الانشغال باللهو",1],["إتلاف ممتلكات المدرسة",1]]},{"k":"mcq","q":"لماذا كان والد أحمد يقف أمام الرجل كالتلميذ؟","o":["احترامًا لمعلّمه الذي علّمه","لأنه كان خائفًا منه","لأنه لا يعرفه"],"a":0},{"k":"tf","q":"بالعلم تزدهر الشعوب وتتقدم الأمم.","a":true},{"k":"mcq","q":"ماذا نحصل في الآخرة على طلبنا العلم؟","o":["نكون من المأجورين","لا شيء","المال"],"a":0}]},{"id":"u2-l4","title":"من السيرة النبوية: مجتمع المدينة المنورة","pages":"33-35","e":"🕌","learn":[{"t":"p","x":"كان اسم المدينة المنورة قبل مجيء الرسول ﷺ إليها (يثرب)، فلما جاءها سمّاها المسلمون (المدينة المنورة). وهي منطقة زراعية يُزرع فيها النخيل والحبوب والعنب."},{"t":"list","title":"مجتمع المدينة قبل الإسلام","items":["العرب الوثنيون: عبدوا الأصنام، ومن أكبر قبائلهم الأوس والخزرج، وكانت بينهم عداوة وحروب يشجّعها اليهود.","اليهود: يسكنون إلى جوار العرب، وبينهم وبين العرب عداوة وخلافات."]},{"t":"rule","x":"بعد الهجرة وحّد الإسلام بين الأوس والخزرج فأصبحوا إخوانًا بعد أن كانوا أعداء، وآخى رسول الله ﷺ بين المهاجرين والأنصار، فصار المسلمون مجتمعًا واحدًا قويًّا."},{"t":"list","title":"مكونات مجتمع المدينة بعد الهجرة","items":["المسلمون: المهاجرون والأنصار.","اليهود: كتب الرسول ﷺ اتفاقًا معهم ليعيش الجميع في سلام ويحموا المدينة، لكنهم خانوا العهد.","المنافقون: يُظهرون الإسلام ويخفون الكفر ليخدعوا الناس."]},{"t":"p","x":"نصر الله المسلمين على اليهود والمنافقين في المدينة وعلى المشركين في مكة، وانتشر الإسلام وقويت دولة المسلمين بقيادة الرسول ﷺ."}],"q":[{"k":"mcq","q":"ما اسم المدينة المنورة قبل هجرة النبي ﷺ؟","o":["يثرب","مكة","حوران"],"a":0},{"k":"mcq","q":"ما القبيلتان الكبيرتان في المدينة؟","o":["الأوس والخزرج","قريش وهاشم","تميم وبكر"],"a":0},{"k":"tf","q":"كانت بين الأوس والخزرج عداوة وحروب قبل الإسلام.","a":true},{"k":"tf","q":"بعد الإسلام زادت العداوة بين الأوس والخزرج.","a":false,"h":"وحّدهم الإسلام فأصبحوا إخوانًا."},{"k":"fill","q":"آخى رسول الله ﷺ بين المهاجرين و___.","o":["الأنصار","اليهود","المنافقين"],"a":0},{"k":"mcq","q":"مَن المنافقون؟","o":["الذين يُظهرون الإسلام ويخفون الكفر","المهاجرون من مكة","أهل المدينة من الأنصار"],"a":0},{"k":"sort","q":"صنّف","bins":["مجتمع المدينة قبل الهجرة","فئات المسلمين بعد الهجرة"],"items":[["العرب الوثنيون",0],["اليهود",0],["المهاجرون",1],["الأنصار",1]]},{"k":"tf","q":"حافظ اليهود على الاتفاق الذي كتبه الرسول ﷺ.","a":false,"h":"خانوا العهد وتعاونوا مع المشركين والمنافقين."},{"k":"mcq","q":"ماذا كان يُزرع في المدينة المنورة؟","o":["النخيل والحبوب والعنب","القطن فقط","الشاي"],"a":0},{"k":"match","q":"صِل كل فئة بما يناسبها","p":[["المهاجرون والأنصار","المسلمون"],["المنافقون","يخفون الكفر"],["الأوس والخزرج","قبيلتان عربيتان"]]}]},{"id":"u2-l5","title":"من الآداب الإسلامية: الصبر من صفات المسلم","pages":"36-40","e":"🌿","learn":[{"t":"p","x":"كانت جدة حسام مريضة تتألم، ومع ذلك كانت تذكر الله وتحمده وتشكره. قال الأب: المؤمن لا بد أن يكون صبورًا وأن يشكر الله في كل حين."},{"t":"rule","x":"الصبر هو تحمّل الإنسان لحالة حدثت له تتطلب منه التحمّل والهدوء ومعالجة الأمور بتعقّل ولو طالت مدتها، مثل تحمّل المريض لمرضه، والصبر على أداء العبادات دون كسل أو ضجر، والإيمان بما قدّره الله والرضا بقضائه."},{"t":"h","x":"قصة نبي الله أيوب (ع)"},{"t":"p","x":"يرجع نسب أيوب (ع) إلى النبي إبراهيم (ع). عاش في بلاد الشام في منطقة حوران، ورزقه الله أموالًا وأراضي وماشية وأبناء كثيرين، وكان يُنفق على الفقراء والأيتام والضيوف."},{"t":"p","x":"ابتلاه الله بمرض دام سنوات، ففقد أمواله وأهله وأصدقاءه، ولم يبقَ معه إلا زوجته الصالحة الوفية التي كانت توفّر له الطعام والعلاج. فصبر أيوب (ع) ودعا ربه."},{"t":"ayah","s":21,"a":83,"b":83,"text":"۞ وَأَيُّوبَ إِذْ نَادَىٰ رَبَّهُۥٓ أَنِّى مَسَّنِىَ ٱلضُّرُّ وَأَنتَ أَرْحَمُ ٱلرَّٰحِمِينَ <span class=\"am\">﴿٨٣﴾</span>","files":["q-021083.mp3"],"ref":"سُورَةُ الأَنبِيَاءِ ٨٣"},{"t":"p","x":"استجاب الله دعاءه، فأمره أن يضرب الأرض برجله فانفجرت عين ماء، فشرب واغتسل وشُفي بإذن الله، وأعاد الله عليه ما فقده من أموال وبنين وأحبة. ومدحه الله في القرآن بأنه صابر، نعم العبد، أوّاب."},{"t":"list","title":"ما نتعلمه من القصة","items":["الصبر على الشدة والمحنة يمنح الإنسان خيرًا كثيرًا.","نبي الله أيوب (ع) ضرب أروع مثل في الصبر.","على الزوجة مواساة زوجها والإخلاص له في الشدة.","الله يستجيب دعاء الصابرين المخلصين ويحبهم ويعطيهم الجزاء الكريم يوم القيامة."]}],"q":[{"k":"mcq","q":"ما معنى الصبر؟","o":["تحمّل الشدة بهدوء وتعقّل دون كسل أو ضجر","الغضب عند المصيبة","ترك العبادات عند التعب"],"a":0},{"k":"mcq","q":"إلى أي نبي يرجع نسب أيوب (ع)؟","o":["إبراهيم (ع)","موسى (ع)","نوح (ع)"],"a":0},{"k":"fill","q":"عاش أيوب (ع) في بلاد الشام في منطقة ___.","o":["حوران","يثرب","مكة"],"a":0},{"k":"mcq","q":"مَن بقي مع أيوب (ع) في مرضه؟","o":["زوجته","أصدقاؤه","أبناؤه"],"a":0},{"k":"order","q":"رتّب أحداث قصة أيوب (ع)","o":["رزقه الله أموالًا وأبناء كثيرين","ابتلاه الله بمرض دام سنوات","دعا أيوب ربّه","ضرب الأرض برجله فانفجرت عين ماء","شُفي وأعاد الله عليه ما فقده"]},{"k":"tf","q":"جزع أيوب (ع) وترك شكر الله في مرضه.","a":false,"h":"صبر ولم يجزع، فمدحه الله تعالى."},{"k":"tf","q":"الله يستجيب دعاء الصابرين المخلصين ويكشف عنهم الأذى.","a":true},{"k":"mcq","q":"ماذا فعل أيوب (ع) بماء العين؟","o":["شرب منه واغتسل فشُفي","سقى به الماشية","تركه"],"a":0},{"k":"sort","q":"صنّف","bins":["من الصبر","يخالف الصبر"],"items":[["تحمّل المريض لمرضه",0],["أداء العبادات دون ضجر",0],["الرضا بقضاء الله",0],["الجزع عند المصيبة",1],["الكسل في العبادة",1]]},{"k":"tf","q":"كان أيوب (ع) قبل مرضه يُنفق ماله على الفقراء والأيتام والضيوف.","a":true},{"k":"mcq","q":"ماذا كانت جدة حسام تفعل وهي مريضة؟","o":["تذكر الله وتحمده وتشكره","تشكو وتجزع","تترك الصلاة"],"a":0}]}]},{"no":3,"title":"الوحدة الثالثة","lessons":[{"id":"u3-l1","title":"من سورة المعارج (آيات الحفظ: 19 - 28)","pages":"41-44","e":"📖","learn":[{"t":"ayah","s":70,"a":19,"b":28,"text":"۞ إِنَّ ٱلْإِنسَٰنَ خُلِقَ هَلُوعًا <span class=\"am\">﴿١٩﴾</span> إِذَا مَسَّهُ ٱلشَّرُّ جَزُوعًۭا <span class=\"am\">﴿٢٠﴾</span> وَإِذَا مَسَّهُ ٱلْخَيْرُ مَنُوعًا <span class=\"am\">﴿٢١﴾</span> إِلَّا ٱلْمُصَلِّينَ <span class=\"am\">﴿٢٢﴾</span> ٱلَّذِينَ هُمْ عَلَىٰ صَلَاتِهِمْ دَآئِمُونَ <span class=\"am\">﴿٢٣﴾</span> وَٱلَّذِينَ فِىٓ أَمْوَٰلِهِمْ حَقٌّۭ مَّعْلُومٌۭ <span class=\"am\">﴿٢٤﴾</span> لِّلسَّآئِلِ وَٱلْمَحْرُومِ <span class=\"am\">﴿٢٥﴾</span> وَٱلَّذِينَ يُصَدِّقُونَ بِيَوْمِ ٱلدِّينِ <span class=\"am\">﴿٢٦﴾</span> وَٱلَّذِينَ هُم مِّنْ عَذَابِ رَبِّهِم مُّشْفِقُونَ <span class=\"am\">﴿٢٧﴾</span> إِنَّ عَذَابَ رَبِّهِمْ غَيْرُ مَأْمُونٍۢ <span class=\"am\">﴿٢٨﴾</span>","files":["q-070019.mp3","q-070020.mp3","q-070021.mp3","q-070022.mp3","q-070023.mp3","q-070024.mp3","q-070025.mp3","q-070026.mp3","q-070027.mp3","q-070028.mp3"],"ref":"سُورَةُ المَعَارِجِ ١٩–٢٨"},{"t":"ayah","s":70,"a":32,"b":35,"text":"وَٱلَّذِينَ هُمْ لِأَمَٰنَٰتِهِمْ وَعَهْدِهِمْ رَٰعُونَ <span class=\"am\">﴿٣٢﴾</span> وَٱلَّذِينَ هُم بِشَهَٰدَٰتِهِمْ قَآئِمُونَ <span class=\"am\">﴿٣٣﴾</span> وَٱلَّذِينَ هُمْ عَلَىٰ صَلَاتِهِمْ يُحَافِظُونَ <span class=\"am\">﴿٣٤﴾</span> أُو۟لَٰٓئِكَ فِى جَنَّٰتٍۢ مُّكْرَمُونَ <span class=\"am\">﴿٣٥﴾</span>","files":["q-070032.mp3","q-070033.mp3","q-070034.mp3","q-070035.mp3"],"ref":"سُورَةُ المَعَارِجِ ٣٢–٣٥"},{"t":"p","x":"آيات الحفظ من سورة المعارج من الآية 19 إلى الآية 28."},{"t":"word","w":"هلوعًا","d":"شديد الحرص"},{"t":"word","w":"جزوعًا","d":"غير صبور"},{"t":"word","w":"منوعًا","d":"بخيلًا مانعًا للخير"},{"t":"word","w":"مشفقون","d":"خائفون"},{"t":"word","w":"لأماناتهم وعهدهم راعون","d":"حافظون لعهدهم وأمانتهم"},{"t":"word","w":"بشهاداتهم قائمون","d":"يشهدون بالحق"},{"t":"p","x":"توضّح الآيات صفات الإنسان السيّئ الخلق: يتضجّر ويجزع إذا واجهته مشكلة ولا يصبر، وإذا رزقه الله خيرًا اشتدّ حرصه عليه ولم ينفق منه، إلا المؤمنين المصلّين."},{"t":"list","title":"صفات المؤمنين في السورة","items":["يحافظون على الصلاة ويداومون عليها في أوقاتها.","يجعلون قسمًا من أموالهم للسائل والمحروم.","يصدّقون بيوم الحساب والجزاء.","يخافون عذاب ربهم فلا يعصونه.","يحفظون أماناتهم وعهودهم ولا يخونونها.","يشهدون بالحق ولا يشهدون شهادة زور."]},{"t":"rule","x":"نتعلم من الآيات الصبر على مصاعب الحياة لأن عاقبته الخير والفرج، وشكر الله على نعمه بمساعدة الناس، والتزام مكارم الأخلاق وحسن التعامل مع الآخرين."}],"q":[{"k":"match","q":"صِل كل كلمة بمعناها","p":[["هلوعًا","شديد الحرص"],["جزوعًا","غير صبور"],["منوعًا","بخيلًا مانعًا للخير"],["مشفقون","خائفون"]]},{"k":"sort","q":"صنّف الصفات","bins":["صفات الإنسان السيّئ","صفات المؤمنين المصلّين"],"items":[["الجزع عند الشر",0],["منع الخير",0],["شدة الحرص",0],["المداومة على الصلاة",1],["حفظ الأمانة والعهد",1],["الشهادة بالحق",1]]},{"k":"mcq","q":"مَن استثنتهم الآيات من الصفات السيئة؟","o":["المصلّون","التجّار","الأغنياء"],"a":0},{"k":"mcq","q":"لمن يجعل المؤمنون حقًّا معلومًا في أموالهم؟","o":["للسائل والمحروم","لأنفسهم فقط","للأغنياء"],"a":0},{"k":"tf","q":"شهادة الزور ظلم للناس، ويعاقب الله مَن يشهد بها.","a":true},{"k":"tf","q":"المؤمنون يخونون العهد إذا عاهدوا.","a":false,"h":"المؤمنون لأماناتهم وعهدهم راعون."},{"k":"mcq","q":"ماذا أعدّ الله لعباده المؤمنين؟","o":["جنات يُكرمون فيها","المال الكثير","القصور في الدنيا"],"a":0},{"k":"fill","q":"معنى (بشهاداتهم قائمون): يشهدون ___.","o":["بالحق","بالكذب","بالمال"],"a":0},{"k":"tf","q":"الصبر على مصاعب الحياة عاقبته الخير والفرج.","a":true},{"k":"mcq","q":"ماذا يفعل الإنسان السيّئ الخلق إذا رزقه الله خيرًا؟","o":["يشتدّ حرصه عليه ولا ينفق منه","يشكر الله ويساعد الناس","يتصدّق بكل ماله"],"a":0}]},{"id":"u3-l2","title":"من العقيدة الإسلامية: بشارات الأنبياء برسول الله ونبوّة محمد ﷺ","pages":"45-47","e":"🌙","learn":[{"t":"ayah","s":61,"a":6,"b":6,"text":"وَإِذْ قَالَ عِيسَى ٱبْنُ مَرْيَمَ يَٰبَنِىٓ إِسْرَٰٓءِيلَ إِنِّى رَسُولُ ٱللَّهِ إِلَيْكُم مُّصَدِّقًۭا لِّمَا بَيْنَ يَدَىَّ مِنَ ٱلتَّوْرَىٰةِ وَمُبَشِّرًۢا بِرَسُولٍۢ يَأْتِى مِنۢ بَعْدِى ٱسْمُهُۥٓ أَحْمَدُ ۖ فَلَمَّا جَآءَهُم بِٱلْبَيِّنَٰتِ قَالُوا۟ هَٰذَا سِحْرٌۭ مُّبِينٌۭ <span class=\"am\">﴿٦﴾</span>","files":["q-061006.mp3"],"ref":"سُورَةُ الصَّفِّ ٦"},{"t":"p","x":"بشّر النبي موسى والنبي عيسى (ع) أتباعهما بأن نبيًّا اسمه أحمد ﷺ سيأتي من بعدهما، وهو آخر الأنبياء وخاتمهم ولا نبيّ بعده، ويجب على الناس الإيمان به واتباعه."},{"t":"p","x":"ذكر الله اسمه في التوراة، وهو الكتاب المنزّل على موسى (ع)، وفي الإنجيل، وهو الكتاب المنزّل على عيسى (ع). وأنكر علماء اليهود والنصارى هذه الحقائق وغيّروها، وآمن به بعضهم."},{"t":"ayah","s":7,"a":157,"b":157,"text":"ٱلَّذِينَ يَتَّبِعُونَ ٱلرَّسُولَ ٱلنَّبِىَّ ٱلْأُمِّىَّ ٱلَّذِى يَجِدُونَهُۥ مَكْتُوبًا عِندَهُمْ فِى ٱلتَّوْرَىٰةِ وَٱلْإِنجِيلِ يَأْمُرُهُم بِٱلْمَعْرُوفِ وَيَنْهَىٰهُمْ عَنِ ٱلْمُنكَرِ وَيُحِلُّ لَهُمُ ٱلطَّيِّبَٰتِ وَيُحَرِّمُ عَلَيْهِمُ ٱلْخَبَٰٓئِثَ وَيَضَعُ عَنْهُمْ إِصْرَهُمْ وَٱلْأَغْلَٰلَ ٱلَّتِى كَانَتْ عَلَيْهِمْ ۚ فَٱلَّذِينَ ءَامَنُوا۟ بِهِۦ وَعَزَّرُوهُ وَنَصَرُوهُ وَٱتَّبَعُوا۟ ٱلنُّورَ ٱلَّذِىٓ أُنزِلَ مَعَهُۥٓ ۙ أُو۟لَٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ <span class=\"am\">﴿١٥٧﴾</span>","files":["q-007157.mp3"],"ref":"سُورَةُ الأَعۡرَافِ ١٥٧"},{"t":"h","x":"كيفية نزول الوحي على النبي محمد ﷺ"},{"t":"p","x":"وهب الله نبيّنا محمدًا ﷺ مكارم الأخلاق وصفات الكمال، فكان معصومًا مطهّرًا من الذنوب طوال حياته، ووهبه عقلًا وحلمًا وعلمًا وذكاءً فائقًا."},{"t":"list","title":"مراحل بدء الوحي","items":["لما بلغ النبي ﷺ أربعين سنة ابتدأ الوحي بالرؤيا الصادقة في المنام.","حبّب الله إليه الخلوة، فكان يتعبّد ويتأمل في غار حراء خارج مكة في أعلى الجبل.","في شهر رمضان سنة 610 م جاءه جبريل (ع) في غار حراء وأخبره أنه رسول الله إلى الناس جميعًا، وقرأ عليه الآيات الخمس الأولى من سورة العلق.","استمر نزول الوحي ثلاثة وعشرين عامًا: ثلاثة عشر في مكة وعشرة في المدينة."]},{"t":"ayah","s":96,"a":1,"b":5,"text":"بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ <span class=\"am\">﴿١﴾</span> خَلَقَ ٱلْإِنسَٰنَ مِنْ عَلَقٍ <span class=\"am\">﴿٢﴾</span> ٱقْرَأْ وَرَبُّكَ ٱلْأَكْرَمُ <span class=\"am\">﴿٣﴾</span> ٱلَّذِى عَلَّمَ بِٱلْقَلَمِ <span class=\"am\">﴿٤﴾</span> عَلَّمَ ٱلْإِنسَٰنَ مَا لَمْ يَعْلَمْ <span class=\"am\">﴿٥﴾</span>","files":["q-096001.mp3","q-096002.mp3","q-096003.mp3","q-096004.mp3","q-096005.mp3"],"ref":"سُورَةُ العَلَقِ ١–٥"},{"t":"rule","x":"اكتمل القرآن كما هو الآن بين أيدينا، لا نقص فيه ولا زيادة."}],"q":[{"k":"mcq","q":"أيّ الأنبياء (ع) بشّرا بنبوّة رسول الله ﷺ؟","o":["موسى وعيسى (ع)","نوح وهود (ع)","أيوب ويونس (ع)"],"a":0},{"k":"mcq","q":"ما الاسم الذي بشّر به عيسى (ع)؟","o":["أحمد","يحيى","إسماعيل"],"a":0},{"k":"match","q":"صِل كل كتاب بالنبي الذي أُنزل عليه","p":[["التوراة","موسى (ع)"],["الإنجيل","عيسى (ع)"],["القرآن","محمد ﷺ"]]},{"k":"tf","q":"اعترف علماء اليهود والنصارى كلهم بنبوّة محمد ﷺ.","a":false,"h":"أنكروا هذه الحقائق وغيّروها، وآمن به بعضهم."},{"k":"num","q":"في أيّ عمر ابتدأ نزول الوحي على رسول الله ﷺ؟","a":"40"},{"k":"mcq","q":"بماذا ابتدأ الوحي إلى النبي ﷺ؟","o":["بالرؤيا الصادقة في المنام","بنزول سورة كاملة","بكتاب مكتوب"],"a":0},{"k":"fill","q":"كان النبي ﷺ يتعبّد في غار ___ خارج مكة.","o":["حراء","ثور","أحد"],"a":0},{"k":"mcq","q":"في أي شهر نزل جبريل (ع) على النبي ﷺ أول مرة؟","o":["رمضان","شعبان","محرّم"],"a":0},{"k":"mcq","q":"ما معنى أن النبي ﷺ معصوم؟","o":["لم يعمل عملًا خاطئًا طوال حياته","لا يأكل ولا يشرب","لا ينام"],"a":0},{"k":"order","q":"رتّب مراحل بدء الوحي","o":["الرؤيا الصادقة في المنام","الخلوة والتعبّد في غار حراء","نزول جبريل بالآيات الأولى من سورة العلق"]},{"k":"tf","q":"القرآن الذي بين أيدينا لا نقص فيه ولا زيادة.","a":true}]},{"id":"u3-l3","title":"من الحديث الشريف: في النهي عن الكذب","pages":"48-51","e":"🤥","learn":[{"t":"p","x":"قال رسول الله ﷺ: (إيّاكم والكذب)."},{"t":"word","w":"الكذب","d":"عدم مطابقة الخبر للواقع، وهو نقيض الصدق"},{"t":"word","w":"إيّاكم","d":"أحذّركم وأمنعكم"},{"t":"rule","x":"حرّم الله الكذب، واتصف جميع الرسل والأنبياء (ع) بالصدق. وكان رسولنا محمد ﷺ منذ صغره موصوفًا بالصدق، فلقّبه الناس بالصادق الأمين."},{"t":"p","x":"الصدق فضيلة يجب على كل مسلم أن يتحلّى بها، وقد وعد الله الصادقين بيتًا في الجنة، وفي الصدق نجاة من كل شر."},{"t":"list","title":"عواقب الكذب","items":["الكذب من صفات المنافقين الذين يقولون بألسنتهم ما ليس في قلوبهم.","في الدنيا يفقد الكاذب حب الناس واحترامهم وثقتهم.","في الآخرة يعاقبه الله ويكون جزاؤه النار.","من أعظم الكذب أن تُقسم بالله وأنت كاذب.","المؤمن لا يكذب حتى في المزاح."]},{"t":"p","x":"قصة الولد الكذوب: كان يتظاهر بالغرق في النهر ليسخر من الناس، فلما تعب يومًا وغرق حقًّا ونادى أنقذوني لم يصدّقه أحد، فغرق بسبب كذبه."}],"q":[{"k":"fill","q":"قال رسول الله ﷺ: (إيّاكم و___).","o":["الكذب","الكسل","الغضب"],"a":0},{"k":"mcq","q":"ما معنى الكذب؟","o":["عدم مطابقة الخبر للواقع","قول الحق","السكوت"],"a":0},{"k":"mcq","q":"بماذا لقّب الناس رسول الله ﷺ منذ صغره؟","o":["الصادق الأمين","الشجاع","الكريم"],"a":0},{"k":"tf","q":"يجوز الكذب في المزاح.","a":false,"h":"المؤمن لا يكذب حتى في المزاح."},{"k":"tf","q":"وعد الله الصادقين بيتًا في الجنة.","a":true},{"k":"mcq","q":"من أعظم الكذب:","o":["أن تُقسم بالله وأنت كاذب","أن تقول الصدق","أن تعتذر عن الخطأ"],"a":0},{"k":"sort","q":"صنّف","bins":["من عواقب الكذب","من ثمرات الصدق"],"items":[["فقدان ثقة الناس",0],["عقاب الله في الآخرة",0],["ابتعاد الناس عنه",0],["النجاة من كل شر",1],["بيت في الجنة",1]]},{"k":"order","q":"رتّب أحداث قصة الولد الكذوب","o":["تظاهر بالغرق ليسخر من الناس","عرفه الناس بالكذّاب وفقدوا الثقة به","تعب في النهر ونادى أنقذوني","لم يصدّقه أحد فغرق"]},{"k":"mcq","q":"الكذب من صفات:","o":["المنافقين","الأنبياء","الصادقين"],"a":0},{"k":"tf","q":"الكاذب يحبه الناس ويثقون بوعوده.","a":false,"h":"الكاذب يفقد حب الناس وثقتهم."}]},{"id":"u3-l4","title":"من السيرة النبوية: معركة بدر الكبرى ومعركة أحد","pages":"52-57","e":"⚔️","learn":[{"t":"h","x":"1 - معركة بدر الكبرى"},{"t":"p","x":"في السنة الثانية من الهجرة خرجت قافلة تجارية لقريش يقودها أبو سفيان، فقرّر الرسول ﷺ أن يسيطر عليها ليُضعف قوة قريش، فغيّر أبو سفيان طريقه وطلب جيشًا من مكة لحمايته."},{"t":"p","x":"جاء جيش المشركين وعددهم قرابة ألف مقاتل، وكان مع الرسول ﷺ ثلاثمئة وثلاثة عشر رجلًا نزلوا عند بئر ماء يُدعى (ماء بدر) يبعد عن المدينة 160 كيلومترًا. طلب الرسول ﷺ منهم ترك القتال فرفضوا غرورًا وهاجموا المسلمين."},{"t":"rule","x":"وقعت معركة بدر في السابع عشر من رمضان في السنة الثانية من الهجرة، ونصر الله المسلمين وأيّدهم بالملائكة. وهي أول معركة للمسلمين مع المشركين بعد الهجرة."},{"t":"list","title":"نتائج معركة بدر","items":["شعر المشركون بالذلة والضعف، وشعر المسلمون بالقوة والعزة.","ساعد النصر على انتشار الإسلام وصارت للمسلمين هيبة بين القبائل.","سمّى القرآن يوم بدر (يوم الفرقان) لأنه فرّق بين الحق والباطل.","قوة الإيمان تغلب كثرة العدد وتحقّق النصر."]},{"t":"h","x":"2 - معركة أحد"},{"t":"p","x":"بعد بدر جمع المشركون جيشًا من ثلاثة آلاف مقاتل لمهاجمة المدينة التي تبعد عن مكة قرابة 450 كيلومترًا. فكتب العباس (رض) عمّ الرسول ﷺ رسالة يخبره بذلك."},{"t":"p","x":"شاور الرسول ﷺ أصحابه، فكان رأيه القتال داخل المدينة، ورأي أصحابه القتال خارجها فاستجاب لرأيهم. أعطى راية المهاجرين للإمام علي (ع) وراية الأنصار لسعد بن عبادة (رض). وكان المسلمون قرابة سبعمئة مقاتل، والتقى الجيشان قرب جبل أحد."},{"t":"p","x":"قسّم الرسول ﷺ جيشه إلى المقاتلين والرماة، وأمر الرماة ألا يتركوا مواقعهم. انتصر المسلمون أولًا، ثم ترك أكثر الرماة مواقعهم، فالتفّ خالد بن الوليد (قبل إسلامه) على المسلمين، فخسروا المعركة."},{"t":"rule","x":"سبب خسارة المسلمين في أحد عدم الالتزام بأوامر الرسول ﷺ والطمع بالغنائم. ومن أبرز الشهداء حمزة عمّ الرسول ﷺ ومصعب بن عمير."},{"t":"p","x":"أمر الله نبيّه أن يلاحق المشركين، فلحقهم المسلمون حتى (حمراء الأسد)، فخاف أبو سفيان وعاد إلى مكة."}],"q":[{"k":"mcq","q":"متى وقعت معركة بدر الكبرى؟","o":["17 رمضان في السنة الثانية من الهجرة","في السنة العاشرة من الهجرة","قبل الهجرة"],"a":0},{"k":"num","q":"كم كان عدد المسلمين في معركة بدر؟","a":"313"},{"k":"num","q":"كم كيلومترًا يبعد ماء بدر عن المدينة المنورة؟","a":"160"},{"k":"mcq","q":"لماذا سُمّيت المعركة ببدر؟","o":["لأنها وقعت عند بئر ماء يُدعى ماء بدر","لأنها وقعت ليلًا","لأن قائدها اسمه بدر"],"a":0},{"k":"mcq","q":"ماذا سمّى القرآن يوم بدر؟","o":["يوم الفرقان","يوم الحساب","يوم الفتح"],"a":0},{"k":"num","q":"كم كان عدد جيش المشركين في معركة أحد؟","a":"3000"},{"k":"mcq","q":"مَن أخبر النبي ﷺ بمؤامرة قريش قبل أحد؟","o":["العباس (رض) عمّ الرسول","أبو سفيان","خالد بن الوليد"],"a":0},{"k":"match","q":"صِل كل راية بمَن حملها في أحد","p":[["راية المهاجرين","علي بن أبي طالب (ع)"],["راية الأنصار","سعد بن عبادة (رض)"]]},{"k":"tf","q":"كان رأي الرسول ﷺ أن يكون القتال خارج المدينة.","a":false,"h":"كان رأيه القتال داخل المدينة، ورأي أصحابه خارجها فاستجاب لهم."},{"k":"mcq","q":"ما سبب خسارة المسلمين في أحد؟","o":["عدم التزام الرماة بأوامر الرسول ﷺ والطمع بالغنائم","قلة السلاح","كثرة عدد المسلمين"],"a":0},{"k":"sort","q":"صنّف","bins":["معركة بدر","معركة أحد"],"items":[["يوم الفرقان",0],["313 مقاتلًا مسلمًا",0],["قصة الرماة",1],["استشهاد حمزة",1],["ملاحقة المشركين إلى حمراء الأسد",1]]},{"k":"tf","q":"نتعلم من بدر أن قوة الإيمان تغلب كثرة العدد.","a":true},{"k":"mcq","q":"إلى أين لاحق المسلمون المشركين بعد أحد؟","o":["حمراء الأسد","بدر","مكة"],"a":0}]},{"id":"u3-l5","title":"من الآداب الإسلامية: الإيثار","pages":"58-59","e":"🤲","learn":[{"t":"rule","x":"الإيثار: أن تقدّم غيرك وتفضّله على نفسك لسدّ حاجته، كأن تعطي محتاجًا مالًا تحتاجه، أو تتنازل عن عمل لمن هو أحوج إليه منك."},{"t":"rule","x":"ضد الإيثار الاستئثار: أن يكون الإنسان أنانيًّا حريصًا بخيلًا ينفرد بالأشياء وحده. والاستئثار يولّد العداوة والكراهية والحرمان بين الناس."},{"t":"p","x":"الإسلام دين الإيثار ورفض الاستئثار، ومَن يؤثر الآخرين على نفسه يحترمه الناس ويحبه الله."},{"t":"p","x":"كان الأنصار المثل الأعلى في الإيثار، فقد أعطوا إخوانهم المهاجرين الأموال والبيوت وقدّموهم على أنفسهم، فمدحهم الله تعالى."},{"t":"ayah","s":59,"a":9,"b":9,"text":"وَٱلَّذِينَ تَبَوَّءُو ٱلدَّارَ وَٱلْإِيمَٰنَ مِن قَبْلِهِمْ يُحِبُّونَ مَنْ هَاجَرَ إِلَيْهِمْ وَلَا يَجِدُونَ فِى صُدُورِهِمْ حَاجَةًۭ مِّمَّآ أُوتُوا۟ وَيُؤْثِرُونَ عَلَىٰٓ أَنفُسِهِمْ وَلَوْ كَانَ بِهِمْ خَصَاصَةٌۭ ۚ وَمَن يُوقَ شُحَّ نَفْسِهِۦ فَأُو۟لَٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ <span class=\"am\">﴿٩﴾</span>","files":["q-059009.mp3"],"ref":"سُورَةُ الحَشۡرِ ٩"},{"t":"p","x":"المثل الأعلى في الإيثار رسول الله ﷺ: كان يعطي طعامه للفقراء، وينفق ما يصله من أموال على المحتاجين، ويبقى أوقاتًا طويلة بلا طعام. وعلينا الاقتداء به والابتعاد عن الأنانية."}],"q":[{"k":"mcq","q":"ما معنى الإيثار؟","o":["أن تقدّم غيرك على نفسك لسدّ حاجته","أن تأخذ كل شيء لنفسك","أن تبيع بثمن غالٍ"],"a":0},{"k":"mcq","q":"ما عكس الإيثار؟","o":["الاستئثار","الكرم","الصبر"],"a":0},{"k":"tf","q":"الاستئثار يولّد العداوة والكراهية بين الناس.","a":true},{"k":"tf","q":"يأمر الإسلام بالاستئثار والأنانية.","a":false,"h":"الإسلام دين الإيثار ورفض الاستئثار."},{"k":"mcq","q":"مَن الذين كانوا المثل الأعلى في الإيثار مع المهاجرين؟","o":["الأنصار","المشركون","اليهود"],"a":0},{"k":"sort","q":"صنّف","bins":["إيثار","استئثار"],"items":[["إعطاء المحتاج مالًا تحتاجه",0],["التنازل عن عمل لمن هو أحوج",0],["إعطاء الطعام للفقراء",0],["الانفراد بالأشياء وحدك",1],["البخل والأنانية",1]]},{"k":"fill","q":"المثل الأعلى في الإيثار هو ___.","o":["رسول الله ﷺ","أبو سفيان","الولد الكذوب"],"a":0},{"k":"mcq","q":"ماذا أعطى الأنصار إخوانهم المهاجرين؟","o":["الأموال والبيوت","السلاح فقط","لا شيء"],"a":0},{"k":"tf","q":"مَن يؤثر الآخرين على نفسه يحترمه الناس ويحبه الله.","a":true}]}]},{"no":4,"title":"الوحدة الرابعة","lessons":[{"id":"u4-l1","title":"سورة الأعلى (للشرح)","pages":"60-64","e":"🌿","learn":[{"t":"ayah","s":87,"a":1,"b":19,"text":"بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ سَبِّحِ ٱسْمَ رَبِّكَ ٱلْأَعْلَى <span class=\"am\">﴿١﴾</span> ٱلَّذِى خَلَقَ فَسَوَّىٰ <span class=\"am\">﴿٢﴾</span> وَٱلَّذِى قَدَّرَ فَهَدَىٰ <span class=\"am\">﴿٣﴾</span> وَٱلَّذِىٓ أَخْرَجَ ٱلْمَرْعَىٰ <span class=\"am\">﴿٤﴾</span> فَجَعَلَهُۥ غُثَآءً أَحْوَىٰ <span class=\"am\">﴿٥﴾</span> سَنُقْرِئُكَ فَلَا تَنسَىٰٓ <span class=\"am\">﴿٦﴾</span> إِلَّا مَا شَآءَ ٱللَّهُ ۚ إِنَّهُۥ يَعْلَمُ ٱلْجَهْرَ وَمَا يَخْفَىٰ <span class=\"am\">﴿٧﴾</span> وَنُيَسِّرُكَ لِلْيُسْرَىٰ <span class=\"am\">﴿٨﴾</span> فَذَكِّرْ إِن نَّفَعَتِ ٱلذِّكْرَىٰ <span class=\"am\">﴿٩﴾</span> سَيَذَّكَّرُ مَن يَخْشَىٰ <span class=\"am\">﴿١٠﴾</span> وَيَتَجَنَّبُهَا ٱلْأَشْقَى <span class=\"am\">﴿١١﴾</span> ٱلَّذِى يَصْلَى ٱلنَّارَ ٱلْكُبْرَىٰ <span class=\"am\">﴿١٢﴾</span> ثُمَّ لَا يَمُوتُ فِيهَا وَلَا يَحْيَىٰ <span class=\"am\">﴿١٣﴾</span> قَدْ أَفْلَحَ مَن تَزَكَّىٰ <span class=\"am\">﴿١٤﴾</span> وَذَكَرَ ٱسْمَ رَبِّهِۦ فَصَلَّىٰ <span class=\"am\">﴿١٥﴾</span> بَلْ تُؤْثِرُونَ ٱلْحَيَوٰةَ ٱلدُّنْيَا <span class=\"am\">﴿١٦﴾</span> وَٱلْءَاخِرَةُ خَيْرٌۭ وَأَبْقَىٰٓ <span class=\"am\">﴿١٧﴾</span> إِنَّ هَٰذَا لَفِى ٱلصُّحُفِ ٱلْأُولَىٰ <span class=\"am\">﴿١٨﴾</span> صُحُفِ إِبْرَٰهِيمَ وَمُوسَىٰ <span class=\"am\">﴿١٩﴾</span>","files":["q-087001.mp3","q-087002.mp3","q-087003.mp3","q-087004.mp3","q-087005.mp3","q-087006.mp3","q-087007.mp3","q-087008.mp3","q-087009.mp3","q-087010.mp3","q-087011.mp3","q-087012.mp3","q-087013.mp3","q-087014.mp3","q-087015.mp3","q-087016.mp3","q-087017.mp3","q-087018.mp3","q-087019.mp3"],"ref":"سُورَةُ الأَعۡلَىٰ ١–١٩"},{"t":"word","w":"سبّح اسم ربك","d":"نزّه ربك عن النقائص"},{"t":"word","w":"الأعلى","d":"فوق كل شيء والقادر على كل شيء"},{"t":"word","w":"قدّر","d":"الله هو الذي جعل لكل مخلوق شكله وصورته وعمره وحياته"},{"t":"word","w":"أخرج المرعى","d":"أنبت العشب"},{"t":"word","w":"غثاء","d":"يابسًا"},{"t":"word","w":"أحوى","d":"مائلًا للسواد"},{"t":"word","w":"سنقرئك فلا تنسى","d":"سنقرأ عليك القرآن فلا تنساه بإذننا"},{"t":"word","w":"الأشقى","d":"الذي ليس في قلبه إيمان ولا مخافة من الله"},{"t":"word","w":"تؤثرون","d":"تفضّلون، تحبّون"},{"t":"list","title":"المعنى العام","items":["اذكر الله كثيرًا ونزّهه عن النقص، ولا تذكر اسمه إلا بخشوع وتعظيم، وقل: سبحان ربي الأعلى.","الله خالق الخلق، قدّر لكل شيء صورته وشكله، وأنبت الزرع الأخضر ثم يجفّ ويميل لونه إلى السواد.","سيعلّم الله نبيّه ﷺ القرآن فلا ينساه، والله يعلم الأعمال الظاهرة والمخفية.","يتذكّر مَن يخاف الله، ويبتعد الأشقى الذي مصيره النار.","يفوز برضا الله وجنّته مَن طهّر نفسه وذكر الله وصلّى.","الآخرة دار الخلود وهي خير وأبقى، والدنيا دار الزوال.","هذه الوصايا موجودة في صحف إبراهيم وموسى (ع)."]}],"q":[{"k":"match","q":"صِل كل كلمة بمعناها","p":[["تؤثرون","تفضّلون"],["أحوى","مائلًا للسواد"],["غثاء","يابسًا"],["أخرج المرعى","أنبت العشب"],["الأعلى","فوق كل شيء"]]},{"k":"mcq","q":"مَن المخاطَب في سورة الأعلى؟","o":["النبي محمد ﷺ","موسى (ع)","فرعون"],"a":0},{"k":"tf","q":"ينسى النبي ﷺ القرآن الذي يقرؤه الله عليه.","a":false,"h":"سنقرئك فلا تنسى: لا ينساه بإذن الله."},{"k":"tf","q":"الله تعالى يعلم ما نُظهره وما نُخفيه في قلوبنا.","a":true},{"k":"mcq","q":"مَن الذي يفوز برضا الله وجنّته؟","o":["مَن طهّر نفسه وذكر اسم ربه فصلّى","مَن جمع المال","مَن فضّل الدنيا على الآخرة"],"a":0},{"k":"mcq","q":"أين ذكر الله هذه الوصايا قبل الإسلام؟","o":["في صحف إبراهيم وموسى","في كتب الشعراء","في الإنجيل فقط"],"a":0},{"k":"fill","q":"والآخرة ___ وأبقى.","o":["خير","أصغر","أقرب"],"a":0},{"k":"mcq","q":"مَن الأشقى؟","o":["الذي ليس في قلبه إيمان ولا مخافة من الله","الذي يذكر الله كثيرًا","الذي يصلّي"],"a":0},{"k":"order","q":"رتّب مراحل النبات كما في السورة","o":["أخرج الله المرعى (العشب الأخضر)","جفّ فصار غثاءً يابسًا","مال لونه إلى السواد (أحوى)"]},{"k":"tf","q":"تفضيل الدنيا على الآخرة اختيار صحيح.","a":false,"h":"الآخرة دار الخلود وهي أفضل من الدنيا الفانية."},{"k":"mcq","q":"مَن الذي خلق المخلوقات وقدّر لها صورها؟","o":["الله تعالى","الإنسان","الطبيعة"],"a":0}]},{"id":"u4-l2","title":"من العقيدة الإسلامية: حوار في العقيدة","pages":"65-67","e":"⚖️","learn":[{"t":"p","x":"سأل أحمد أمّه: لماذا يعاقب الله الكافرين والعاصين بالنار وهو أرحم الراحمين؟ فقالت: سأجيبك بعد أن تقيم صلاتك وتتناول العشاء."},{"t":"list","title":"آداب في القصة","items":["اعتدل أحمد في جلوسه احترامًا لأمّه ورحّب بها.","أقام صلاته، فالصلاة خير عمل يقرّبه إلى الله.","بدأ الطعام بالبسملة وختمه بحمد الله وشكره.","شكر أمّه ودعا لها، ثم غسل يديه وأسنانه."]},{"t":"p","x":"سألته أمّه: هل ترضى أن يساويك المعلم بالتلاميذ الكسالى؟ قال: لا، فالعدل أن ينال كل تلميذ ما يستحق."},{"t":"rule","x":"الله حكيم عادل لا يظلم أحدًا، فلا يساوي بين مَن آمن به وأطاعه ومَن كفر به وعصاه. يجازي المؤمنين بالجنة لإيمانهم وأعمالهم الصالحة، والكافرين والعاصين بالنار بسبب كفرهم وأعمالهم السيئة، بعد أن بعث لهم الأنبياء."},{"t":"rule","x":"يجب أن نؤمن باليوم الآخر: بعد الموت يحيي الله الإنسان ليحاسبه على أعماله، فالثواب للمؤمنين المطيعين والعقاب للكافرين والعاصين."}],"q":[{"k":"mcq","q":"لماذا جلس أحمد باعتدال حين دخلت أمّه؟","o":["احترامًا لأمّه","لأنه كان متعبًا","ليقرأ بصوت عالٍ"],"a":0},{"k":"tf","q":"يساوي الله تعالى بين المؤمن والكافر.","a":false,"h":"الله عادل لا يساوي بين مَن أطاعه ومَن عصاه."},{"k":"mcq","q":"ما مصير المؤمنين المطيعين لله في الآخرة؟","o":["الجنة","النار","لا حساب لهم"],"a":0},{"k":"mcq","q":"ما مصير الكافرين والعاصين في الآخرة؟","o":["النار بسبب كفرهم وأعمالهم السيئة","الجنة","يعودون إلى الدنيا"],"a":0},{"k":"sort","q":"صنّف أفعال أحمد","bins":["قبل الطعام وفي أوله","بعد الطعام"],"items":[["أقام صلاته",0],["بدأ بالبسملة",0],["حمد الله وشكره",1],["غسل يديه وأسنانه",1]]},{"k":"fill","q":"الله تعالى حكيم و___ لا يظلم أحدًا من خلقه.","o":["عادل","غاضب","بعيد"],"a":0},{"k":"tf","q":"العدل أن ينال كل تلميذ ما يستحق من الدرجات والاحترام.","a":true},{"k":"order","q":"رتّب ما يحدث للإنسان","o":["يعيش في الدنيا ويعمل","يموت","يحييه الله يوم القيامة","يُحاسَب على أعماله"]},{"k":"tf","q":"أرسل الله الأنبياء ليهدوا الناس إلى طريق الحق قبل أن يحاسبهم.","a":true},{"k":"mcq","q":"قالت الأم إن أحمد يحبه معلّموه لأنه:","o":["مجتهد ومؤدّب يحترم معلّميه","يتغيّب عن الدوام","يؤذي زملاءه"],"a":0}]},{"id":"u4-l3","title":"الحديث الشريف: حفظ اللسان","pages":"68-69","e":"👄","learn":[{"t":"p","x":"قال رسول الله ﷺ: (رحم الله امرأً قال خيرًا فغنم، أو سكت عن سوءٍ فسلم)."},{"t":"p","x":"خلق الله الإنسان وعلّمه النطق، وأعطاه السمع والعقل ليعرف النافع من الضار. والكلمات بعضها نافع وبعضها ضار."},{"t":"list","title":"كلام المؤمن","items":["يتكلم دائمًا بالكلمة الطيبة النافعة.","يعلّم الناس ويرشدهم إلى الأشياء النافعة.","يرشدهم إلى التعاون والإصلاح وترك العداوة.","ينهاهم عن الأشياء الضارة."]},{"t":"rule","x":"مَن يقول كلمة الخير يغنم، أي يربح مرضاة الله وحب الناس واحترامهم."},{"t":"rule","x":"إذا سمع الإنسان كلام السوء كالغيبة والنميمة ولم يستطع تغييره فعليه أن يسكت ولا يشارك، ففي سكوته سلامة من ضرر الآخرين ومن عقاب الله."},{"t":"p","x":"اللسان كثيرًا ما يجلب للإنسان الأذى والمشكلات، والكلمة الطيبة تحقق الخير. فلنفكر في الكلمة قبل أن نقولها."}],"q":[{"k":"fill","q":"قال رسول الله ﷺ: (رحم الله امرأً قال خيرًا فغنم، أو سكت عن سوءٍ ___).","o":["فسلم","فندم","فربح"],"a":0},{"k":"mcq","q":"ما معنى (فغنم) في الحديث؟","o":["ربح","خسر","سكت"],"a":0},{"k":"mcq","q":"ماذا يربح مَن يقول كلمة الخير؟","o":["مرضاة الله وحب الناس واحترامهم","المال فقط","لا شيء"],"a":0},{"k":"mcq","q":"ماذا يفعل الإنسان إذا سمع كلام سوء لا يستطيع تغييره؟","o":["يسكت ولا يشارك فيه","يشارك فيه","ينقله إلى غيره"],"a":0},{"k":"sort","q":"صنّف الكلام","bins":["كلام خير","كلام سوء"],"items":[["الإصلاح بين الناس",0],["تعليم الناس النافع",0],["الكلمة الطيبة",0],["الغيبة",1],["النميمة",1],["التحريض على الظلم",1]]},{"k":"tf","q":"علينا أن نفكر في الكلمة قبل أن نقولها.","a":true},{"k":"tf","q":"اللسان لا يجلب للإنسان أي ضرر.","a":false,"h":"اللسان كثيرًا ما يجلب للإنسان الأذى والمشكلات."},{"k":"tf","q":"في السكوت عن السوء سلامة من عقاب الله.","a":true},{"k":"mcq","q":"بماذا يعرف الإنسان النافع من الضار؟","o":["بعقله وتفكيره الصحيح","بكثرة الكلام","بالصراخ"],"a":0}]},{"id":"u4-l4","title":"من سير الأنبياء: نبي الله موسى (عليه السلام)","pages":"70-75","e":"🌊","learn":[{"t":"p","x":"حكم الفراعنة مصر، وكان آخرهم ظالمًا ادّعى أنه (الرب الأعلى). سمع أن مولودًا من بني إسرائيل سيكون نبيًّا ويذهب ملكه على يديه، فأمر بقتل كل غلام ذكر يولد في ذلك العام."},{"t":"p","x":"خافت أم موسى على وليدها، فأوحى الله إليها فوضعته في صندوق من خشب وألقته في نهر النيل، وقالت لأخته: تتبّعي أثره."},{"t":"p","x":"أوصلت الأمواج الصندوق إلى قصر فرعون، فأخرجته جارية وقدّمته إلى زوجة فرعون التي كانت لا تلد، ففرحت به، ووافق فرعون على تربيته في قصره."},{"t":"p","x":"لم يقبل الطفل المرضعات، فدلّتهم أخته على مرضعة، فكانت أمّه، فارتضاها حتى أتمّ الرضاعة، وفرحت بعودته إليها."},{"t":"p","x":"كبر موسى (ع) في القصر قويًّا ذا حكمة وعلم، ثم خرج من مصر خائفًا إلى الصحراء. وفي عودته رأى نارًا في ليلة مظلمة، فسمع نداء ربه."},{"t":"ayah","s":20,"a":12,"b":12,"text":"إِنِّىٓ أَنَا۠ رَبُّكَ فَٱخْلَعْ نَعْلَيْكَ ۖ إِنَّكَ بِٱلْوَادِ ٱلْمُقَدَّسِ طُوًۭى <span class=\"am\">﴿١٢﴾</span>","files":["q-020012.mp3"],"ref":"سُورَةُ طه ١٢"},{"t":"p","x":"جعل الله أخاه هارون وزيرًا له، ولُقّب موسى (ع) بكليم الله. ومن معجزاته: العصا تتحول إلى ثعبان، ويده تخرج بيضاء كالقمر المنير."},{"t":"p","x":"جمع فرعون السحرة فألقوا حبالهم وعصيّهم، فألقى موسى عصاه فصارت ثعبانًا يلقف ما صنعوا، فسجد السحرة وقالوا: آمنّا برب العالمين، فأمر فرعون بصلبهم."},{"t":"p","x":"أمر الله موسى بالخروج مع المؤمنين، فانشقّ البحر فعبروه بسلام، وتبعهم فرعون وجنوده فانهالت عليهم الأمواج فغرقوا."},{"t":"ayah","s":26,"a":65,"b":66,"text":"وَأَنجَيْنَا مُوسَىٰ وَمَن مَّعَهُۥٓ أَجْمَعِينَ <span class=\"am\">﴿٦٥﴾</span> ثُمَّ أَغْرَقْنَا ٱلْءَاخَرِينَ <span class=\"am\">﴿٦٦﴾</span>","files":["q-026065.mp3","q-026066.mp3"],"ref":"سُورَةُ الشُّعَرَاءِ ٦٥–٦٦"}],"q":[{"k":"mcq","q":"ماذا ادّعى فرعون بين الناس؟","o":["أنه الرب الأعلى","أنه نبي","أنه ساحر"],"a":0},{"k":"mcq","q":"لماذا أمر فرعون بقتل كل ذكر يولد في بني إسرائيل؟","o":["لأنه سمع أن مولودًا منهم سيذهب ملكه على يديه","لأنهم كثيرون","لأنهم فقراء"],"a":0},{"k":"mcq","q":"ماذا فعلت أم موسى بعدما ولدته؟","o":["وضعته في صندوق وألقته في نهر النيل","أخفته في البيت","أعطته لفرعون"],"a":0},{"k":"mcq","q":"لمن أعطت الجارية الطفل موسى؟","o":["زوجة فرعون","أخت موسى","السحرة"],"a":0},{"k":"mcq","q":"مَن أرضعت موسى (ع)؟","o":["أمّه","زوجة فرعون","جارية القصر"],"a":0},{"k":"fill","q":"لُقّب موسى (ع) بـ ___ الله.","o":["كليم","خليل","حبيب"],"a":0},{"k":"sort","q":"صنّف","bins":["من معجزات موسى (ع)","من فعل السحرة"],"items":[["العصا تصير ثعبانًا",0],["اليد البيضاء",0],["انشقاق البحر",0],["إلقاء الحبال والعصي",1]]},{"k":"tf","q":"بعد أن رأى السحرة معجزة موسى سجدوا لله وقالوا: آمنّا برب العالمين.","a":true},{"k":"tf","q":"عبر فرعون وجنوده البحر بسلام.","a":false,"h":"انهالت عليهم الأمواج فكانوا من المغرقين."},{"k":"order","q":"رتّب أحداث قصة موسى (ع)","o":["ألقته أمّه في نهر النيل","تربّى في قصر فرعون","خرج إلى الصحراء","كلّمه الله وأرسله","عبر البحر مع المؤمنين وغرق فرعون"]},{"k":"mcq","q":"مَن جعله الله وزيرًا لموسى (ع)؟","o":["أخوه هارون (ع)","السحرة","زوجة فرعون"],"a":0},{"k":"mcq","q":"لماذا ذهب موسى وهارون (ع) إلى مصر؟","o":["لدعوة فرعون إلى الله ومواجهة ظلمه","للتجارة","لزيارة القصر"],"a":0}]},{"id":"u4-l5","title":"آداب إسلامية: احترام النظام والقانون","pages":"76-77","e":"🚦","learn":[{"t":"p","x":"في سفرة عائلية رأت الأسرة سيارة محطمة. قال الأب: السائق هو السبب، لم يحترم قوانين المرور فجاء مسرعًا فاصطدم بسيارة أخرى، وتسبّب بأذى الركاب وسيُحال إلى المحكمة."},{"t":"rule","x":"القانون والنظام لصالح كل إنسان، وعلينا أن نحترم القانون ونساعد الشرطة والموظفين على حفظ النظام. والله يأمرنا بطاعة القانون والسلطة الشرعية التي تحمي صالح المجتمع."},{"t":"p","x":"قالت زينب: أصدرت وزارة الصحة تعليمات للمطاعم ومحال الأغذية تأمر بالنظافة ومراعاة قواعد الصحة وتمنع بيع الأغذية التالفة."},{"t":"rule","x":"نحترم القانون والنظام لأن فيهما حفظ مصالحنا وحياتنا وراحتنا. ومَن يخالفهما يضرّ نفسه والآخرين ويجلب على نفسه العقاب والخسارة."}],"q":[{"k":"mcq","q":"لماذا تحطمت السيارة في الطريق؟","o":["لأن السائق لم يحترم قوانين المرور","لأن الطريق جميل","لأن السيارة جديدة"],"a":0},{"k":"tf","q":"القانون والنظام لصالح كل إنسان.","a":true},{"k":"tf","q":"مَن يخالف القانون يضرّ الآخرين فقط ولا يضرّ نفسه.","a":false,"h":"يضرّ نفسه والآخرين ويجلب العقاب على نفسه."},{"k":"mcq","q":"ماذا تأمر تعليمات وزارة الصحة للمطاعم؟","o":["بالنظافة ومنع بيع الأغذية التالفة","بزيادة الأسعار","بإغلاق المطاعم"],"a":0},{"k":"sort","q":"صنّف السلوك","bins":["احترام القانون","مخالفة القانون"],"items":[["الالتزام بإشارات المرور",0],["مساعدة الشرطة على حفظ النظام",0],["النظافة في المطعم",0],["السرعة الزائدة",1],["بيع الأغذية التالفة",1]]},{"k":"fill","q":"نحترم القانون والنظام لأن فيهما حفظ ___ وحياتنا وراحتنا.","o":["مصالحنا","أموال غيرنا","ألعابنا"],"a":0},{"k":"mcq","q":"ماذا يكسب أصحاب المطاعم حين يحترمون التعليمات؟","o":["ثقة الزبائن ويحافظون على الصحة","خسارة كبيرة","عقابًا"],"a":0},{"k":"tf","q":"يأمرنا الله تعالى بطاعة القانون والسلطة الشرعية التي تحمي صالح المجتمع.","a":true},{"k":"mcq","q":"إلى أين سيُحال السائق المخالف؟","o":["المحكمة","المدرسة","المستشفى فقط"],"a":0}]}]},{"no":5,"title":"الوحدة الخامسة","lessons":[{"id":"u5-l1","title":"سورة البلد (الحفظ من 1 - 10)","pages":"78-84","e":"🕋","learn":[{"t":"ayah","s":90,"a":1,"b":20,"text":"بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ لَآ أُقْسِمُ بِهَٰذَا ٱلْبَلَدِ <span class=\"am\">﴿١﴾</span> وَأَنتَ حِلٌّۢ بِهَٰذَا ٱلْبَلَدِ <span class=\"am\">﴿٢﴾</span> وَوَالِدٍۢ وَمَا وَلَدَ <span class=\"am\">﴿٣﴾</span> لَقَدْ خَلَقْنَا ٱلْإِنسَٰنَ فِى كَبَدٍ <span class=\"am\">﴿٤﴾</span> أَيَحْسَبُ أَن لَّن يَقْدِرَ عَلَيْهِ أَحَدٌۭ <span class=\"am\">﴿٥﴾</span> يَقُولُ أَهْلَكْتُ مَالًۭا لُّبَدًا <span class=\"am\">﴿٦﴾</span> أَيَحْسَبُ أَن لَّمْ يَرَهُۥٓ أَحَدٌ <span class=\"am\">﴿٧﴾</span> أَلَمْ نَجْعَل لَّهُۥ عَيْنَيْنِ <span class=\"am\">﴿٨﴾</span> وَلِسَانًۭا وَشَفَتَيْنِ <span class=\"am\">﴿٩﴾</span> وَهَدَيْنَٰهُ ٱلنَّجْدَيْنِ <span class=\"am\">﴿١٠﴾</span> فَلَا ٱقْتَحَمَ ٱلْعَقَبَةَ <span class=\"am\">﴿١١﴾</span> وَمَآ أَدْرَىٰكَ مَا ٱلْعَقَبَةُ <span class=\"am\">﴿١٢﴾</span> فَكُّ رَقَبَةٍ <span class=\"am\">﴿١٣﴾</span> أَوْ إِطْعَٰمٌۭ فِى يَوْمٍۢ ذِى مَسْغَبَةٍۢ <span class=\"am\">﴿١٤﴾</span> يَتِيمًۭا ذَا مَقْرَبَةٍ <span class=\"am\">﴿١٥﴾</span> أَوْ مِسْكِينًۭا ذَا مَتْرَبَةٍۢ <span class=\"am\">﴿١٦﴾</span> ثُمَّ كَانَ مِنَ ٱلَّذِينَ ءَامَنُوا۟ وَتَوَاصَوْا۟ بِٱلصَّبْرِ وَتَوَاصَوْا۟ بِٱلْمَرْحَمَةِ <span class=\"am\">﴿١٧﴾</span> أُو۟لَٰٓئِكَ أَصْحَٰبُ ٱلْمَيْمَنَةِ <span class=\"am\">﴿١٨﴾</span> وَٱلَّذِينَ كَفَرُوا۟ بِـَٔايَٰتِنَا هُمْ أَصْحَٰبُ ٱلْمَشْـَٔمَةِ <span class=\"am\">﴿١٩﴾</span> عَلَيْهِمْ نَارٌۭ مُّؤْصَدَةٌۢ <span class=\"am\">﴿٢٠﴾</span>","files":["q-090001.mp3","q-090002.mp3","q-090003.mp3","q-090004.mp3","q-090005.mp3","q-090006.mp3","q-090007.mp3","q-090008.mp3","q-090009.mp3","q-090010.mp3","q-090011.mp3","q-090012.mp3","q-090013.mp3","q-090014.mp3","q-090015.mp3","q-090016.mp3","q-090017.mp3","q-090018.mp3","q-090019.mp3","q-090020.mp3"],"ref":"سُورَةُ البَلَدِ ١–٢٠"},{"t":"p","x":"آيات الحفظ من سورة البلد من الآية 1 إلى الآية 10."},{"t":"word","w":"لا أقسم بهذا البلد","d":"أقسم بمكة"},{"t":"word","w":"حِلّ","d":"مقيم"},{"t":"word","w":"ووالد وما ولد","d":"آدم وذريته"},{"t":"word","w":"في كبد","d":"في تعب وشدة"},{"t":"word","w":"أيحسب","d":"أيظنّ"},{"t":"word","w":"مالًا لُبدًا","d":"مالًا كثيرًا"},{"t":"word","w":"وهديناه النجدين","d":"بيّنّا له طريق الخير وطريق الشر"},{"t":"word","w":"اقتحم العقبة","d":"اجتاز وعبر الطريق الشاق والصعب"},{"t":"word","w":"فكّ رقبة","d":"تخليصها من الرق والعبودية"},{"t":"word","w":"في مسغبة","d":"في مجاعة"},{"t":"word","w":"ذا مقربة","d":"من الأقرباء"},{"t":"word","w":"ذا متربة","d":"شديد الفقر"},{"t":"word","w":"مؤصدة","d":"مغلقة"},{"t":"list","title":"المعنى العام","items":["أقسم الله بمكة البلد الأمين ورسول الله ﷺ مقيم فيها، وأقسم بآدم (ع) وذريته.","حياة الإنسان مرتبطة بالتعب والمشقة، وفي هذا مواساة للمؤمنين المستضعفين كياسر وولده عمار وبلال وصهيب، وللرسول ﷺ.","هل يظن الكافر أن لا أحد يراه حين ينفق ماله في الحرام؟ الله يراه وهو العالم بكل شيء.","أعطى الله الإنسان عينين ولسانًا وشفتين، وبيّن له طريق الخير والشر.","العقبة: أهوال يوم القيامة، ولا يجتازها إلا مَن عمل الخير: أعتق رقبة، أو أطعم يتيمًا قريبًا أو مسكينًا فقيرًا في أيام المجاعة.","لا يُقبل عمل بغير إيمان، والمؤمنون يتواصون بالصبر وبالمرحمة، وهم أصحاب الميمنة يأخذون كتبهم بأيمانهم.","الكافرون أصحاب المشأمة يأخذون كتبهم بشمالهم، وعليهم نار مغلقة."]},{"t":"p","x":"قال رسول الله ﷺ: (من لا يرحم الناس لا يرحمه الله)."}],"q":[{"k":"mcq","q":"أي بلد أشارت إليه سورة البلد؟","o":["مكة","المدينة","مصر"],"a":0},{"k":"match","q":"صِل كل كلمة بمعناها","p":[["في كبد","في تعب وشدة"],["لُبدًا","كثيرًا"],["مسغبة","مجاعة"],["متربة","شدة الفقر"],["مؤصدة","مغلقة"]]},{"k":"mcq","q":"ما معنى (وهديناه النجدين)؟","o":["بيّنّا له طريق الخير وطريق الشر","أعطيناه مالًا كثيرًا","أسكنّاه في مكة"],"a":0},{"k":"mcq","q":"ما العقبة في السورة؟","o":["أهوال يوم القيامة","جبل في مكة","بئر ماء"],"a":0},{"k":"sort","q":"صنّف الأعمال","bins":["تُعين على اجتياز العقبة","لا تُعين عليها"],"items":[["فكّ رقبة",0],["إطعام اليتيم القريب",0],["إطعام المسكين الفقير",0],["إنفاق المال في الحرام",1],["إيذاء المؤمنين",1]]},{"k":"tf","q":"يجتاز العقبة الكافر الذي لا يؤمن بالله إذا أطعم الطعام.","a":false,"h":"لا يُقبل عمل من الأعمال بغير إيمان بالله."},{"k":"mcq","q":"مَن المؤمنون الذين تعرّضوا لأذى المشركين ممن ذكرهم الدرس؟","o":["ياسر وعمار وبلال وصهيب","أبو سفيان وخالد","فرعون وهامان"],"a":0},{"k":"fill","q":"المؤمنون تواصوا بالصبر وتواصوا بـ ___.","o":["المرحمة","المال","الغضب"],"a":0},{"k":"match","q":"صِل كل فريق بما يناسبه","p":[["أصحاب الميمنة","يأخذون كتبهم باليمين"],["أصحاب المشأمة","يأخذون كتبهم بالشمال"]]},{"k":"tf","q":"الله يرى الإنسان حين يعمل الأعمال المحرّمة.","a":true},{"k":"fill","q":"قال رسول الله ﷺ: (من لا يرحم الناس لا ___ الله).","o":["يرحمه","يحبه","يعطيه"],"a":0},{"k":"tf","q":"الراحة الكاملة تكون في الآخرة حين يدخل المؤمنون الجنة.","a":true}]},{"id":"u5-l2","title":"من العقيدة الإسلامية: من أسماء الله الحسنى","pages":"85-87","e":"✨","learn":[{"t":"ayah","s":23,"a":116,"b":116,"text":"فَتَعَٰلَى ٱللَّهُ ٱلْمَلِكُ ٱلْحَقُّ ۖ لَآ إِلَٰهَ إِلَّا هُوَ رَبُّ ٱلْعَرْشِ ٱلْكَرِيمِ <span class=\"am\">﴿١١٦﴾</span>","files":["q-023116.mp3"],"ref":"سُورَةُ المُؤۡمِنُونَ ١١٦"},{"t":"list","title":"من أسماء الله الحسنى ومعانيها","items":["الملك: الخلق كله مُلك لله، وهو الذي يتصرّف فيه، ولا يستطيع أحد أن يمنع إرادة الله.","الودود: المحبّ، فالله محبّ لخلقه ويحب الخير لهم.","المنتقم: يكره الشر والجريمة والكفر والظلم والفساد، ويعاقب المجرمين والظالمين والكافرين.","المؤمن: الله مصدر الأمن والأمان، ويريد الأمن للناس جميعًا.","الوهّاب: كثير العطاء للخلق من غير عوض منهم.","الشكور: يشكر للناس أفعالهم الخيّرة وطاعتهم، ويعطيهم على القليل الثواب العظيم الدائم."]},{"t":"p","x":"نحب الله تعالى الذي أنعم علينا بنعم كثيرة لا تُعدّ ولا تُحصى، ولأنه يحبنا ويحب لنا الخير."},{"t":"ayah","s":3,"a":8,"b":8,"text":"رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِن لَّدُنكَ رَحْمَةً ۚ إِنَّكَ أَنتَ ٱلْوَهَّابُ <span class=\"am\">﴿٨﴾</span>","files":["q-003008.mp3"],"ref":"سُورَةُ آلِ عِمۡرَانَ ٨"},{"t":"rule","x":"أعطى الله الإنسان الحياة والقوة والسمع والبصر والعقل والطعام والشراب، وواجب الإنسان أن يشكر الله ويوحّده ويعبده."},{"t":"rule","x":"يضاعف الله الحسنة بعشرة أمثالها، وعلى المسلم أن يشكر الله العظيم."}],"q":[{"k":"match","q":"صِل كل اسم من أسماء الله الحسنى بمعناه","p":[["الودود","المحبّ لخلقه"],["الوهّاب","كثير العطاء بلا عوض"],["المؤمن","مصدر الأمن والأمان"],["الشكور","يشكر للناس أفعالهم الخيّرة"],["الملك","الخلق كله مُلكه"]]},{"k":"mcq","q":"ما معنى (المنتقم)؟","o":["يكره الشر والظلم ويعاقب المجرمين","يحب الظالمين","لا يحاسب أحدًا"],"a":0},{"k":"tf","q":"يستطيع أحد من الناس أن يمنع إرادة الله.","a":false,"h":"لا يستطيع أحد أن يمنع إرادة الله."},{"k":"fill","q":"يضاعف الله الحسنة بـ ___ أمثالها.","o":["عشرة","اثنين","ثلاثة"],"a":0},{"k":"mcq","q":"مَن الذين يُحدثون الخوف والرعب عند الناس؟","o":["المجرمون والظالمون","المؤمنون","المعلمون"],"a":0},{"k":"tf","q":"معاقبة المجرم والظالم حق.","a":true},{"k":"mcq","q":"ما واجب الإنسان تجاه عطاء الله؟","o":["أن يشكر الله ويوحّده ويعبده","أن ينسى النعم","أن يفتخر بها"],"a":0},{"k":"sort","q":"صنّف","bins":["من أسماء الله الحسنى في الدرس","ليس منها في الدرس"],"items":[["الملك",0],["الودود",0],["الوهّاب",0],["الشكور",0],["الأشقى",1],["المفتون",1]]},{"k":"num","q":"كم اسمًا من أسماء الله الحسنى شرح هذا الدرس؟","a":"6"},{"k":"tf","q":"الله تعالى يعطي الخلق ويطلب منهم عوضًا عن عطائه.","a":false,"h":"الوهّاب كثير العطاء من غير عوض."}]},{"id":"u5-l3","title":"من الحديث الشريف: التوبة","pages":"88-89","e":"🤍","learn":[{"t":"p","x":"روي عن النبي ﷺ قوله: (ليس شيءٌ أحبَّ إلى الله تعالى من مؤمن تائب)."},{"t":"list","title":"أعمال محرّمة","items":["الكذب والظلم والسرقة","شرب الخمر والمخدرات والفوضى","قتل النفس البريئة والنميمة وعقوق الوالدين"]},{"t":"p","x":"حرّم الله هذه الأعمال لأنها ضارة بالفرد والمجتمع والدولة. وأمرنا بواجبات فيها مصلحة لنا، مثل الصلاة والصوم والزكاة وأداء الأمانة وبر الوالدين وتحقيق العدالة وحفظ الأمن."},{"t":"rule","x":"المعصية: فعل بعض المحرّمات أو ترك بعض الواجبات. والتوبة: ترك المعصية وعدم فعلها مرة أخرى."},{"t":"list","title":"كيف نتوب؟","items":["نترك الذنب والفعل الخاطئ.","نندم على فعل الذنب.","نستغفر الله.","لا نعود إلى الذنب مرة أخرى."]},{"t":"p","x":"التوبة تساعد الإنسان على إصلاح نفسه، والله يحب الذي يتوب ويطهّر نفسه من الذنوب كما يطهّر ثوبه من القذارة. والله غفور رحيم يغفر الذنوب."}],"q":[{"k":"fill","q":"قال النبي ﷺ: (ليس شيءٌ أحبَّ إلى الله تعالى من مؤمن ___).","o":["تائب","غني","قوي"],"a":0},{"k":"mcq","q":"ما التوبة؟","o":["ترك المعصية وعدم فعلها مرة أخرى","تكرار الذنب","الحزن فقط"],"a":0},{"k":"mcq","q":"لماذا حرّم الله تعالى بعض الأعمال؟","o":["لأنها ضارة بالفرد والمجتمع والدولة","لأنها صعبة","لأنها جديدة"],"a":0},{"k":"sort","q":"صنّف","bins":["محرّمات","واجبات"],"items":[["الكذب",0],["السرقة",0],["عقوق الوالدين",0],["الصلاة",1],["أداء الأمانة",1],["بر الوالدين",1]]},{"k":"order","q":"رتّب خطوات التوبة","o":["ترك الذنب","الندم على فعله","الاستغفار","عدم العودة إليه"]},{"k":"tf","q":"الله يغفر لمن يندم ويتوب لأنه غفور رحيم.","a":true},{"k":"tf","q":"المعصية هي فعل الواجبات.","a":false,"h":"المعصية فعل المحرّمات أو ترك الواجبات."},{"k":"mcq","q":"ما فائدة التوبة؟","o":["تساعد الإنسان على إصلاح نفسه وترك الأعمال السيئة","تزيد الذنوب","لا فائدة لها"],"a":0},{"k":"mcq","q":"لماذا أوجب الله الواجبات؟","o":["لوجود مصلحة ومنفعة للإنسان فيها","ليُتعب الإنسان","بلا سبب"],"a":0}]},{"id":"u5-l4","title":"من الشخصيات الإسلامية: مصعب بن عمير (رض)","pages":"90-92","e":"🚩","learn":[{"t":"p","x":"كان مصعب بن عمير شابًّا من أسرة غنية من أهل مكة، وهو من أقرباء الرسول ﷺ. سمع ببعثة النبي ﷺ فدخل عليه في دار الأرقم بن أبي الأرقم فأسلم سرًّا."},{"t":"p","x":"كان أبوه وأمّه ضد نبوّة النبي ﷺ، فلما علم أبوه بإسلامه قيّده وحبسه في البيت أيامًا، ثم ساعدته أمّه على الهرب، فالتحق بالمسلمين المهاجرين إلى الحبشة."},{"t":"p","x":"عاد إلى مكة مع بعض المسلمين، ولم يعد إلى بيت أهله لأنهما مازالا مشركين. ثم اختاره النبي ﷺ سفيرًا إلى المدينة (يثرب) ليعلّم أهلها الدين، فكثر المسلمون، وسمّاه أهلها (المقرئ) لأنه يقرئهم القرآن."},{"t":"p","x":"حمل الراية في معركة بدر وكان من القادة الشجعان، ثم دافع عن الرسول ﷺ في معركة أحد فاستُشهد فيها."},{"t":"list","title":"نتعلم من مصعب","items":["ترك الثروة والمال وعاش حياة الفقر من أجل الحق والإيمان.","هاجر في سبيل الله مرتين: إلى الحبشة ثم إلى المدينة.","كان داعية ومعلّمًا للدين والقرآن، وأسلم أكثر أهل المدينة على يده.","جاهد في سبيل الله واستُشهد من أجل الحق."]}],"q":[{"k":"mcq","q":"مَن مصعب بن عمير؟","o":["شاب غني من مكة من أقرباء الرسول ﷺ","ملك الحبشة","قائد المشركين"],"a":0},{"k":"mcq","q":"أين أسلم مصعب بن عمير؟","o":["في دار الأرقم بن أبي الأرقم","في المدينة","في الحبشة"],"a":0},{"k":"mcq","q":"ماذا فعل أبو مصعب بعد إسلامه؟","o":["قيّده وحبسه في البيت","فرح به","أسلم معه"],"a":0},{"k":"mcq","q":"مَن ساعد مصعبًا على الهرب من الحبس؟","o":["أمّه","أبوه","أبو سفيان"],"a":0},{"k":"order","q":"رتّب هجرات مصعب (رض)","o":["هاجر إلى الحبشة","عاد إلى مكة","هاجر إلى المدينة سفيرًا للنبي ﷺ"]},{"k":"fill","q":"كان أهل المدينة يسمّون مصعبًا (___) لأنه يقرئهم القرآن.","o":["المقرئ","الأمين","الصادق"],"a":0},{"k":"match","q":"صِل كل معركة بما فعله مصعب فيها","p":[["معركة بدر","حمل الراية"],["معركة أحد","استُشهد"]]},{"k":"tf","q":"عاد مصعب بعد الحبشة إلى بيت أبيه وأمّه.","a":false,"h":"لم يعد إليهما لأنهما مازالا مشركين."},{"k":"tf","q":"أسلم أكثر أهل المدينة على يد مصعب بن عمير.","a":true},{"k":"num","q":"كم مرة هاجر مصعب في سبيل الله؟","a":"2"}]},{"id":"u5-l5","title":"آداب إسلامية: ابنتنا الجميلة المؤدّبة","pages":"93-95","e":"🎁","learn":[{"t":"p","x":"عاد أبو محمد من السوق بهدايا لأولاده بعد نجاحهم بتفوق. فرح محمد بالقميص والبنطال وشكر أباه ودعا له."},{"t":"p","x":"لم تخرج هدى بالثوب لأن أكمامه قصيرة وكذلك طوله، فطلبت من أبيها أن يغيّره، وقالت: عمري ثماني سنوات وأستحي من ارتداء ما هو قصير ومكشوف."},{"t":"rule","x":"سنّ التكليف: السن التي يكون فيها الإنسان مكلّفًا بأداء العبادات ويُحاسَب على تركها، والفتاة تبلغها عند إكمال التاسعة."},{"t":"p","x":"قال رسول الله ﷺ: (إنّ الحياء شعبة من شعب الإيمان)."},{"t":"rule","x":"الحياء: أن تخشى أن يظهر فيك عيب أو نقص لا يرضاه الله فتبتعد عن الفعل القبيح. والحياء لا يأتي إلا بخير."},{"t":"rule","x":"الغيرة على العرض: أن يحافظ الإنسان على ستر أهله (أمّه وأخته وزوجته وابنته) ويرفض لهم ما يسيء إليهم ويدافع عنهم."},{"t":"p","x":"جمال الفتاة في عفتها وحشمتها والتزامها الأدب. وحمد الأب الله أن رزقه فتاة مؤدبة خجولة وولدًا غيورًا."}],"q":[{"k":"mcq","q":"ما المناسبة التي جلب من أجلها الوالد الهدايا؟","o":["نجاح الأولاد بتفوّق","العيد","عيد ميلاد هدى"],"a":0},{"k":"tf","q":"شكر محمد والده على الهدية ودعا له.","a":true},{"k":"mcq","q":"لماذا رفضت هدى الثوب؟","o":["لأن أكمامه وطوله قصيرة","لأن لونه لم يعجبها","لأنه كبير جدًّا"],"a":0},{"k":"num","q":"عند إكمال كم سنة تبلغ الفتاة سنّ التكليف؟","a":"9"},{"k":"fill","q":"قال رسول الله ﷺ: (إنّ الحياء ___ من شعب الإيمان).","o":["شعبة","باب","طريق"],"a":0},{"k":"mcq","q":"ما معنى الحياء؟","o":["أن تخشى ظهور عيب لا يرضاه الله فتبتعد عن القبيح","الخوف من الناس فقط","كثرة الكلام"],"a":0},{"k":"mcq","q":"ما معنى الغيرة على العرض؟","o":["المحافظة على ستر الأهل والدفاع عنهم","حسد الآخرين","الغضب من الأصدقاء"],"a":0},{"k":"tf","q":"الحياء لا يأتي إلا بخير.","a":true},{"k":"tf","q":"سنّ التكليف هي السن التي لا يُحاسَب فيها الإنسان على ترك العبادات.","a":false,"h":"في سنّ التكليف يُكلَّف الإنسان بالعبادات ويُحاسَب على تركها."},{"k":"mcq","q":"على ماذا حمد الأب الله وشكره؟","o":["أن رزقه فتاة مؤدبة خجولة وولدًا غيورًا","أن الهدايا رخيصة","أن السوق قريب"],"a":0},{"k":"num","q":"كم كان عمر هدى؟","a":"8"}]}]}],"title":"التربية الإسلامية","color":"#2b8a3e","color2":"#c99a2e","soft":"#ebfbee","gradeName":"الصف الخامس الابتدائي","digits":"ar"};</script>
+<script>/* Copyright (c) 2026 Prof. Dr. Imad Mohammed Farhan Aldulaimi (GitHub: imadmfas). All rights reserved.
+ * حقوق الملكية الفكرية محفوظة © 2026 — المؤلف والمطوّر: أ.د. عماد محمد فرحان الدليمي
+ * محرك كتب الألعاب للصفوف الابتدائية (الثاني إلى الخامس) في «اللوح المحاور».
+ * البيانات في window.BOOK، والتقدّم في localStorage على مفتاح kg-prog-<id> بالصيغة التي تقرؤها البوابة. */
+(() => {
+'use strict';
+const B = window.BOOK;
+const $ = (s, r = document) => r.querySelector(s);
+const el = (t, c, h) => { const e = document.createElement(t); if (c) e.className = c; if (h != null) e.innerHTML = h; return e; };
+const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const IND = B.digits !== 'latin';
+const dg = (s) => (IND ? String(s).replace(/[0-9]/g, (d) => '٠١٢٣٤٥٦٧٨٩'[d]) : String(s));
+const AR = (n) => String(n).replace(/[0-9]/g, (d) => '٠١٢٣٤٥٦٧٨٩'[d]);
+const latin = (s) => /[A-Za-z]/.test(s || '') && !/[؀-ۿ]/.test(s || '');
+const T = (s) => { const t = dg(esc(s)); return latin(s) ? `<span class="en">${t}</span>` : t; };
+const shuffle = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const EN = B.subject === 'english';
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} },
+};
+const PK = 'kg-prog-' + B.id, SK = 'pg-settings', CK = 'pg-coins';
+let prog = store.get(PK, {});
+let sets = Object.assign({ sound: true, voice: true, calm: false, big: false }, store.get(SK, {}));
+const saveSets = () => { store.set(SK, sets); document.body.classList.toggle('calm', sets.calm); document.body.classList.toggle('big', sets.big); };
+const AVATARS = [['🦁', '#ffe8cc'], ['🐯', '#fff3bf'], ['🐼', '#e9ecef'], ['🦊', '#ffe3e3'], ['🐰', '#f3d9fa'], ['🐢', '#d3f9d8'], ['🦉', '#e5dbff'], ['🐬', '#d0ebff'], ['🐝', '#fff9db'], ['🦋', '#c5f6fa'], ['🚀', '#dbe4ff'], ['⭐', '#fff0f6']];
+let profile = store.get('allawh-profile', null);
+
+/* ---------- الأصوات ---------- */
+let AC = null;
+const beep = (f, d = 0.12, type = 'sine', vol = 0.12, to = null, delay = 0) => {
+  if (!sets.sound) return;
+  try {
+    AC = AC || new (window.AudioContext || window.webkitAudioContext)();
+    const o = AC.createOscillator(), g = AC.createGain(), t = AC.currentTime + delay;
+    o.type = type; o.frequency.setValueAtTime(f, t); if (to) o.frequency.exponentialRampToValueAtTime(to, t + d);
+    g.gain.setValueAtTime(vol, t); g.gain.exponentialRampToValueAtTime(0.001, t + d);
+    o.connect(g); g.connect(AC.destination); o.start(t); o.stop(t + d + 0.02);
+  } catch (e) {}
+};
+const SFX = {
+  tap: () => beep(660, 0.06, 'triangle', 0.07),
+  ok: () => [784, 988, 1319].forEach((f, i) => beep(f, 0.16, 'sine', 0.1, null, i * 0.07)),
+  no: () => { beep(220, 0.18, 'sawtooth', 0.05, 150); },
+  pop: () => { beep(900, 0.08, 'square', 0.05, 200); },
+  win: () => [523, 659, 784, 1047, 1319, 1568].forEach((f, i) => beep(f, 0.22, 'triangle', 0.09, null, i * 0.1)),
+  coin: () => { beep(988, 0.08, 'square', 0.05); beep(1319, 0.2, 'square', 0.05, null, 0.08); },
+  whoosh: () => beep(300, 0.25, 'sine', 0.05, 1200),
+};
+// نطق النصوص بصوت الجهاز. الآيات لا تُنطق آليًا أبدًا: لها تسجيل الشيخ عبد الباسط عبد الصمد.
+const Voice = {
+  audio: new Audio(),
+  stop() { try { speechSynthesis.cancel(); } catch (e) {} try { this.audio.pause(); } catch (e) {} },
+  say(text, lang) {
+    if (!sets.voice || !text || !window.speechSynthesis) return;
+    this.stop();
+    const clean = String(text).replace(/___+/g, lang === 'en' ? ' blank ' : ' فراغ ').replace(/[﴿﴾«»]/g, '');
+    const u = new SpeechSynthesisUtterance(clean);
+    u.lang = lang === 'en' ? 'en-US' : 'ar-SA';
+    const vs = speechSynthesis.getVoices();
+    const v = vs.find((x) => x.lang && x.lang.toLowerCase().startsWith(lang === 'en' ? 'en' : 'ar') && /female|zira|salma|laila|hoda|mariam|samantha|google/i.test(x.name)) || vs.find((x) => x.lang && x.lang.toLowerCase().startsWith(lang === 'en' ? 'en' : 'ar'));
+    if (v) u.voice = v;
+    u.rate = lang === 'en' ? 0.85 : 0.9;
+    try { speechSynthesis.speak(u); } catch (e) {}
+  },
+  auto(text) { this.say(text, latin(text) ? 'en' : 'ar'); },
+  file(src) { this.stop(); this.audio.src = src; const p = this.audio.play(); if (p && p.catch) p.catch(() => {}); },
+};
+try { speechSynthesis.getVoices(); speechSynthesis.onvoiceschanged = () => {}; } catch (e) {}
+
+/* ---------- التقدّم ---------- */
+const lessons = [];
+B.units.forEach((u, ui) => u.lessons.forEach((l, li) => { l._u = ui; l._i = li; lessons.push(l); }));
+const starsOf = (id) => ((prog[id] && prog[id].stars) || []).length;
+const totalStars = () => Object.values(prog).reduce((n, x) => n + ((x && x.stars) || []).length, 0);
+const maxStars = () => (lessons.length + B.units.length) * 3;
+const coins = () => store.get(CK, 0);
+const addCoins = (n) => store.set(CK, coins() + n);
+const level = () => 1 + Math.floor(totalStars() / 12);
+function record(id, stars) {
+  const old = starsOf(id);
+  if (stars > old) prog[id] = { stars: Array(stars).fill(1), t: Date.now() };
+  else prog[id] = Object.assign(prog[id] || {}, { t: Date.now(), stars: (prog[id] && prog[id].stars) || [] });
+  store.set(PK, prog);
+  return Math.max(0, stars - old);
+}
+const nextLesson = () => lessons.find((l) => !starsOf(l.id)) || null;
+
+/* ---------- العوالم ---------- */
+const WORLDS = [
+  { n: 'الغابة المسحورة', e: '🌳', bg: 'linear-gradient(160deg,#d3f9d8,#8ce99a)', c: '#2b8a3e', d: ['🌲', '🍄', '🦋', '🌼'] },
+  { n: 'مملكة البحر', e: '🐠', bg: 'linear-gradient(160deg,#d0ebff,#74c0fc)', c: '#1971c2', d: ['🐚', '🐙', '🫧', '🐳'] },
+  { n: 'مدينة الفضاء', e: '🚀', bg: 'linear-gradient(160deg,#dbe4ff,#9775fa)', c: '#5f3dc4', d: ['🪐', '⭐', '🌙', '☄️'] },
+  { n: 'واحة الصحراء', e: '🐪', bg: 'linear-gradient(160deg,#fff3bf,#ffc078)', c: '#d9480f', d: ['🌴', '🏜️', '☀️', '🦂'] },
+  { n: 'مملكة الحلوى', e: '🍭', bg: 'linear-gradient(160deg,#fff0f6,#faa2c1)', c: '#c2255c', d: ['🍬', '🧁', '🍩', '🍓'] },
+  { n: 'القلعة الملكية', e: '🏰', bg: 'linear-gradient(160deg,#f3f0ff,#b197fc)', c: '#6741d9', d: ['👑', '🛡️', '🗝️', '🚩'] },
+  { n: 'جبال الثلج', e: '⛄', bg: 'linear-gradient(160deg,#e3fafc,#99e9f2)', c: '#0c8599', d: ['❄️', '🏔️', '🐧', '🎿'] },
+  { n: 'وادي الديناصورات', e: '🦕', bg: 'linear-gradient(160deg,#ebfbee,#c0eb75)', c: '#5c940d', d: ['🦖', '🌋', '🥚', '🌿'] },
+  { n: 'جزيرة الكنز', e: '🏝️', bg: 'linear-gradient(160deg,#fff9db,#ffe066)', c: '#e67700', d: ['💰', '🦜', '⚓', '🗺️'] },
+  { n: 'مدينة العلوم', e: '🔭', bg: 'linear-gradient(160deg,#e7f5ff,#a5d8ff)', c: '#1864ab', d: ['🔬', '🧪', '⚙️', '💡'] },
+  { n: 'حديقة الأزهار', e: '🌷', bg: 'linear-gradient(160deg,#fff5f5,#ffc9c9)', c: '#e03131', d: ['🌸', '🐞', '🌻', '🐝'] },
+  { n: 'جزر السحاب', e: '☁️', bg: 'linear-gradient(160deg,#f8f9fa,#d0bfff)', c: '#7048e8', d: ['🌈', '🎈', '🕊️', '☁️'] },
+];
+const QUIET = B.subject === 'islamic';
+const worldOf = (ui) => WORLDS[(ui + (B.worldShift || 0)) % WORLDS.length];
+
+/* ---------- الواجهة العامة ---------- */
+const app = $('#app');
+function topbar(title, back) {
+  return `<div class="top">${back ? `<button class="ib" data-go="${back}" aria-label="رجوع">➡️</button>` : ''}<span class="ttl">${esc(title)}</span>
+  <span class="chip st">⭐ ${AR(totalStars())}</span><span class="chip co">🪙 ${AR(coins())}</span>
+  <button class="ib" id="snd" aria-label="الصوت">${sets.voice ? '🔊' : '🔇'}</button><button class="ib" id="opt" aria-label="الإعدادات">⚙️</button></div>`;
+}
+function bindTop() {
+  app.querySelectorAll('[data-go]').forEach((b) => (b.onclick = () => { SFX.tap(); Voice.stop(); location.hash = b.dataset.go; }));
+  const s = $('#snd'); if (s) s.onclick = () => { sets.voice = !sets.voice; sets.sound = sets.voice; saveSets(); s.textContent = sets.voice ? '🔊' : '🔇'; if (!sets.voice) Voice.stop(); };
+  const o = $('#opt'); if (o) o.onclick = openSettings;
+}
+function avHTML() {
+  const [e, bg] = AVATARS[(profile && profile.av) || 0] || AVATARS[0];
+  return `<span class="av" style="--bg:${bg}">${e}</span>`;
+}
+function confetti(n = 26) {
+  if (sets.calm || QUIET) return;
+  const E = ['🎉', '⭐', '✨', '🎈', '🌟', '💫', '🍬'];
+  for (let i = 0; i < n; i++) {
+    const c = el('span', 'conf', E[i % E.length]);
+    c.style.left = Math.random() * 100 + 'vw'; c.style.animationDelay = Math.random() * 0.5 + 's'; c.style.fontSize = 16 + Math.random() * 20 + 'px';
+    document.body.appendChild(c); setTimeout(() => c.remove(), 2400);
+  }
+}
+function flash(text, col) { const f = el('div', 'feedback', text); if (col) f.style.color = col; document.body.appendChild(f); setTimeout(() => f.remove(), 950); }
+const PRAISE = EN ? ['Great!', 'Well done!', 'Super!', 'Excellent!'] : ['أحسنت!', 'رائع!', 'ممتاز!', 'بطل!', 'مذهل!'];
+const TRY = EN ? 'Try again' : 'حاول مرة أخرى';
+
+/* ---------- الخريطة ---------- */
+function viewMap() {
+  const nx = nextLesson();
+  const ts = totalStars(), lv = level();
+  let h = topbar(B.title + ' — ' + B.gradeName, '');
+  h += `<div class="hero">${avHTML()}<div style="flex:1;position:relative;z-index:1"><h1>${profile ? 'أهلًا ' + esc(profile.name) : 'أهلًا بك يا بطل'}!</h1>
+    <p>${esc(B.title)} · ${esc(B.gradeName)}</p>
+    <div class="lv"><span class="chip">🏅 المستوى ${AR(lv)}</span><span class="chip st">⭐ ${AR(ts)} من ${AR(maxStars())}</span></div>
+    <div class="xpbar"><i style="width:${Math.min(100, Math.round((ts / maxStars()) * 100))}%"></i></div></div></div>
+    <div class="row" style="margin-top:0">${nx ? `<button class="btn go" data-go="#/s/${nx.id}">▶ تابع: ${esc(nx.title)}</button>` : '<span class="chip st">🏆 أنهيت كل المراحل!</span>'}<button class="btn alt" data-go="#/bag">🎒 حقيبتي</button>${profile ? '' : '<button class="btn alt" id="mkp">✏️ اكتب اسمك</button>'}</div>`;
+  B.units.forEach((u, ui) => {
+    const w = worldOf(ui);
+    const done = u.lessons.filter((l) => starsOf(l.id)).length;
+    h += `<section class="world" style="--wbg:${w.bg}" id="w${ui}">
+      ${w.d.map((d, i) => `<span class="deco" style="top:${15 + ((i * 23) % 70)}%;${i % 2 ? 'left' : 'right'}:${4 + ((i * 7) % 12)}%;animation-delay:${i * 0.7}s">${d}</span>`).join('')}
+      <div class="wh"><span class="we">${w.e}</span><div><b>${esc(u.title)}</b><small>${w.n}</small></div><span class="ring">${AR(done)} / ${AR(u.lessons.length)}</span></div>
+      <div class="path">`;
+    u.lessons.forEach((l, li) => {
+      const s = starsOf(l.id), off = [0, 60, 0, -60][li % 4];
+      const isNext = nx && nx.id === l.id;
+      h += `<a class="node ${s ? 'done' : ''} ${isNext ? 'cur' : ''}" href="#/s/${l.id}" style="--nc:${w.c};transform:translateX(${off}px)">
+        ${isNext ? `<span class="me">${AVATARS[(profile && profile.av) || 0][0]}</span>` : ''}
+        <span class="dot"><span class="n">${AR(li + 1)}</span>${l.e || w.e}</span>
+        <span class="stars">${[1, 2, 3].map((k) => `<span class="${k <= s ? 'on' : ''}">★</span>`).join('')}</span>
+        <span class="nt">${T(l.title)}</span></a>`;
+    });
+    const bs = starsOf('boss' + ui);
+    h += `<a class="node boss ${bs ? 'done' : ''}" href="#/b/${ui}" style="--nc:#e67700"><span class="dot">${bs ? '🏆' : '👑'}</span>
+      <span class="stars">${[1, 2, 3].map((k) => `<span class="${k <= bs ? 'on' : ''}">★</span>`).join('')}</span><span class="nt">تحدّي ${esc(w.n)}</span></a></div></section>`;
+  });
+  h += `<p class="foot">${esc(B.sourceNote || '')}<br>إعداد البروفيسور عماد محمد فرحان، باستعمال المساعد الذكي كلاود (Claude)</p>`;
+  app.innerHTML = h; bindTop();
+  const m = $('#mkp'); if (m) m.onclick = openProfile;
+  app.querySelectorAll('.path').forEach(drawPath);
+  if (nx && !sessionStorage.getItem('pg-scrolled-' + B.id)) { sessionStorage.setItem('pg-scrolled-' + B.id, 1); const n = app.querySelector('.node.cur'); if (n) setTimeout(() => n.scrollIntoView({ block: 'center', behavior: 'smooth' }), 300); }
+}
+function drawPath(p) {
+  const nodes = [...p.querySelectorAll('.dot')]; if (nodes.length < 2) return;
+  const r0 = p.getBoundingClientRect();
+  const pts = nodes.map((d) => { const r = d.getBoundingClientRect(); return [r.left - r0.left + r.width / 2, r.top - r0.top + r.height / 2]; });
+  let d = `M${pts[0][0]} ${pts[0][1]}`;
+  for (let i = 1; i < pts.length; i++) { const [x0, y0] = pts[i - 1], [x1, y1] = pts[i]; const my = (y0 + y1) / 2; d += ` C${x0} ${my} ${x1} ${my} ${x1} ${y1}`; }
+  const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); s.setAttribute('class', 'line');
+  s.innerHTML = `<path d="${d}" fill="none" stroke="#ffffffcc" stroke-width="14" stroke-linecap="round"/><path d="${d}" fill="none" stroke="#00000030" stroke-width="5" stroke-dasharray="2 14" stroke-linecap="round"/>`;
+  p.prepend(s);
+}
+
+/* ---------- الحقيبة: الملصقات والكؤوس ---------- */
+function viewBag() {
+  let h = topbar('🎒 حقيبتي', '#/');
+  const got = lessons.filter((l) => starsOf(l.id));
+  h += `<div class="hero">${avHTML()}<div style="position:relative;z-index:1"><h1>حقيبة ${profile ? esc(profile.name) : 'البطل'}</h1><p>${AR(got.length)} ملصقًا من ${AR(lessons.length)} · ${AR(B.units.filter((u, ui) => starsOf('boss' + ui)).length)} كأسًا من ${AR(B.units.length)}</p></div></div>`;
+  B.units.forEach((u, ui) => {
+    const w = worldOf(ui), bs = starsOf('boss' + ui);
+    h += `<div class="card"><h3>${w.e} ${esc(u.title)}</h3><div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px">${u.lessons.map((l) => {
+      const s = starsOf(l.id);
+      return `<a href="#/s/${l.id}" title="${esc(l.title)}" style="width:64px;height:64px;border-radius:16px;display:grid;place-items:center;font-size:34px;background:${s ? '#fff9db' : '#f1f3f5'};box-shadow:0 4px 0 ${s ? '#f0c419' : '#dee2e6'};${s ? '' : 'filter:grayscale(1);opacity:.45'}">${l.e || w.e}</a>`;
+    }).join('')}<a href="#/b/${ui}" style="width:64px;height:64px;border-radius:16px;display:grid;place-items:center;font-size:34px;background:${bs ? '#ffe066' : '#f1f3f5'};${bs ? '' : 'filter:grayscale(1);opacity:.45'}">🏆</a></div></div>`;
+  });
+  app.innerHTML = h; bindTop(); window.scrollTo(0, 0);
+}
+
+/* ---------- المرحلة: تعلّم ---------- */
+function learnCard(c) {
+  const say = (t, lang) => `<button class="say" data-say="${esc(t)}" data-lang="${lang || (latin(t) ? 'en' : 'ar')}" aria-label="استمع">🔊</button>`;
+  switch (c.t) {
+    case 'ayah': {
+      const txt = c.text || '';
+      return `<div class="card ayah">${txt}<button class="say" data-ayah="${esc((c.files || []).join(','))}" aria-label="استمع إلى التلاوة">🔊</button><span class="rec">${esc(c.ref || '')} — بصوت الشيخ عبد الباسط عبد الصمد</span></div>`;
+    }
+    case 'word': return `<div class="card word">${say(c.w + '. ' + (c.d || ''))}<b>${T(c.w)}</b><span>${T(c.d || '')}</span></div>`;
+    case 'rule': return `<div class="card rule p">${say(c.x)}${T(c.x)}</div>`;
+    case 'eg': return `<div class="card eg p">${say(c.x)}${T(c.x)}</div>`;
+    case 'en': return `<div class="card en p">${say(c.x, 'en')}<span class="en">${esc(c.x)}</span>${c.ar ? `<span class="ar">${T(c.ar)}</span>` : ''}</div>`;
+    case 'list': return `<div class="card list p">${say((c.title || '') + '. ' + (c.items || []).join('. '))}${c.title ? `<h3>${T(c.title)}</h3>` : ''}<ul>${(c.items || []).map((x) => `<li>${T(x)}</li>`).join('')}</ul></div>`;
+    case 'table': return `<div class="card tablec">${c.title ? `<h3>${T(c.title)}</h3>` : ''}<table>${c.head ? `<tr>${c.head.map((x) => `<th>${T(x)}</th>`).join('')}</tr>` : ''}${(c.rows || []).map((r) => `<tr>${r.map((x) => `<td>${T(x)}</td>`).join('')}</tr>`).join('')}</table></div>`;
+    case 'h': return `<h3 style="margin:16px 4px 8px;font-size:21px">${T(c.x)}</h3>`;
+    default: return `<div class="card p">${say(c.x || '')}${T(c.x || '')}</div>`;
+  }
+}
+function bindSay(root) {
+  root.querySelectorAll('[data-say]').forEach((b) => (b.onclick = (e) => { e.stopPropagation(); SFX.tap(); Voice.say(b.dataset.say, b.dataset.lang); }));
+  root.querySelectorAll('[data-ayah]').forEach((b) => (b.onclick = (e) => {
+    e.stopPropagation(); const fs = b.dataset.ayah.split(',').filter(Boolean); let i = 0;
+    const next = () => { if (i >= fs.length) return; Voice.file('audio/' + fs[i++]); Voice.audio.onended = next; };
+    Voice.audio.onended = null; next();
+  }));
+}
+function viewStage(id, tab) {
+  const l = lessons.find((x) => x.id === id); if (!l) return viewMap();
+  const w = worldOf(l._u), s = starsOf(l.id);
+  const hasLearn = l.learn && l.learn.length;
+  tab = tab || (hasLearn ? 'learn' : 'play');
+  let h = topbar(B.title, '#/');
+  h += `<div class="stagehead"><span class="em">${l.e || w.e}</span><div><h2>${T(l.title)}</h2><small>${esc(B.units[l._u].title)}${l.pages ? ' · صفحات الكتاب ' + dg(l.pages) : ''}</small>
+    <div class="stars">${[1, 2, 3].map((k) => `<span class="${k <= s ? 'on' : ''}">★</span>`).join('')}</div></div></div>`;
+  if (hasLearn) h += `<div class="tabs"><button aria-pressed="${tab === 'learn'}" data-tab="learn">📖 تعلّم</button><button aria-pressed="${tab === 'play'}" data-tab="play">🎮 العب (${AR(l.q.length)})</button></div>`;
+  if (tab === 'learn') {
+    h += `<div id="learn">${l.learn.map(learnCard).join('')}</div><div class="row"><button class="btn go" id="toPlay">🎮 هيا نلعب</button></div>`;
+  } else {
+    h += `<div class="card" style="text-align:center"><div style="font-size:60px">${w.e}</div><b style="font-size:22px">${AR(l.q.length)} ${l.q.length > 10 ? 'تحديًا' : 'تحديات'} في ${esc(w.n)}</b>
+      <p style="margin:6px 0">أجب من المحاولة الأولى لتجمع ثلاث نجوم ⭐⭐⭐</p><button class="btn go" id="start">▶ ابدأ اللعب</button></div>`;
+  }
+  app.innerHTML = h; bindTop(); bindSay(app);
+  app.querySelectorAll('[data-tab]').forEach((b) => (b.onclick = () => { SFX.tap(); Voice.stop(); viewStage(id, b.dataset.tab); }));
+  const tp = $('#toPlay'); if (tp) tp.onclick = () => { SFX.whoosh(); Voice.stop(); play(l.q, { id: l.id, title: l.title, back: '#/s/' + l.id, next: true, l }); };
+  const st = $('#start'); if (st) st.onclick = () => { SFX.whoosh(); play(l.q, { id: l.id, title: l.title, back: '#/s/' + l.id, next: true, l }); };
+  window.scrollTo(0, 0);
+}
+function viewBoss(ui) {
+  const u = B.units[ui]; if (!u) return viewMap();
+  const pool = shuffle(u.lessons.flatMap((l) => l.q.filter((q) => q.k !== 'match' && q.k !== 'sort')));
+  const qs = pool.slice(0, Math.min(10, pool.length));
+  play(qs, { id: 'boss' + ui, title: 'تحدّي ' + worldOf(ui).n, back: '#/', boss: true });
+}
+
+/* ---------- اللعب ---------- */
+let run = null;
+function play(qs, meta) {
+  run = { qs, meta, i: 0, perfect: 0, wrong: 0 };
+  location.hash = '#/p';
+}
+function viewPlay() {
+  if (!run) return viewMap();
+  const { qs, i } = run;
+  if (i >= qs.length) return finish();
+  const q = qs[i];
+  let h = topbar(run.meta.title, run.meta.back);
+  h += `<div class="playtop"><div class="prog"><i style="width:${Math.round((i / qs.length) * 100)}%"></i></div><b>${AR(i + 1)} / ${AR(qs.length)}</b></div><div class="qbox" id="qb"></div><div class="nextbar hide" id="nx"><button class="btn go">${EN ? 'Next ◀' : 'التالي ◀'}</button></div>`;
+  app.innerHTML = h; bindTop();
+  const box = $('#qb');
+  const ctx = { tries: 0, box, done: (first) => answered(q, first) };
+  (TPL[q.k] || TPL.mcq)(q, box, ctx);
+  bindSay(box);
+  if (sets.voice) setTimeout(() => { const qt = q.say || q.q; if (qt && run && run.qs[run.i] === q) Voice.auto(qt); }, 350);
+  window.scrollTo(0, 0);
+}
+function answered(q, first) {
+  if (first) { run.perfect++; SFX.ok(); flash(PRAISE[Math.floor(Math.random() * PRAISE.length)], '#2b8a3e'); confetti(10); }
+  else { run.wrong++; SFX.ok(); }
+  if (q.h) { const e = el('div', 'expl', '💡 ' + T(q.h)); $('#qb').appendChild(e); }
+  const nx = $('#nx'); nx.classList.remove('hide');
+  nx.querySelector('button').onclick = () => { SFX.tap(); Voice.stop(); run.i++; viewPlay(); };
+}
+function finish() {
+  const { qs, perfect, meta } = run;
+  const miss = qs.length - perfect;
+  const stars = miss <= Math.max(1, Math.round(qs.length * 0.1)) ? 3 : miss <= Math.round(qs.length * 0.35) ? 2 : 1;
+  const gained = record(meta.id, stars);
+  const c = stars * 5 + gained * 5 + (meta.boss ? 10 : 0); addCoins(c);
+  const nl = meta.l ? lessons[lessons.indexOf(meta.l) + 1] : null;
+  let h = topbar(meta.title, '#/');
+  h += `<div class="result"><div class="big">${meta.boss ? '🏆' : stars === 3 ? '🥇' : stars === 2 ? '🥈' : '🥉'}</div>
+    <div class="stars">${[1, 2, 3].map((k) => `<span class="${k <= stars ? 'on' : ''}">★</span>`).join('')}</div>
+    <h2>${stars === 3 ? 'مذهل! ثلاث نجوم' : stars === 2 ? 'رائع! نجمتان' : 'أحسنت! نجمة'}${profile ? ' يا ' + esc(profile.name) : ''}</h2>
+    <p>أجبت ${AR(perfect)} من ${AR(qs.length)} من المحاولة الأولى · ربحت 🪙 ${AR(c)}</p>
+    ${meta.l && meta.l.e ? `<div class="card" style="display:inline-block;padding:10px 26px"><span style="font-size:48px">${meta.l.e}</span><br><b>ملصق جديد في حقيبتك</b></div>` : ''}
+    <div class="row">${nl ? `<button class="btn go" data-go="#/s/${nl.id}">▶ المرحلة التالية</button>` : ''}<button class="btn alt" id="again">🔁 العب مرة أخرى</button><button class="btn alt" data-go="#/">🗺️ الخريطة</button></div></div>`;
+  app.innerHTML = h; bindTop(); SFX.win(); confetti(40);
+  if (sets.voice) Voice.say(stars === 3 ? 'مذهل! ثلاث نجوم' : 'أحسنت!', 'ar');
+  $('#again').onclick = () => { run = { qs: shuffle(qs), meta, i: 0, perfect: 0, wrong: 0 }; viewPlay(); };
+  run = null; history.replaceState(null, '', '#/r');
+}
+
+/* ---------- القوالب ---------- */
+const qHead = (q, tag) => `<span class="qtag">${tag}</span><button class="say" data-say="${esc(q.say || q.q || '')}" data-lang="${latin(q.say || q.q) ? 'en' : 'ar'}" aria-label="استمع">🔊</button>${q.q ? `<div class="qtext ${latin(q.q) ? 'en' : ''}">${T(q.q)}</div>` : ''}`;
+const COLORS = ['#e64980', '#4c6ef5', '#12b886', '#fd7e14', '#7950f2', '#f59f00'];
+function wrongFx(node, ctx) { ctx.tries++; SFX.no(); node.classList.add('shake'); setTimeout(() => node.classList.remove('shake'), 460); if (ctx.tries === 1) flash(TRY, '#c92a2a'); }
+const TPL = {
+  mcq(q, box, ctx) {
+    const skin = q.o.every((o) => String(o).length <= 18) && q.o.length <= 4 ? ['bal', 'cards', 'chest'][Math.floor(Math.random() * 3)] : 'cards';
+    const tag = skin === 'bal' ? '🎈 فرقع البالون الصحيح' : skin === 'chest' ? '💎 افتح الصندوق الصحيح' : '👆 اختر الجواب';
+    box.innerHTML = qHead(q, EN ? (skin === 'bal' ? '🎈 Pop the right balloon' : '👆 Choose') : tag);
+    const order = shuffle(q.o.map((o, i) => i));
+    const wrap = el('div', skin === 'bal' ? 'balloons' : 'opts');
+    order.forEach((oi, k) => {
+      const b = el('button', skin === 'bal' ? 'bal' : skin === 'chest' ? 'chest' : 'opt' + (latin(q.o[oi]) ? ' en' : ''), T(q.o[oi]));
+      if (skin === 'bal') b.style.background = COLORS[k % COLORS.length];
+      b.onclick = () => {
+        if (ctx.over) return;
+        Voice.stop();
+        if (oi === q.a) { ctx.over = true; b.classList.add('ok'); if (skin === 'bal') SFX.pop(); ctx.done(ctx.tries === 0); wrap.querySelectorAll('button').forEach((x) => (x.disabled = true)); }
+        else { b.classList.add('no'); b.disabled = true; wrongFx(b, ctx); if (ctx.tries >= 2) { const c = [...wrap.children][order.indexOf(q.a)]; c.classList.add('hint'); } }
+      };
+      wrap.appendChild(b);
+    });
+    box.appendChild(wrap);
+  },
+  tf(q, box, ctx) {
+    box.innerHTML = qHead(q, EN ? '✔️ True or False?' : '🚪 صح أم خطأ؟');
+    const w = el('div', 'tf');
+    [[true, EN ? 'True' : 'صح', '✅', 't'], [false, EN ? 'False' : 'خطأ', '❌', 'f']].forEach(([v, lab, ic, c]) => {
+      const b = el('button', 'opt ' + c, `<span>${ic}</span>${lab}`);
+      b.onclick = () => {
+        if (ctx.over) return;
+        if (v === q.a) { ctx.over = true; b.classList.add('ok'); ctx.done(ctx.tries === 0); }
+        else { b.classList.add('no'); wrongFx(b, ctx); ctx.tries = 2; ctx.over = true; [...w.children].find((x) => x !== b).classList.add('ok'); ctx.done(false); }
+      };
+      w.appendChild(b);
+    });
+    box.appendChild(w);
+  },
+  match(q, box, ctx) {
+    const mem = q.p.length >= 3 && q.p.length <= 5 && q.p.every((p) => String(p[0]).length < 24 && String(p[1]).length < 24) && Math.random() < 0.35;
+    if (mem) return TPL.memory(q, box, ctx);
+    box.innerHTML = qHead(q, EN ? '🔗 Match' : '🔗 صِل كل كلمة بما يناسبها');
+    const m = el('div', 'match'), L = el('div', 'col'), R = el('div', 'col');
+    const left = shuffle(q.p.map((p, i) => i)), right = shuffle(q.p.map((p, i) => i));
+    let sel = null, left_ok = 0;
+    const mk = (i, side) => {
+      const b = el('button', 'opt' + (latin(q.p[i][side]) ? ' en' : ''), T(q.p[i][side])); b.dataset.i = i; b.dataset.s = side;
+      b.onclick = () => {
+        if (b.classList.contains('ok')) return;
+        SFX.tap(); Voice.auto(q.p[i][side]);
+        if (!sel || sel.dataset.s === b.dataset.s) { if (sel) sel.classList.remove('sel'); sel = b; b.classList.add('sel'); return; }
+        if (sel.dataset.i === b.dataset.i) {
+          [sel, b].forEach((x) => { x.classList.remove('sel'); x.classList.add('ok'); x.style.background = ['#d3f9d8', '#d0ebff', '#fff3bf', '#f3d9fa', '#ffe8cc', '#c5f6fa'][left_ok % 6]; });
+          sel = null; left_ok++; SFX.coin();
+          if (left_ok === q.p.length) ctx.done(ctx.tries <= 1);
+        } else { const s0 = sel; sel.classList.remove('sel'); sel = null; wrongFx(b, ctx); wrongFx(s0, { tries: 5 }); }
+      };
+      return b;
+    };
+    left.forEach((i) => L.appendChild(mk(i, 0))); right.forEach((i) => R.appendChild(mk(i, 1)));
+    m.append(L, R); box.appendChild(m);
+  },
+  memory(q, box, ctx) {
+    box.innerHTML = qHead(q, EN ? '🧠 Memory: find the pairs' : '🧠 لعبة الذاكرة: اقلب بطاقتين متناسبتين');
+    const cards = shuffle(q.p.flatMap((p, i) => [[i, 0], [i, 1]]));
+    const g = el('div', 'mem'); let open = [], found = 0, busy = false;
+    cards.forEach(([i, s]) => {
+      const b = el('button', 'opt back' + (latin(q.p[i][s]) ? ' en' : ''), T(q.p[i][s]));
+      b.onclick = () => {
+        if (busy || !b.classList.contains('back')) return;
+        SFX.tap(); b.classList.remove('back'); Voice.auto(q.p[i][s]); open.push([b, i]);
+        if (open.length === 2) {
+          busy = true;
+          const [[b1, i1], [b2, i2]] = open; open = [];
+          if (i1 === i2 && b1 !== b2) { setTimeout(() => { b1.classList.add('ok'); b2.classList.add('ok'); SFX.coin(); busy = false; found++; if (found === q.p.length) ctx.done(ctx.tries <= q.p.length); }, 350); }
+          else { ctx.tries++; setTimeout(() => { b1.classList.add('back'); b2.classList.add('back'); busy = false; }, 900); }
+        }
+      };
+      g.appendChild(b);
+    });
+    box.appendChild(g);
+  },
+  order(q, box, ctx) {
+    box.innerHTML = qHead(q, EN ? '🚂 Put in order' : '🚂 رتّب عربات القطار');
+    const slots = el('div', 'slots train'), pool = el('div', 'pool');
+    slots.innerHTML = `<span class="ph">🚂</span>`;
+    const picked = [];
+    const items = shuffle(q.o.map((o, i) => i));
+    const check = () => {
+      if (picked.length < q.o.length) return;
+      if (picked.every((v, k) => q.o[v] === q.o[k])) { ctx.over = true; slots.querySelectorAll('.opt').forEach((x) => x.classList.add('ok')); ctx.done(ctx.tries === 0); }
+      else {
+        wrongFx(slots, ctx);
+        if (ctx.tries >= 2) { ctx.over = true; slots.innerHTML = '<span class="ph">🚂</span>' + q.o.map((o) => `<span class="opt ok">${T(o)}</span>`).join(''); pool.innerHTML = ''; ctx.done(false); }
+        else setTimeout(() => { picked.length = 0; slots.querySelectorAll('.opt').forEach((x) => x.remove()); pool.querySelectorAll('.opt').forEach((x) => x.classList.remove('used')); }, 600);
+      }
+    };
+    items.forEach((i) => {
+      const b = el('button', 'opt' + (latin(q.o[i]) ? ' en' : ''), T(q.o[i]));
+      b.onclick = () => {
+        if (ctx.over || b.classList.contains('used')) return;
+        SFX.tap(); b.classList.add('used'); picked.push(i);
+        const c = el('button', 'opt' + (latin(q.o[i]) ? ' en' : ''), T(q.o[i]));
+        c.onclick = () => { if (ctx.over) return; const k = picked.indexOf(i); if (k >= 0) picked.splice(k, 1); c.remove(); b.classList.remove('used'); };
+        slots.appendChild(c); check();
+      };
+      pool.appendChild(b);
+    });
+    box.append(slots, pool);
+  },
+  fill(q, box, ctx) {
+    const parts = String(q.q).split(/_{3,}/);
+    const qq = Object.assign({}, q, { q: '' });
+    box.innerHTML = qHead(Object.assign(qq, { say: q.q }), EN ? '✏️ Fill in the blank' : '✏️ أكمل الفراغ');
+    const s = el('div', 'sentence' + (latin(q.q) ? ' en' : ''), T(parts[0]) + '<span class="blank">؟</span>' + T(parts.slice(1).join(' ')));
+    const pool = el('div', 'pool');
+    const order = shuffle(q.o.map((o, i) => i));
+    order.forEach((oi) => {
+      const b = el('button', 'opt' + (latin(q.o[oi]) ? ' en' : ''), T(q.o[oi]));
+      b.onclick = () => {
+        if (ctx.over) return;
+        if (oi === q.a) { ctx.over = true; const bl = s.querySelector('.blank'); bl.innerHTML = T(q.o[oi]); bl.classList.add('ok'); b.classList.add('ok'); ctx.done(ctx.tries === 0); }
+        else { b.classList.add('no'); b.disabled = true; wrongFx(b, ctx); if (ctx.tries >= 2) [...pool.children][order.indexOf(q.a)].classList.add('hint'); }
+      };
+      pool.appendChild(b);
+    });
+    box.append(s, pool);
+  },
+  sort(q, box, ctx) {
+    box.innerHTML = qHead(q, EN ? '🧺 Sort into baskets' : '🧺 ضع كل بطاقة في سلّتها');
+    const items = shuffle(q.items.map((x, i) => i));
+    const cur = el('div', 'sortq'), bins = el('div', 'bins');
+    let k = 0, miss = 0, wrongHere = 0;
+    const show = () => {
+      if (k >= items.length) { ctx.done(miss === 0); return; }
+      const it = q.items[items[k]]; wrongHere = 0;
+      cur.innerHTML = `<span class="opt${latin(it[0]) ? ' en' : ''}">${T(it[0])}</span>`;
+      if (sets.voice) Voice.auto(it[0]);
+    };
+    q.bins.forEach((bn, bi) => {
+      const b = el('button', 'bin', `${T(bn)}<span class="got"></span>`);
+      b.onclick = () => {
+        if (k >= items.length) return;
+        const it = q.items[items[k]];
+        if (it[1] === bi) { SFX.coin(); b.querySelector('.got').insertAdjacentHTML('beforeend', `<span>${T(it[0])}</span>`); bins.querySelectorAll('.bin').forEach((x) => x.classList.remove('hint')); k++; show(); }
+        else { wrongHere++; if (wrongHere === 1) miss++; ctx.tries++; SFX.no(); b.classList.add('shake'); setTimeout(() => b.classList.remove('shake'), 460); if (wrongHere >= 2) bins.children[it[1]].classList.add('hint'); }
+      };
+      bins.appendChild(b);
+    });
+    box.append(cur, bins); show();
+  },
+  num(q, box, ctx) {
+    box.innerHTML = qHead(q, EN ? '🔢 Type the answer' : '🔢 اكتب الجواب');
+    const ans = String(q.a).replace(/[٠-٩]/g, (d) => '٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/\s/g, '');
+    const disp = el('div', 'numdisp', '&nbsp;'); let v = '';
+    const extra = [...new Set(ans.replace(/[0-9]/g, '').split(''))];
+    const keys = ['7', '8', '9', 'del', '4', '5', '6', ...extra.slice(0, 1), '1', '2', '3', 'ok', '0', ...extra.slice(1, 3)];
+    if (!extra.length) keys.splice(7, 0, '');
+    const pad = el('div', 'pad');
+    const paint = () => { disp.textContent = v ? dg(v) : ' '; };
+    keys.forEach((k) => {
+      if (k === '') { pad.appendChild(el('span')); return; }
+      const b = el('button', k === 'ok' ? 'k-ok' : k === 'del' ? 'k-del' : '', k === 'ok' ? '✔' : k === 'del' ? '⌫' : dg(k));
+      if (k === 'ok') b.style.gridRow = 'span 2';
+      b.onclick = () => {
+        if (ctx.over) return; SFX.tap();
+        if (k === 'del') v = v.slice(0, -1);
+        else if (k === 'ok') {
+          if (!v) return;
+          if (v === ans || (+v === +ans && !isNaN(+ans))) { ctx.over = true; disp.classList.add('ok'); ctx.done(ctx.tries === 0); }
+          else { disp.classList.add('no'); wrongFx(disp, ctx); setTimeout(() => disp.classList.remove('no'), 500); v = ''; if (ctx.tries >= 2) { ctx.over = true; v = ans; paint(); disp.classList.add('ok'); ctx.done(false); return; } }
+        } else if (v.length < 14) v += k;
+        paint();
+      };
+      pad.appendChild(b);
+    });
+    paint(); box.append(disp, pad);
+  },
+  spell(q, box, ctx) {
+    box.innerHTML = qHead(q, EN ? '🔤 Spell the word' : '🔤 رتّب الحروف');
+    const word = String(q.a), letters = [...word.replace(/\s/g, '')];
+    const slots = el('div', 'slots' + (latin(word) ? ' en' : '')), pool = el('div', 'pool');
+    if (latin(word)) { slots.style.direction = 'ltr'; pool.style.direction = 'ltr'; }
+    const picked = [];
+    shuffle(letters.map((c, i) => i)).forEach((i) => {
+      const b = el('button', 'opt' + (latin(word) ? ' en' : ''), esc(letters[i]));
+      b.onclick = () => {
+        if (ctx.over || b.classList.contains('used')) return;
+        SFX.tap(); b.classList.add('used'); picked.push(i);
+        const c = el('span', 'opt', esc(letters[i])); slots.appendChild(c);
+        if (picked.length === letters.length) {
+          const got = picked.map((j) => letters[j]).join('');
+          if (got === letters.join('')) { ctx.over = true; slots.querySelectorAll('.opt').forEach((x) => x.classList.add('ok')); Voice.auto(word); ctx.done(ctx.tries === 0); }
+          else {
+            wrongFx(slots, ctx);
+            if (ctx.tries >= 2) { ctx.over = true; slots.innerHTML = letters.map((x) => `<span class="opt ok">${esc(x)}</span>`).join(''); ctx.done(false); }
+            else setTimeout(() => { picked.length = 0; slots.innerHTML = ''; pool.querySelectorAll('.opt').forEach((x) => x.classList.remove('used')); }, 600);
+          }
+        }
+      };
+      pool.appendChild(b);
+    });
+    box.append(slots, pool);
+  },
+};
+
+/* ---------- ملف الطالب والإعدادات ---------- */
+function openProfile() {
+  const d = el('dialog'); let pick = profile ? profile.av : 0;
+  d.innerHTML = `<h2 style="margin:0">اختر اسمك وصورتك</h2><input id="pn" maxlength="20" placeholder="اسمك" value="${esc(profile ? profile.name : '')}">
+    <div class="avs">${AVATARS.map((a, i) => `<button type="button" style="--bg:${a[1]}" data-i="${i}" aria-pressed="${i === pick}">${a[0]}</button>`).join('')}</div>
+    <div class="row"><button class="btn go" id="pok">حفظ</button><button class="btn alt" id="pno">إلغاء</button></div>`;
+  document.body.appendChild(d); d.showModal();
+  d.querySelector('.avs').onclick = (e) => { const b = e.target.closest('button'); if (!b) return; pick = +b.dataset.i; d.querySelectorAll('.avs button').forEach((x) => x.setAttribute('aria-pressed', x === b)); };
+  d.querySelector('#pok').onclick = () => { const n = d.querySelector('#pn').value.trim(); if (!n) return; profile = { name: n, av: pick, since: (profile && profile.since) || Date.now() }; store.set('allawh-profile', profile); d.close(); d.remove(); route(); };
+  d.querySelector('#pno').onclick = () => { d.close(); d.remove(); };
+}
+function openSettings() {
+  const d = el('dialog');
+  const row = (k, lab) => `<label style="display:flex;align-items:center;gap:10px;margin:10px 0;font-size:19px"><input type="checkbox" data-k="${k}" ${sets[k] ? 'checked' : ''} style="width:26px;height:26px;margin:0">${lab}</label>`;
+  d.innerHTML = `<h2 style="margin:0 0 6px">الإعدادات</h2>${row('voice', 'قراءة الأسئلة بصوت مسموع')}${row('sound', 'المؤثرات الصوتية')}${row('calm', 'هدوء: بلا قصاصات ولا زينة متحركة')}${row('big', 'تكبير الخط')}
+    <div class="row"><button class="btn alt" id="prof">✏️ اسمي وصورتي</button><button class="btn go" id="sok">تم</button></div>`;
+  document.body.appendChild(d); d.showModal();
+  d.querySelectorAll('[data-k]').forEach((c) => (c.onchange = () => { sets[c.dataset.k] = c.checked; saveSets(); }));
+  d.querySelector('#sok').onclick = () => { d.close(); d.remove(); route(); };
+  d.querySelector('#prof').onclick = () => { d.close(); d.remove(); openProfile(); };
+}
+
+/* ---------- التوجيه ---------- */
+function route() {
+  profile = store.get('allawh-profile', null); prog = store.get(PK, {});
+  const h = location.hash.replace(/^#\/?/, '').split('/');
+  if (h[0] === 's' && h[1]) return viewStage(decodeURIComponent(h[1]));
+  if (h[0] === 'b' && h[1] != null) return viewBoss(+h[1]);
+  if (h[0] === 'p') return viewPlay();
+  if (h[0] === 'r') return;
+  if (h[0] === 'bag') return viewBag();
+  Voice.stop(); viewMap();
+}
+document.documentElement.style.setProperty('--a', B.color || '#e5484d');
+document.documentElement.style.setProperty('--b', B.color2 || '#3aa0e0');
+document.documentElement.style.setProperty('--soft', B.soft || '#fff5f5');
+saveSets();
+window.addEventListener('hashchange', route);
+route();
+// للاختبار الآلي: يحلّ السؤال الحالي
+window.__pg = { B, TPL, get run() { return run; }, lessons };
+})();
+</script>
+</body></html>

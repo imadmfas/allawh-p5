@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>العلوم — الصف الخامس الابتدائي | اللوح المحاور</title>
+<meta name="description" content="كتاب العلوم لـالصف الخامس الابتدائي على شكل لعبة مراحل ونجوم، مجانًا في منصة اللوح المحاور.">
+<meta name="theme-color" content="#0c8599">
+<link rel="preload" href="fonts/noto-naskh-arabic-arabic-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:Naskh;src:url(fonts/noto-naskh-arabic-arabic-500-normal.woff2) format('woff2');font-weight:400 500;font-display:swap}
+@font-face{font-family:Naskh;src:url(fonts/noto-naskh-arabic-arabic-700-normal.woff2) format('woff2');font-weight:600 900;font-display:swap}
+@font-face{font-family:Kid;src:url(fonts/andika-latin-400-normal.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Kid;src:url(fonts/andika-latin-700-normal.woff2) format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:Mushaf;src:url(fonts/scheherazade-new-arabic-400-normal.woff2) format('woff2');font-display:swap}
+:root{--a:#e5484d;--b:#3aa0e0;--soft:#fff5f5;--ink:#2b2140;--card:#fff;--ok:#2f9e44;--bad:#e03131;--gold:#fab005;--r:22px}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;min-height:100%}
+body{font-family:Naskh,Kid,Tahoma,sans-serif;color:var(--ink);background:linear-gradient(180deg,var(--soft),#fff 60%);font-size:19px;line-height:1.75;overscroll-behavior:none}
+body.big{font-size:22px}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+.en{font-family:Kid,Tahoma,sans-serif;direction:ltr;unicode-bidi:isolate}
+.hide{display:none!important}
+#app{max-width:980px;margin:0 auto;padding:0 12px 120px}
+/* الشريط العلوي */
+.top{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:8px;padding:8px 4px;background:rgba(255,255,255,.88);backdrop-filter:blur(8px);border-bottom:2px solid #0000000d;margin:0 -12px 10px;padding-inline:12px}
+.top .ib{width:46px;height:46px;border-radius:14px;background:#fff;box-shadow:0 2px 0 #0002,0 0 0 2px #0000000f inset;font-size:22px;display:grid;place-items:center}
+.top .ttl{flex:1;font-weight:800;font-size:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chip{display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:99px;background:#fff;box-shadow:0 0 0 2px #0000000f inset;font-weight:800;font-size:16px}
+.chip.st{color:#b07800}.chip.co{color:#c2410c}
+/* البطل */
+.hero{display:flex;align-items:center;gap:14px;padding:14px;border-radius:var(--r);background:linear-gradient(135deg,var(--a),var(--b));color:#fff;box-shadow:0 8px 0 #0000001f;margin:6px 0 16px;position:relative;overflow:hidden}
+.hero:after{content:'';position:absolute;inset:auto -40px -60px auto;width:180px;height:180px;border-radius:50%;background:#ffffff26}
+.av{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;font-size:42px;background:var(--bg,#fff3bf);box-shadow:0 0 0 4px #fff,0 6px 0 #0003;flex:none}
+.hero h1{margin:0;font-size:24px;line-height:1.3}
+.hero p{margin:2px 0 0;opacity:.95;font-size:16px}
+.hero .lv{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.hero .chip{background:#ffffffe6;color:var(--ink)}
+.xpbar{height:12px;border-radius:9px;background:#ffffff55;margin-top:8px;overflow:hidden}.xpbar i{display:block;height:100%;background:#fff;border-radius:9px}
+/* العوالم */
+.world{border-radius:28px;padding:16px 12px 22px;margin:0 0 20px;position:relative;overflow:hidden;background:var(--wbg);box-shadow:0 8px 0 #0000001a}
+.world .wh{display:flex;align-items:center;gap:10px;position:relative;z-index:2;background:#ffffffd9;border-radius:18px;padding:8px 12px}
+.world .wh .we{font-size:38px}
+.world .wh b{display:block;font-size:19px;line-height:1.4}
+.world .wh small{display:block;opacity:.75;font-size:15px}
+.world .ring{margin-inline-start:auto;font-weight:900;font-size:15px;background:#fff;border-radius:99px;padding:3px 10px;white-space:nowrap}
+.deco{position:absolute;font-size:34px;opacity:.55;pointer-events:none;z-index:1;animation:bob 5s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-8px) rotate(6deg)}}
+.path{position:relative;z-index:2;padding-top:10px}
+.path svg.line{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.node{position:relative;display:flex;flex-direction:column;align-items:center;width:150px;margin:6px auto 4px;text-align:center}
+.node .dot{width:86px;height:86px;border-radius:50%;display:grid;place-items:center;font-size:36px;background:#fff;box-shadow:0 7px 0 var(--nc,#c92a2a),0 0 0 6px #ffffffb3;transition:transform .15s;position:relative}
+.node:active .dot{transform:translateY(5px);box-shadow:0 2px 0 var(--nc),0 0 0 6px #ffffffb3}
+.node.done .dot{background:#fff9db}
+.node.cur .dot{animation:pulse 1.6s infinite}
+@keyframes pulse{50%{box-shadow:0 7px 0 var(--nc),0 0 0 14px #ffffff80}}
+.node .n{position:absolute;top:-6px;inset-inline-start:-6px;background:var(--nc);color:#fff;border-radius:99px;min-width:30px;height:30px;font-size:15px;font-weight:900;display:grid;place-items:center;box-shadow:0 0 0 3px #fff}
+.node .nt{margin-top:8px;font-weight:800;font-size:15px;line-height:1.35;background:#ffffffe6;border-radius:12px;padding:2px 8px;max-width:170px}
+.stars{color:#ced4da;font-size:20px;letter-spacing:1px;line-height:1}.stars .on{color:var(--gold);text-shadow:0 2px 0 #b07800}
+.node .me{position:absolute;top:-34px;font-size:34px;filter:drop-shadow(0 3px 0 #0003);animation:hop 1.2s infinite}
+@keyframes hop{50%{transform:translateY(-8px)}}
+.node.boss .dot{border-radius:26px;width:100px;height:92px;font-size:44px;background:linear-gradient(#fff3bf,#ffd43b)}
+/* الأزرار */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:58px;padding:8px 22px;border-radius:18px;font-weight:800;font-size:20px;background:var(--a);color:#fff;box-shadow:0 6px 0 #0000003b;transition:transform .1s}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 #0000003b}
+.btn.alt{background:#fff;color:var(--ink);box-shadow:0 6px 0 #0002,0 0 0 2px #0000001a inset}
+.btn.go{background:var(--ok)}
+.btn.gold{background:linear-gradient(#ffd43b,#fab005);color:#4a2c00}
+.row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:16px 0}
+/* التعلّم */
+.stagehead{display:flex;align-items:center;gap:12px;margin:4px 0 12px}
+.stagehead .em{font-size:44px}
+.stagehead h2{margin:0;font-size:23px;line-height:1.35}
+.stagehead small{opacity:.7;font-size:15px}
+.tabs{display:flex;gap:8px;margin-bottom:12px}
+.tabs button{flex:1;min-height:54px;border-radius:16px;background:#fff;font-weight:800;box-shadow:0 0 0 2px #0000001a inset}
+.tabs button[aria-pressed=true]{background:var(--b);color:#fff;box-shadow:0 5px 0 #0003}
+.card{background:var(--card);border-radius:var(--r);padding:14px 16px;margin:0 0 12px;box-shadow:0 5px 0 #0000001a,0 0 0 2px #0000000d inset;position:relative}
+.card .say{position:absolute;top:8px;inset-inline-end:8px;width:44px;height:44px;border-radius:50%;background:var(--soft);font-size:20px}
+.card.p{padding-inline-end:60px}
+.card.rule{background:linear-gradient(135deg,#fff9db,#fff);box-shadow:0 5px 0 #f0c419,0 0 0 2px #f0c41955 inset}
+.card.rule:before{content:'💡';font-size:26px;margin-inline-end:6px}
+.card.eg{background:#e7f5ff}
+.card.eg:before{content:'مثال';display:inline-block;background:#1c7ed6;color:#fff;border-radius:9px;padding:0 10px;font-size:15px;margin-inline-end:8px;font-weight:800}
+.card.word{display:flex;gap:10px;align-items:center;background:#f3f0ff}
+.card.word b{font-size:24px;color:#5f3dc4}
+.card.list ul{margin:6px 0 0;padding-inline-start:22px}
+.card.list li{margin:4px 0}
+.card h3{margin:0 0 4px;font-size:19px}
+.ayah{font-family:Mushaf,Naskh,serif;font-size:30px;line-height:2.1;text-align:center;background:linear-gradient(#fffdf5,#fff8e6);box-shadow:0 5px 0 #e9c46a,0 0 0 3px #e9c46a66 inset}
+.ayah .am{font-size:.8em;color:#9c6b00}
+.ayah .rec{display:block;font-family:Naskh;font-size:14px;opacity:.75;margin-top:4px}
+.card.en{background:#edf2ff;font-size:21px}
+.card.en .ar{display:block;direction:rtl;font-family:Naskh;font-size:16px;opacity:.75}
+.tablec{overflow:auto}
+.tablec table{border-collapse:collapse;width:100%;font-size:17px}
+.tablec td,.tablec th{border:2px solid #e9ecef;padding:6px 8px;text-align:center}
+.tablec th{background:var(--soft)}
+/* اللعب */
+.playtop{display:flex;align-items:center;gap:10px;margin:4px 0 10px}
+.prog{flex:1;height:18px;border-radius:12px;background:#e9ecef;overflow:hidden;box-shadow:0 0 0 2px #0000000f inset}
+.prog i{display:block;height:100%;background:linear-gradient(90deg,var(--b),var(--a));border-radius:12px;transition:width .4s}
+.qbox{background:#fff;border-radius:26px;padding:16px 16px 18px;box-shadow:0 7px 0 #0000001c,0 0 0 2px #0000000d inset;position:relative;min-height:300px}
+.qtag{display:inline-flex;gap:6px;align-items:center;background:var(--soft);border-radius:99px;padding:2px 12px;font-weight:800;font-size:15px;margin-bottom:6px}
+.qtext{font-size:23px;font-weight:700;line-height:1.7;margin:4px 0 14px;padding-inline-end:52px}
+.qtext.en,.opt.en{font-size:24px}
+.qbox .say{position:absolute;top:14px;inset-inline-end:14px;width:50px;height:50px;border-radius:50%;background:var(--soft);font-size:24px}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}
+.opt{min-height:66px;border-radius:18px;background:#fff;padding:10px 14px;font-weight:700;font-size:21px;box-shadow:0 6px 0 #0000002b,0 0 0 3px #0000001a inset;text-align:center;line-height:1.5;transition:transform .12s,background .2s}
+.opt:active{transform:translateY(4px)}
+.opt.ok{background:#d3f9d8;box-shadow:0 6px 0 #2b8a3e,0 0 0 3px #2b8a3e inset}
+.opt.no{background:#ffe3e3;box-shadow:0 6px 0 #c92a2a,0 0 0 3px #c92a2a inset;opacity:.75}
+.opt.hint{animation:glow 1s infinite}
+@keyframes glow{50%{box-shadow:0 6px 0 #2b8a3e,0 0 0 6px #69db7c inset;background:#ebfbee}}
+.shake{animation:shake .45s}
+@keyframes shake{20%{transform:translateX(-9px)}40%{transform:translateX(8px)}60%{transform:translateX(-6px)}80%{transform:translateX(4px)}}
+/* بالونات */
+.balloons{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;padding:8px 0 4px}
+.bal{width:min(44%,190px);min-height:150px;border-radius:50% 50% 46% 46%/55% 55% 45% 45%;color:#fff;font-weight:800;font-size:20px;padding:20px 12px;display:grid;place-items:center;position:relative;box-shadow:inset -12px -16px 0 #0000001f,inset 10px 10px 0 #ffffff3d;animation:float 3.2s ease-in-out infinite;text-shadow:0 2px 0 #0004;line-height:1.4}
+.bal:after{content:'';position:absolute;bottom:-26px;left:50%;width:2px;height:26px;background:#8888}
+.bal:nth-child(2){animation-delay:.6s}.bal:nth-child(3){animation-delay:1.2s}.bal:nth-child(4){animation-delay:1.8s}
+@keyframes float{50%{transform:translateY(-12px)}}
+.bal.ok{animation:pop .5s forwards}
+@keyframes pop{60%{transform:scale(1.25)}100%{transform:scale(0);opacity:0}}
+.bal.no{filter:grayscale(.8);opacity:.6}
+.bal.hint{outline:6px solid #69db7c;outline-offset:4px}
+/* صناديق */
+.chest{display:flex;flex-direction:column;align-items:center;gap:4px;padding:12px;border-radius:20px;background:linear-gradient(#a0522d,#7a3e1f);color:#fff;box-shadow:0 7px 0 #4a2511;font-weight:800;font-size:20px;min-height:90px;justify-content:center;text-align:center}
+.chest:before{content:'🔒';font-size:26px}
+.chest.ok{background:linear-gradient(#ffe066,#fab005);color:#4a2c00}.chest.ok:before{content:'💎'}
+.chest.no{opacity:.55}.chest.hint{outline:6px solid #69db7c;outline-offset:3px}
+/* صح وخطأ */
+.tf{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.tf .opt{min-height:120px;font-size:30px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.tf .opt span{font-size:52px;line-height:1}
+.tf .t{background:#ebfbee}.tf .f{background:#fff5f5}
+/* توصيل */
+.match{display:grid;grid-template-columns:1fr 1fr;gap:10px 26px;position:relative}
+.match .col{display:flex;flex-direction:column;gap:10px}
+.match .opt{min-height:60px;font-size:19px}
+.match .opt.sel{background:#fff3bf;box-shadow:0 6px 0 #f08c00,0 0 0 3px #f08c00 inset}
+.match .opt.done{opacity:.95}
+.mem{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.mem .opt{min-height:96px;font-size:18px;perspective:600px}
+.mem .opt.back{background:linear-gradient(135deg,var(--a),var(--b));color:transparent;text-shadow:none}
+.mem .opt.back:after{content:'❓';color:#fff;font-size:34px}
+/* ترتيب وإكمال */
+.slots{display:flex;flex-wrap:wrap;gap:8px;min-height:74px;padding:10px;border-radius:18px;background:#f1f3f5;box-shadow:0 0 0 3px #dee2e6 inset;margin-bottom:12px;align-items:center}
+.slots.train .opt{border-radius:14px 14px 22px 22px;background:#fff3bf}
+.slots.train .opt:after{content:'⚫ ⚫';display:block;font-size:11px;letter-spacing:8px;margin-top:2px}
+.slots .ph{opacity:.5;font-size:16px;padding:0 6px}
+.pool{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.pool .opt,.slots .opt{min-height:56px;padding:8px 14px;font-size:20px}
+.pool .opt.used{visibility:hidden}
+.sentence{font-size:24px;line-height:2.2;font-weight:700;margin:6px 0 14px}
+.blank{display:inline-block;min-width:110px;border-bottom:4px dashed var(--b);text-align:center;color:var(--b);padding:0 6px}
+.blank.ok{border-bottom-color:var(--ok);color:var(--ok);border-bottom-style:solid}
+/* السلال */
+.sortq{display:flex;justify-content:center;margin:8px 0 18px;min-height:76px}
+.sortq .opt{font-size:22px;padding:10px 24px;background:#fff9db;animation:float 2.6s infinite}
+.bins{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.bin{min-height:130px;border-radius:12px 12px 34px 34px;background:linear-gradient(#ffd8a8,#f59f00);box-shadow:0 7px 0 #b35c00;padding:10px;font-weight:800;font-size:19px;display:flex;flex-direction:column;align-items:center;gap:6px;color:#4a2c00}
+.bin:before{content:'🧺';font-size:34px}
+.bin .got{display:flex;flex-wrap:wrap;gap:4px;justify-content:center}
+.bin .got span{background:#fff;border-radius:9px;padding:0 8px;font-size:14px}
+.bin.hint{outline:6px solid #69db7c;outline-offset:3px}
+/* الأرقام */
+.numdisp{font-size:clamp(26px,7vw,42px);font-weight:900;text-align:center;min-height:72px;border-radius:18px;background:#f1f3f5;margin-bottom:12px;letter-spacing:3px;box-shadow:0 0 0 3px #dee2e6 inset;direction:ltr}
+.numdisp.ok{background:#d3f9d8}.numdisp.no{background:#ffe3e3}
+.pad{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;direction:ltr;max-width:460px;margin:0 auto}
+.pad button{min-height:62px;border-radius:16px;background:#fff;font-size:28px;font-weight:900;box-shadow:0 5px 0 #0003,0 0 0 2px #0000001a inset}
+.pad button:active{transform:translateY(3px)}
+.pad .k-ok{background:var(--ok);color:#fff}.pad .k-del{background:#ffe3e3}
+.expl{margin-top:14px;padding:10px 14px;border-radius:16px;background:#e7f5ff;font-size:18px;box-shadow:0 0 0 2px #74c0fc inset}
+.nextbar{position:fixed;inset:auto 0 0 0;z-index:40;padding:12px;display:flex;justify-content:center;background:linear-gradient(transparent,#fff 40%)}
+.nextbar .btn{min-width:240px}
+/* النتيجة */
+.result{text-align:center;padding:20px 8px}
+.result .big{font-size:90px;line-height:1.1;animation:pop2 .8s}
+@keyframes pop2{0%{transform:scale(.2) rotate(-20deg)}70%{transform:scale(1.15)}100%{transform:none}}
+.result .stars{font-size:62px}
+.result .stars span{display:inline-block;animation:pop2 .6s backwards}
+.result .stars span:nth-child(2){animation-delay:.25s}.result .stars span:nth-child(3){animation-delay:.5s}
+.result h2{margin:8px 0;font-size:28px}
+.feedback{position:fixed;top:40%;left:50%;transform:translate(-50%,-50%);z-index:60;font-size:34px;font-weight:900;background:#fff;border-radius:22px;padding:10px 26px;box-shadow:0 10px 0 #0002;pointer-events:none;animation:fb .9s forwards}
+@keyframes fb{0%{transform:translate(-50%,-50%) scale(.3)}20%{transform:translate(-50%,-50%) scale(1.1)}80%{opacity:1}100%{opacity:0;transform:translate(-50%,-70%)}}
+.conf{position:fixed;z-index:70;pointer-events:none;font-size:22px;top:-30px;animation:fall 1.6s linear forwards}
+@keyframes fall{to{transform:translateY(105vh) rotate(540deg)}}
+/* ملف الطالب */
+dialog{border:0;border-radius:26px;padding:18px;max-width:440px;width:92vw;box-shadow:0 20px 60px #0005}
+dialog::backdrop{background:#0006}
+dialog input{width:100%;font:inherit;font-size:22px;padding:10px 14px;border-radius:14px;border:3px solid #dee2e6;margin:8px 0}
+.avs{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:8px 0 14px}
+.avs button{aspect-ratio:1;border-radius:50%;font-size:28px;background:var(--bg)}
+.avs button[aria-pressed=true]{box-shadow:0 0 0 4px var(--a)}
+.foot{text-align:center;font-size:14px;opacity:.7;margin-top:30px}
+.toolbar{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:6px 0 14px}
+.toolbar .chip{min-height:40px;cursor:pointer}
+@media (max-width:520px){.qtext{font-size:21px}.opt{font-size:19px}.node{width:130px}.node .dot{width:76px;height:76px;font-size:32px}.ayah{font-size:26px}.bal{min-height:130px;font-size:18px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+body.calm .deco,body.calm .conf{display:none}
+</style></head>
+<body><main id="app"></main>
+<script>window.BOOK={"id":"sciencep5","grade":"p5","subject":"science","edition":"الطبعة الثامنة 1446هـ / 2024م","units":[{"no":0,"title":"المهارات العلمية والطريقة العلمية","lessons":[{"id":"u0-l1","title":"المهارات العلمية","pages":"6-11","e":"🔬","learn":[{"t":"rule","x":"المهارة هي القيام بعمل معيّن بدقة وسهولة وسرعة وإتقان، مع الاقتصاد في الوقت والجهد."},{"t":"list","title":"أنواع المهارات","items":["مهارات عقلية: الملاحظة، الوصف، التفسير، التمييز، التصنيف، الاستنتاج","مهارات حركية: الكتابة، السباحة، قيادة السيارات، الطباعة"]},{"t":"p","x":"المهارات العلمية التي يستخدمها العلماء في البحث والاستقصاء تسمّى مهارات عمليات العلم. وهي تساعد على جمع المعلومات والإجابة عن الأسئلة."},{"t":"list","title":"مهارات عمليات العلم (١)","items":["الملاحظة: استعمال الحواس لتعرّف الأشياء والحوادث","تكوين فرضية: وضع عبارة يمكن اختبارها للإجابة عن السؤال","التوقع: وضع النتائج المحتملة لحدث أو تجربة","التواصل: مشاركة الآخرين في المعلومات","التصنيف: وضع الأشياء المتشابهة في خواصها في مجموعات"]},{"t":"list","title":"مهارات عمليات العلم (٢)","items":["المقارنة: تحديد أوجه الشبه والاختلاف","الاستنتاج: تكوين فكرة أو رأي من مجموعة حقائق أو ملاحظات","عمل النماذج: عمل مجسّم أو مخطّط لتوضيح كيف تبدو الأشياء وكيف تعمل","القياس: استخدام الأدوات المناسبة لإيجاد الحجم والمسافة والزمن والكتلة والوزن ودرجة الحرارة","استخدام الأرقام: ترتيب البيانات ثم إجراء العمليات الحسابية لتفسيرها","تسجيل البيانات: تدوين البيانات التي جمعتها بالملاحظة"]},{"t":"eg","x":"من الاستنتاج: الأمراض الوبائية خطورتها عالية، ويمكن أن تنتقل من الحيوان إلى الإنسان، ويمكن الوقاية منها بالنظافة واتّباع الإرشادات الصحية."},{"t":"p","x":"داء الكلب مرض قاتل يصيب الحيوانات والإنسان، وينتقل بعضّة من حيوان مصاب. يدرس علماء الأحياء الأمراض المشتركة بين الإنسان والحيوان، ويتأكدون منها بالمجهر الإلكتروني."}],"q":[{"k":"mcq","q":"أي مهارة نستعمل فيها حواسنا لتعرّف الأشياء والحوادث؟","o":["الملاحظة","القياس","التصنيف"],"a":0},{"k":"tf","q":"الكتابة والسباحة من المهارات الحركية.","a":true},{"k":"tf","q":"التصنيف من المهارات الحركية.","a":false,"h":"التصنيف مهارة عقلية."},{"k":"match","q":"صِل كل مهارة بمعناها","p":[["التصنيف","وضع المتشابهات في مجموعات"],["المقارنة","تحديد أوجه الشبه والاختلاف"],["التواصل","مشاركة الآخرين في المعلومات"],["تسجيل البيانات","تدوين ما جمعته بالملاحظة"]]},{"k":"fill","q":"وضع عبارة يمكن اختبارها للإجابة عن السؤال يسمّى ___","o":["تكوين فرضية","القياس","عمل النماذج"],"a":0},{"k":"sort","q":"صنّف المهارات","bins":["مهارات عقلية","مهارات حركية"],"items":[["الملاحظة",0],["التفسير",0],["الاستنتاج",0],["الكتابة",1],["السباحة",1],["الطباعة",1]]},{"k":"mcq","q":"ما المهارة التي نستخدم فيها الأدوات لإيجاد الكتلة ودرجة الحرارة؟","o":["التوقع","القياس","التواصل"],"a":1},{"k":"mcq","q":"كيف ينتقل داء الكلب إلى الإنسان؟","o":["بعضّة من حيوان مصاب","بشرب الماء النظيف","بأشعة الشمس"],"a":0},{"k":"tf","q":"يمكن الوقاية من الأمراض الوبائية بالنظافة واتّباع الإرشادات الصحية.","a":true},{"k":"fill","q":"عمل مجسّم أو مخطّط لتوضيح كيف تعمل الأشياء يسمّى ___","o":["عمل النماذج","استخدام الأرقام","الملاحظة"],"a":0}]},{"id":"u0-l2","title":"الطريقة العلمية","pages":"12-14","e":"🧪","learn":[{"t":"p","x":"يعرف العالمان (د. أحمد ود. خالد) أن داء الكلب مرض حيواني المنشأ، أي ينتقل من الحيوان إلى البشر. يسبّبه نوع من الفايروسات تنقله الحيوانات الأليفة والبرية."},{"t":"p","x":"ينتقل الفايروس من الحيوان إلى الإنسان باللعاب المنتقل بالعضّ أو الخدش. ويستعمل العلماء الطريقة العلمية لاختبار الفرضيات والتحقق من النتائج، ويحتفظون دوماً بسجلات توثّق إجراءاتهم وملاحظاتهم."},{"t":"list","title":"خطوات الطريقة العلمية","items":["ألاحظ وأطرح الأسئلة","أكوّن فرضية","أختبر الفرضية","أتبع الخطة","أستخلص النتائج: نتائج تؤيد الفرضية أو لا تؤيدها","الاستنتاج ووضع أسئلة"]},{"t":"p","x":"وضع العالمان فرضية أن فايروس داء الكلب في الخفافيش يشبه الفايروس في الحيوانات الأخرى. فأخذا عيّنتين من دم الخفافيش وحلّلا إحداهما بالمجهر في كلية الطب البيطري."},{"t":"p","x":"تنتقل العدوى إلى الفئران باستنشاق هواء الكهوف التي تأوي إليها الخفافيش الحاملة للفايروس. ووجد العلماء أن نوع فايروس داء الكلب يختلف باختلاف الكائن الحي الذي يصيبه."},{"t":"rule","x":"يتوصل العلماء إلى النتائج بالتحليل والاستنتاج، فيقبلون الفرضية أو يرفضونها بالتجربة، ويكتبون النتائج ليطّلع عليها علماء آخرون، فتُطرح أسئلة وفرضيات جديدة."},{"t":"list","title":"أحلّل البيانات وأستنتج","items":["أنظّم البيانات في جدول أو رسم بياني أو مجموعة صور","أتحقق من صحة البيانات بمقارنتها ببيانات من مصادر أخرى","أحدّد هل البيانات تدعم فرضيتي أو لا","أعيد التجربة إذا كانت النتائج غير واضحة","أشارك الآخرين في نتائجي"]}],"q":[{"k":"order","q":"رتّب خطوات الطريقة العلمية","o":["ألاحظ وأطرح الأسئلة","أكوّن فرضية","أختبر الفرضية","أتبع الخطة","أستخلص النتائج"]},{"k":"mcq","q":"ما معنى أن داء الكلب مرض حيواني المنشأ؟","o":["ينتقل من الحيوان إلى البشر","يصيب النباتات فقط","لا ينتقل أبداً"],"a":0},{"k":"mcq","q":"ما الذي يسبّب داء الكلب؟","o":["نوع من الفايروسات","نقص الماء","البرد الشديد"],"a":0},{"k":"tf","q":"ينتقل فايروس داء الكلب إلى الإنسان باللعاب المنتقل بالعضّ أو الخدش.","a":true},{"k":"tf","q":"العلماء لا يحتفظون بسجلات لإجراءاتهم وملاحظاتهم.","a":false,"h":"يحتفظون دوماً بسجلات توثّق إجراءاتهم وملاحظاتهم."},{"k":"fill","q":"تنتقل العدوى إلى الفئران باستنشاق هواء الكهوف التي تأوي إليها ___","o":["الخفافيش","الأسماك","الطيور الداجنة"],"a":0},{"k":"mcq","q":"ماذا يفعل العلماء إذا كانت النتائج غير واضحة؟","o":["يعيدون التجربة","يتركون البحث","يغيّرون النتائج"],"a":0},{"k":"tf","q":"وجد العلماء أن نوع فايروس داء الكلب يختلف باختلاف الكائن الحي الذي يصيبه.","a":true},{"k":"match","q":"صِل كل عمل بما يناسبه","p":[["د. أحمد ود. خالد","عالما أحياء مجهرية"],["عيّنة دم الخفاش","حُلّلت بالمجهر"],["نتائج التجربة","تُكتب ليطّلع عليها الآخرون"]]},{"k":"mcq","q":"أين تُنظَّم البيانات؟","o":["في جدول أو رسم بياني","في سلّة المهملات","لا تُنظَّم"],"a":0}]},{"id":"u0-l3","title":"احتياطات السلامة","pages":"15","e":"🥽","learn":[{"t":"p","x":"المحافظة على سلامة التلاميذ هدف نسعى إليه، فحب الاستطلاع قد يدفع إلى تصرفات تضر بالصحة."},{"t":"list","title":"في غرفة الصف","items":["اقرأ التعليمات والتزم قواعد السلامة","اغسل يديك بالماء والصابون قبل كل نشاط وبعده","نظّف ما ينسكب من السوائل بسرعة واطلب المساعدة","أخبر معلمك عند كسر الزجاج ولا تنظّفه بنفسك","ارتدِ النظارات الواقية مع السوائل والمواد المتطايرة","أبعد ملابسك وشعرك عن اللهب","جفّف يديك جيداً عند التعامل مع الأجهزة الكهربائية","لا تأكل ولا تشرب في أثناء التجارب"]},{"t":"list","title":"في الزيارات الميدانية","items":["لا تذهب وحدك، ورافق معلمك أو أحد والديك","لا تلمس الحيوانات أو النباتات دون موافقة معلمك، فبعضها قد يؤذيك"]}],"q":[{"k":"tf","q":"نغسل أيدينا بالماء والصابون قبل كل نشاط.","a":true},{"k":"tf","q":"إذا انكسر الزجاج أنظّفه بنفسي بسرعة.","a":false,"h":"أخبر معلمك ولا تنظّفه بنفسك."},{"k":"mcq","q":"متى نرتدي النظارات الواقية؟","o":["عند التعامل مع السوائل أو المواد المتطايرة","عند القراءة","عند الأكل"],"a":0},{"k":"tf","q":"يجوز تناول الطعام في أثناء التجارب.","a":false},{"k":"sort","q":"صنّف التصرفات","bins":["تصرف آمن","تصرف خطر"],"items":[["إبعاد الشعر عن اللهب",0],["تجفيف اليدين قبل لمس الأجهزة الكهربائية",0],["لمس الحيوانات دون إذن",1],["الذهاب في الرحلة وحدي",1],["الشرب في أثناء التجربة",1],["إعادة الأدوات إلى أماكنها",0]]},{"k":"fill","q":"في الزيارات الميدانية لا تذهب ___","o":["وحدك","مع معلمك","مع أحد والديك"],"a":0},{"k":"mcq","q":"ماذا أفعل عند انسكاب سائل؟","o":["أنظّفه بسرعة وأطلب المساعدة","أتركه","أمشي فوقه"],"a":0},{"k":"tf","q":"نجفّف أيدينا جيداً عند التعامل مع الأجهزة الكهربائية.","a":true}]}]},{"no":1,"title":"الوحدة الأولى: التصنيف والتنوع","lessons":[{"id":"u1-l1","title":"النباتات الزهرية","pages":"18-23","e":"🌸","learn":[{"t":"rule","x":"النباتات الزهرية نباتات تحتوي على أزهار تتحول فيما بعد إلى ثمار تحتوي بداخلها على بذور، لذا تُعدّ الزهرة جزء التكاثر في النبات."},{"t":"p","x":"تتفتح الأزهار أيام الربيع بألوان مختلفة وروائح عطرة. بعض النباتات تؤكل أزهارها أو تُستخدم في العلاج، وتُستخلص العطور من أزهار بعضها. وتتكاثر النباتات الزهرية بالبذور."},{"t":"list","title":"أجزاء الزهرة الأربعة","items":["الكأس: أوراق خضراء وظيفتها حماية الزهرة","التويج: أوراق ملونة وظيفتها جذب الحشرات مثل النحل والفراشات والطيور للمساعدة في التكاثر","الطلع: يكوّن حبوب اللقاح، وهو عضو التكاثر الذكري","المتاع: عضو التكاثر الأنثوي، ويحتوي على المبيض وبداخله البويضات"]},{"t":"word","w":"التلقيح","d":"انتقال حبوب اللقاح من الطلع إلى المتاع، ويحدث غالباً بفعل الرياح، وأحياناً بالحشرات أو الطيور."},{"t":"word","w":"الإخصاب","d":"اتحاد حبة اللقاح بالبويضة الموجودة في المتاع، وينتج عنه تكوين البذور."},{"t":"p","x":"بعد الإخصاب يبدأ المبيض بالانتفاخ مكوّناً الثمرة التي تحيط بالبذور وتحميها. وبعض الأزهار تحوي عضو التكاثر الأنثوي فقط أو الذكري فقط."},{"t":"list","title":"أنواع النباتات الزهرية بحسب البذور","items":["ذوات الفلقة الواحدة: البذرة كتلة واحدة، مثل القمح والذرة","ذوات الفلقتين: البذرة كتلتان متقابلتان يمكن فلقهما إلى نصفين، مثل الباقلاء"]},{"t":"list","title":"أجزاء البذرة","items":["غلاف البذرة: يحمي الجنين","الفلقات: تخزن الغذاء","الجنين: ينمو ليكوّن نباتاً جديداً"]}],"q":[{"k":"match","q":"صِل كل جزء من الزهرة بوظيفته","p":[["الكأس","حماية الزهرة"],["التويج","جذب الحشرات"],["الطلع","عضو التكاثر الذكري"],["المتاع","عضو التكاثر الأنثوي"]]},{"k":"mcq","q":"وظيفة الطلع في الزهرة هي:","o":["جذب الحشرات","حماية الزهرة","تكوين حبوب اللقاح","تكوين البويضات"],"a":2},{"k":"mcq","q":"أهم ما تمتاز به النباتات الزهرية:","o":["وجود الأزهار","عدم وجود الأزهار","تكاثرها بالأبواغ"],"a":0},{"k":"fill","q":"انتقال حبوب اللقاح من الطلع إلى المتاع يسمّى ___","o":["التلقيح","الإخصاب","الإنبات"],"a":0},{"k":"fill","q":"اتحاد حبة اللقاح بالبويضة يسمّى ___","o":["الإخصاب","التلقيح","التبخر"],"a":0},{"k":"sort","q":"صنّف النباتات بحسب نوع البذور","bins":["ذوات الفلقة الواحدة","ذوات الفلقتين"],"items":[["القمح",0],["الذرة",0],["الباقلاء",1]]},{"k":"tf","q":"تحدث عملية التلقيح غالباً بفعل الرياح.","a":true},{"k":"tf","q":"يتكوّن المبيض بعد الإخصاب ليصبح ورقة خضراء.","a":false,"h":"ينتفخ المبيض مكوّناً الثمرة التي تحيط بالبذور."},{"k":"order","q":"رتّب مراحل تكوّن الثمرة","o":["التلقيح","الإخصاب","تكوين البذور","انتفاخ المبيض مكوّناً الثمرة"]},{"k":"match","q":"صِل كل جزء من البذرة بوظيفته","p":[["غلاف البذرة","يحمي الجنين"],["الفلقات","تخزن الغذاء"],["الجنين","ينمو نباتاً جديداً"]]},{"k":"mcq","q":"ما الجزء المسؤول عن الإنبات في البذرة؟","o":["الجنين","غلاف البذرة","الكأس"],"a":0},{"k":"tf","q":"بعض الأزهار تحوي عضو التكاثر الأنثوي فقط أو الذكري فقط.","a":true}]},{"id":"u1-l2","title":"النباتات اللازهرية","pages":"24-29","e":"🌿","learn":[{"t":"rule","x":"النباتات اللازهرية نباتات واسعة الانتشار لا تكوّن أزهاراً طوال حياتها، وتتكاثر بوساطة الأبواغ."},{"t":"word","w":"الأبواغ","d":"وسيلة تكاثر النباتات اللازهرية، تنمو إلى نبات جديد عند توفر الظروف الملائمة وخاصة الماء."},{"t":"word","w":"كيس الأبواغ","d":"غلاف قوي يحمي الأبواغ من الحرارة العالية وقلة الماء."},{"t":"p","x":"تعيش النباتات اللازهرية في الأماكن الرطبة الظليلة. بعضها أعشاب وبعضها أشجار كبيرة، ويُزرع بعضها داخل البيوت نباتات زينة."},{"t":"h","x":"مجموعتا النباتات اللازهرية"},{"t":"p","x":"الحزازيات: نباتات خضراء صغيرة تعيش فوق الصخور الرطبة أو على الجدران القديمة الرطبة. لا تزهر ولا تنتج بذوراً، وتتكاثر بالأبواغ الموجودة في كيس الأبواغ."},{"t":"p","x":"السرخسيات: نباتات لها جذور وسيقان وأوراق بسيطة، لا تزهر ولا تنتج بذوراً. توجد أكياس الأبواغ على السطح السفلي لأوراقها، فإذا انفتحت انطلقت الأبواغ في الهواء."}],"q":[{"k":"mcq","q":"بماذا تتكاثر النباتات اللازهرية؟","o":["بالأبواغ","بالبذور","بالأزهار"],"a":0},{"k":"mcq","q":"تعيش الحزازيات قريبة من الأرض في:","o":["الأماكن الرطبة الظليلة","الأماكن الجافة","الأماكن الحارة"],"a":0},{"k":"mcq","q":"تتميز السرخسيات بأنها:","o":["ليس لها أزهار","لها أزهار","لها ثمار","ليس لها سيقان"],"a":0},{"k":"fill","q":"يحمي ___ الأبواغ من الحرارة العالية وقلة الماء.","o":["كيس الأبواغ","التويج","الكأس"],"a":0},{"k":"tf","q":"توجد أكياس الأبواغ في السرخسيات على السطح السفلي للأوراق.","a":true},{"k":"tf","q":"تنتج الحزازيات بذوراً كثيرة.","a":false,"h":"الحزازيات لا تزهر ولا تنتج بذوراً."},{"k":"sort","q":"صنّف الصفات","bins":["الحزازيات","السرخسيات"],"items":[["نباتات خضراء صغيرة",0],["تنمو على الجدران القديمة الرطبة",0],["لها جذور وسيقان وأوراق",1],["أكياس الأبواغ تحت أوراقها",1]]},{"k":"sort","q":"صنّف النباتات","bins":["نباتات زهرية","نباتات لازهرية"],"items":[["القمح",0],["الباقلاء",0],["الحزازيات",1],["السرخسيات",1]]},{"k":"tf","q":"السرخسيات أكثر تعقيداً من الحزازيات لأن لها جذوراً وسيقاناً وأوراقاً.","a":true},{"k":"mcq","q":"متى تنمو الأبواغ إلى نبات جديد؟","o":["عند توفر الظروف الملائمة وخاصة الماء","في الصحراء الجافة","عند الحرارة العالية"],"a":0}]},{"id":"u1-l3","title":"مراجعة الفصل الأول: النباتات الزهرية واللازهرية","pages":"30-32","e":"🌺","learn":[{"t":"h","x":"قراءة علمية: التناظر في الأزهار"},{"t":"rule","x":"التناظر يعني قابلية تقسيم الجسم إلى أقسام متشابهة في الشكل والحجم بمستوى يمر من مركزه."},{"t":"list","title":"أنواع التناظر في الأزهار","items":["متناظرة شعاعياً: تُقسم إلى قسمين متشابهين في أكثر من مستوى، مثل عين البزون والمشمش والكتان والورد الجوري والباذنجان","متناظرة جانبياً: يقسمها مستوى واحد فقط، مثل الباقلاء وحلق السبع والبنفسج","غير متناظرة (عديمة التناظر): لا يمكن تقسيمها إلى نصفين متشابهين، مثل زهرة موز الفحل"]},{"t":"p","x":"تذكّر: الزهرة عضو التكاثر في النبات الزهري، والنباتات اللازهرية تتكاثر بالأبواغ."}],"q":[{"k":"mcq","q":"تتكوّن البذور من:","o":["غلاف البذرة والفلقتين والجنين","الطلع والمتاع والكأس","الكأس والتويج والجنين","الأبواغ وكيس الأبواغ"],"a":0},{"k":"mcq","q":"تتكوّن الثمار في النباتات الزهرية نتيجة:","o":["التلقيح فقط","التلقيح والإخصاب","الإنبات"],"a":1},{"k":"mcq","q":"جزء الزهرة الذي يكوّن حبوب اللقاح هو:","o":["الكأس","التويج","الطلع","المتاع"],"a":2},{"k":"match","q":"صِل كل مفردة بمعناها","p":[["الطلع","عضو التكاثر الذكري"],["المتاع","عضو التكاثر الأنثوي"],["الأبواغ","وسيلة تكاثر اللازهرية"],["التلقيح","انتقال حبوب اللقاح"]]},{"k":"match","q":"صِل كل زهرة بنوع تناظرها","p":[["الورد الجوري","تناظر شعاعي"],["البنفسج","تناظر جانبي"],["موز الفحل","عديمة التناظر"]]},{"k":"tf","q":"الزهرة المتناظرة جانبياً يقسمها مستوى واحد فقط إلى قسمين متشابهين.","a":true},{"k":"tf","q":"زهرة الباقلاء متناظرة شعاعياً.","a":false,"h":"زهرة الباقلاء متناظرة جانبياً."},{"k":"sort","q":"صنّف الأزهار","bins":["تناظر شعاعي","تناظر جانبي"],"items":[["المشمش",0],["الكتان",0],["الباذنجان",0],["حلق السبع",1],["الباقلاء",1],["البنفسج",1]]},{"k":"fill","q":"تتكاثر النباتات الزهرية بالبذور، وتتكاثر النباتات اللازهرية بـ___","o":["الأبواغ","الثمار","الأزهار"],"a":0},{"k":"mcq","q":"ما فائدة الألوان الزاهية في أوراق التويج؟","o":["جذب الحشرات للمساعدة في التلقيح","حماية البذور","تخزين الغذاء"],"a":0}]},{"id":"u1-l4","title":"الحيوانات الفقرية","pages":"34-41","e":"🐟","learn":[{"t":"rule","x":"الحيوانات الفقرية حيوانات تمتلك عموداً فقرياً في الجهة الظهرية من أجسامها."},{"t":"word","w":"العمود الفقري","d":"سلسلة من الفقرات المرتبطة تمتد في الناحية الظهرية، وظيفته الدعم والإسناد ويسمح بحرية الحركة."},{"t":"list","title":"تُصنّف الفقريات بحسب حرارة أجسامها","items":["ثابتة درجة الحرارة: لا تتغير حرارة أجسامها بتغيّر حرارة محيطها (الطيور والثدييات)","متغيرة درجة الحرارة: لا تستطيع تنظيم حرارة أجسامها (الأسماك والبرمائيات والزواحف)"]},{"t":"p","x":"الأسماك: تتنفس الأوكسجين المذاب في الماء. جسمها رأس وجذع وذيل بلا عنق، انسيابي، تغطيه قشور تحميه، ولها زعانف للحركة. تتكاثر بالبيوض وتضع عدداً كبيراً منها."},{"t":"p","x":"البرمائيات مثل الضفادع: تقضي جزءاً من حياتها في الماء تتنفس بتراكيب تشبه الخياشيم، ثم على اليابسة تتنفس بالرئتين، وتتنفس أيضاً بجلدها الرطب، لذا تعيش قرب الماء."},{"t":"p","x":"الزواحف مثل السحالي والسلاحف والأفاعي: تبدو كأنها تزحف لقصر أطرافها أو عدم وجودها. تغطيها الحراشف التي تقلل تبخر الماء، وتتنفس بالرئتين وتتكاثر بالبيوض."},{"t":"p","x":"الطيور: أغلبها يطير، والدجاج والنعام لا تطير، والبط والوز تسبح. للطائرة عظام مجوفة خفيفة، ويغطيها الريش، ولها مناقير بلا أسنان تختلف بحسب الغذاء. تضع البيض في أعشاش."},{"t":"p","x":"الثدييات: يكسو جسمها الشعر أو الفراء، وترضع صغارها من أثدائها. أغلبها على اليابسة، والدلافين والحيتان في الماء وتتنفس بالرئتين. الخفاش هو الثديي الوحيد القادر على الطيران."}],"q":[{"k":"mcq","q":"ما وظيفة العمود الفقري؟","o":["الدعم والإسناد وحرية الحركة","هضم الطعام","التنفس"],"a":0},{"k":"sort","q":"صنّف الحيوانات بحسب درجة حرارة أجسامها","bins":["ثابتة درجة الحرارة","متغيرة درجة الحرارة"],"items":[["الطيور",0],["الثدييات",0],["الأسماك",1],["البرمائيات",1],["الزواحف",1]]},{"k":"mcq","q":"تغطي أجسام الزواحف:","o":["الحراشف","الريش","الشعر"],"a":0},{"k":"mcq","q":"من الثدييات التي تعيش في الماء:","o":["الدلفين","سمك القرش","الضفدع"],"a":0},{"k":"mcq","q":"خفاش الليل حيوان فقري من مجموعة:","o":["الطيور","الثدييات","البرمائيات"],"a":1},{"k":"mcq","q":"البرمائيات من الحيوانات الفقرية التي تعيش:","o":["على اليابسة فقط","في الماء فقط","في الماء ثم على اليابسة"],"a":2},{"k":"tf","q":"للأسماك عنق يصل الرأس بالجذع.","a":false,"h":"جسم السمكة رأس وجذع وذيل، وليس لها عنق."},{"k":"tf","q":"الطيور القادرة على الطيران لها عظام مجوفة خفيفة.","a":true},{"k":"tf","q":"تتنفس البرمائيات عن طريق جلدها أيضاً، لذا يجب أن يكون جلدها رطباً.","a":true},{"k":"match","q":"صِل كل مجموعة بما يغطي جسمها","p":[["الأسماك","قشور"],["الزواحف","حراشف"],["الطيور","ريش"],["الثدييات","شعر أو فراء"]]},{"k":"fill","q":"سُمّيت الثدييات بهذا الاسم لأنها ___ صغارها من أثدائها.","o":["ترضع","تحمل","تطعم"],"a":0},{"k":"tf","q":"الطيور لها أسنان تمضغ بها الطعام.","a":false,"h":"الطيور ليس لها أسنان، فهي تبلع الطعام."}]},{"id":"u1-l5","title":"الحيوانات اللافقرية","pages":"42-47","e":"🐌","learn":[{"t":"rule","x":"الحيوانات اللافقرية حيوانات تتميز بخلوّ جسمها من العمود الفقري، أي لا تحوي أجسامها هيكلاً عظمياً."},{"t":"p","x":"تنتشر اللافقريات في المياه المالحة والعذبة، وعلى اليابسة في الصحراء والغابات والمراعي. وتشكّل نحو 95٪ من مجموع أنواع الحيوانات، ولها أشكال وأحجام متنوعة."},{"t":"p","x":"الحلزون من اللافقريات، ويحتوي جسمه على جزء صلب لحمايته من الأخطار."},{"t":"p","x":"المساميات أبسط اللافقريات، مثل الإسفنج الذي يعيش في الماء ثابتاً ملتصقاً على صخرة. جسمه مملوء بالثقوب، وشكله يشبه الكأس."},{"t":"p","x":"الديدان: منها دودة الأرض التي تحفر أنفاقاً تهوّي التربة، ومنها ديدان الجهاز الهضمي مثل دودة الإسكارس التي تنتقل بأكل الأطعمة الملوثة."},{"t":"p","x":"المفصليات: لها أرجل مفصلية، وجسمها رأس وصدر وبطن، وهي أكبر مجموعة من اللافقريات. يتنفس الروبيان والسرطان بالخياشيم، والحشرات بأنابيب دقيقة."},{"t":"word","w":"قرون الاستشعار","d":"زوج من الزوائد (اللوامس) على رأس المفصليات، وظيفتها التحسس."}],"q":[{"k":"mcq","q":"لماذا سُمّيت الحيوانات اللافقرية بهذا الاسم؟","o":["لخلوّ جسمها من العمود الفقري","لأنها تطير","لأنها كبيرة الحجم"],"a":0},{"k":"mcq","q":"بعض المفصليات مثل الروبيان يتنفس عن طريق:","o":["الخياشيم","الرئة","الجلد"],"a":0},{"k":"mcq","q":"يمتاز جسم الإسفنج بأنه مملوء بـ:","o":["الثقوب","القشور","الحراشف","الأشواك"],"a":0},{"k":"num","q":"كم بالمئة تقريباً تشكّل أنواع اللافقريات من مجموع أنواع الحيوانات؟","a":"95"},{"k":"sort","q":"صنّف الحيوانات اللافقرية","bins":["المساميات","الديدان","المفصليات"],"items":[["الإسفنج",0],["دودة الأرض",1],["دودة الإسكارس",1],["الروبيان",2],["الصرصر",2],["السرطان",2]]},{"k":"sort","q":"صنّف الحيوانات بحسب وجود العمود الفقري","bins":["فقرية","لافقرية"],"items":[["سمك القرش",0],["الفئران",0],["الذباب",1],["الحلزون",1]]},{"k":"fill","q":"تُعدّ ___ أكبر مجموعة من الحيوانات اللافقرية.","o":["المفصليات","المساميات","الديدان"],"a":0},{"k":"tf","q":"تعمل دودة الأرض على تهوية التربة.","a":true},{"k":"tf","q":"تنتقل دودة الإسكارس للإنسان عن طريق استنشاق الهواء.","a":false,"h":"تنتقل بأكل الأطعمة الملوثة."},{"k":"match","q":"صِل كل حيوان بصفته","p":[["الإسفنج","ثابت في موقعه"],["الحلزون","له جزء صلب يحميه"],["الحشرات","تتنفس بأنابيب دقيقة"]]},{"k":"mcq","q":"ماذا يُسمّى عضو الحس في المفصليات؟","o":["قرون الاستشعار","الزعانف","المنقار"],"a":0}]},{"id":"u1-l6","title":"مراجعة الفصل الثاني: الحيوانات الفقرية واللافقرية","pages":"48-51","e":"🦋","learn":[{"t":"h","x":"قراءة علمية: التناظر في أشكال الحيوانات"},{"t":"p","x":"التناظر يصف التشابه في شكل جسم الكائن الحي، ويختلف تركيب أجسام الحيوانات من نوع إلى آخر."},{"t":"list","title":"أنواع التناظر في الحيوانات","items":["التناظر الجانبي: نصفان متماثلان كلاهما صورة للآخر على امتداد الفم حتى نهاية الجسم، مثل الفراشة","التناظر الشعاعي: تقسيم الجسم عبر محوره المركزي في أكثر من مستوى إلى نصفين متماثلين، مثل قنديل البحر","عديم التناظر: لا يمكن تقسيمه إلى نصفين متساويين، مثل الإسفنج"]},{"t":"list","title":"تذكّر","items":["الفقريات ثابتة درجة الحرارة: الطيور والثدييات","الفقريات متغيرة درجة الحرارة: الأسماك والبرمائيات والزواحف","مجموعات اللافقريات: المساميات والديدان والمفصليات"]}],"q":[{"k":"sort","q":"صنّف الحيوانات إلى فقرية ولافقرية","bins":["فقرية","لافقرية"],"items":[["الأسد",0],["القرش",0],["الثعبان",0],["الخنفساء",1],["النحلة",1],["دودة القز",1]]},{"k":"sort","q":"صنّف الحيوانات","bins":["ثدييات","أسماك","طيور"],"items":[["الدولفين",0],["الخفاش",0],["الحصان",0],["الشبوط",1],["القرش",1],["النعام",2],["الصقر",2],["البوم",2]]},{"k":"fill","q":"تُسمّى الحيوانات التي لا تستطيع تنظيم درجة حرارة أجسامها حيوانات ___","o":["متغيرة درجة الحرارة","ثابتة درجة الحرارة","لافقرية"],"a":0},{"k":"fill","q":"يحمل رأس الحشرات زوجاً من الزوائد تُسمّى ___","o":["قرون الاستشعار","الزعانف","الخياشيم"],"a":0},{"k":"match","q":"صِل كل حيوان بنوع تناظره","p":[["الفراشة","تناظر جانبي"],["قنديل البحر","تناظر شعاعي"],["الإسفنج","عديم التناظر"]]},{"k":"mcq","q":"أين تبدأ دورة حياة البرمائيات؟","o":["في الماء","في الصحراء","فوق الأشجار"],"a":0},{"k":"tf","q":"تتميز اللافقريات بخلوّ جسمها من الهيكل العظمي.","a":true},{"k":"tf","q":"الإسفنج حيوان متناظر جانبياً.","a":false,"h":"الإسفنج عديم التناظر."},{"k":"mcq","q":"ما سبب اختلاف مناقير الطيور؟","o":["اختلاف نوع الغذاء","اختلاف لون الريش","اختلاف مكان العش"],"a":0},{"k":"mcq","q":"لماذا تبدو الزواحف كأنها تزحف على الأرض؟","o":["لقصر أطرافها أو عدم وجودها","لأن لها زعانف","لأنها ثقيلة الريش"],"a":0}]}]},{"no":2,"title":"الوحدة الثانية: جسم الإنسان وصحته","lessons":[{"id":"u2-l1","title":"جهاز الدوران وصحته","pages":"54-59","e":"❤️","learn":[{"t":"rule","x":"جهاز الدوران أحد أجهزة جسم الإنسان، وظيفته نقل المواد داخل الجسم. يتكون من القلب والأوعية الدموية والدم."},{"t":"p","x":"القلب هو العضو الأساسي في جهاز الدوران، يقع داخل القفص الصدري مائلاً نحو اليسار قليلاً. تنقبض عضلاته وتنبسط باستمرار لتدفع الدم في الأوعية الدموية."},{"t":"word","w":"الشرايين","d":"أوعية دموية تتصل بالقلب وتنقل الدم من القلب إلى أنحاء الجسم."},{"t":"word","w":"الأوردة","d":"أوعية دموية تتصل بالقلب وتنقل الدم من أنحاء الجسم باتجاه القلب."},{"t":"p","x":"الدم سائل أحمر لزج، ينقل الغازات والمواد الغذائية والفضلات ويوزّع الحرارة. يمثّل نحو 7٪ من وزن الجسم، ويتكون من البلازما وخلايا الدم والصفيحات الدموية."},{"t":"list","title":"مكوّنات الدم","items":["خلايا الدم الحمراء: قرصية الشكل، تنقل الغازات وتعطي الدم لونه الأحمر","خلايا الدم البيضاء: متعددة الأشكال، وظيفتها دفاعية تحمي الجسم من الأمراض","الصفيحات الدموية: أجزاء من خلايا تخثّر الدم عند الجرح لوقف النزف"]},{"t":"word","w":"الدورة الدموية","d":"حركة الدم من القلب إلى أنحاء الجسم ثم العودة إلى القلب، وهي دورة مغلقة. مكتشف الدورة الدموية الصغرى هو العالم العربي ابن النفيس."},{"t":"list","title":"صحة جهاز الدوران","items":["تناول أغذية غنية بالحديد والفيتامينات مثل الخضراوات والفواكه والألبان والأسماك","ممارسة التمارين الرياضية التي تنشّط الدورة الدموية","معالجة الجروح ونظافة الضمادات","فقر الدم: يقل فيه عدد خلايا الدم الحمراء أو كمية الحديد عن الحد الطبيعي"]}],"q":[{"k":"mcq","q":"وظيفة خلايا الدم الحمراء:","o":["دفاعية","نقل الغازات","تخثّر الدم","التئام الجروح"],"a":1},{"k":"mcq","q":"إذا جُرح إصبعك، ما مكوّن الدم الذي يساعد على وقف النزف؟","o":["خلايا الدم الحمراء","البلازما","الصفيحات الدموية","خلايا الدم البيضاء"],"a":2},{"k":"fill","q":"الأوعية الدموية التي تنقل الدم من القلب إلى أنحاء الجسم تسمّى ___","o":["الشرايين","الأوردة","الرئتين"],"a":0},{"k":"mcq","q":"يتكون جهاز الدوران من القلب و:","o":["الشرايين فقط","الأوردة فقط","الأوعية الدموية والدم"],"a":2},{"k":"num","q":"يمثّل الدم نحو كم بالمئة من وزن الجسم؟","a":"7"},{"k":"tf","q":"الدورة الدموية في الإنسان دورة مغلقة تبدأ من القلب وتعود إليه.","a":true},{"k":"tf","q":"خلايا الدم البيضاء تعطي الدم لونه الأحمر.","a":false,"h":"خلايا الدم الحمراء هي التي تعطي الدم لونه."},{"k":"mcq","q":"مكتشف الدورة الدموية الصغرى هو العالم العربي:","o":["ابن النفيس","جابر بن حيان","ابن سينا"],"a":0},{"k":"match","q":"صِل كل مكوّن بوظيفته","p":[["خلايا الدم الحمراء","نقل الغازات"],["خلايا الدم البيضاء","حماية الجسم من الأمراض"],["الصفيحات الدموية","وقف النزف"]]},{"k":"mcq","q":"ما سبب مرض فقر الدم؟","o":["قلة خلايا الدم الحمراء أو الحديد","كثرة شرب الماء","ممارسة الرياضة"],"a":0},{"k":"sort","q":"صنّف حركة الدم","bins":["في الشرايين","في الأوردة"],"items":[["من القلب إلى الجسم",0],["دم محمّل بالأوكسجين والغذاء",0],["من الجسم إلى القلب",1],["دم محمّل بالفضلات وثنائي أوكسيد الكاربون",1]]}]},{"id":"u2-l2","title":"جهاز التنفس وصحته","pages":"60-65","e":"🫁","learn":[{"t":"rule","x":"جهاز التنفس وظيفته تبادل الغازات بين الجسم ومحيطه الخارجي، ويتكون من الأنف والبلعوم والقصبة الهوائية والرئتين."},{"t":"p","x":"بالتنفس يدخل الأوكسجين إلى الجسم لإنتاج الطاقة اللازمة للفعاليات المختلفة. ويزداد عدد مرات التنفس عند بذل مجهود أكبر."},{"t":"list","title":"مسار الهواء في الشهيق","items":["الأنف: الممر الأول لدخول الهواء","البلعوم: تركيب مشترك بين الجهازين الهضمي والتنفسي","القصبة الهوائية: تركيب أنبوبي يتفرع إلى فرعين، يدخل كل فرع إحدى الرئتين","الرئتان: عضوان إسفنجيا القوام داخل القفص الصدري"]},{"t":"word","w":"الحجاب الحاجز","d":"تركيب عضلي يحدّ الرئتين من الأسفل، يرتفع وينخفض فيساعد على انقباض الرئتين وانبساطهما في الشهيق والزفير."},{"t":"word","w":"التبادل الغازي","d":"عملية تبادل الغازات بين الجسم والمحيط الخارجي، تحدث داخل الرئتين بين الهواء والدم."},{"t":"p","x":"يدخل الهواء إلى الرئتين بالشهيق، وتطرح الرئتان غاز ثنائي أوكسيد الكاربون بالزفير. الرئة اليمنى ثلاثة فصوص، واليسرى فصّان."},{"t":"list","title":"صحة جهاز التنفس","items":["الابتعاد عن الهواء الملوث بالتدخين ودخان السيارات والمصانع والمنظفات","من أمراضه الإنفلونزا والربو","عدم الانتقال من الجو الحار إلى غرفة مبرّدة مباشرة","تناول الحمضيات وعصير البرتقال والمشروبات الدافئة"]}],"q":[{"k":"order","q":"رتّب مسار الهواء في الشهيق","o":["الأنف","البلعوم","القصبة الهوائية","الرئتان"]},{"k":"mcq","q":"من الأمراض التي تصيب الجهاز التنفسي:","o":["فقر الدم","السكري","الربو","التسمم الغذائي"],"a":2},{"k":"mcq","q":"تُسمّى العملية التي تحدث داخل الرئتين:","o":["الزفير","التبادل الغازي","الإخراج","الهضم"],"a":1},{"k":"fill","q":"التركيب المشترك بين الجهاز التنفسي والجهاز الهضمي هو ___","o":["البلعوم","القصبة الهوائية","المريء"],"a":0},{"k":"fill","q":"يحدّ الرئتين من الأسفل تركيب عضلي يسمّى ___","o":["الحجاب الحاجز","البلعوم","القلب"],"a":0},{"k":"num","q":"كم فصّاً في الرئة اليمنى؟","a":"3"},{"k":"num","q":"كم فصّاً في الرئة اليسرى؟","a":"2"},{"k":"tf","q":"في التبادل الغازي يُسحب الأوكسجين إلى الدم ويُطرح ثنائي أوكسيد الكاربون خارج الجسم.","a":true},{"k":"tf","q":"يقل عدد مرات التنفس عند الهرولة.","a":false,"h":"يزداد عدد مرات التنفس عند بذل مجهود أكبر."},{"k":"tf","q":"الرئتان عضوان إسفنجيا القوام.","a":true},{"k":"sort","q":"صنّف التصرفات","bins":["تحافظ على جهاز التنفس","تضرّ جهاز التنفس"],"items":[["الابتعاد عن دخان المصانع",0],["شرب عصير البرتقال",0],["التدخين",1],["الدخول من الحر إلى غرفة مبرّدة مباشرة",1]]}]},{"id":"u2-l3","title":"مراجعة الفصل الثالث: جهازا الدوران والتنفس","pages":"66-68","e":"🎈","learn":[{"t":"h","x":"أعمل كالعلماء: أنموذج للجهاز التنفسي"},{"t":"list","title":"خطوات الأنموذج","items":["أربط أنبوبتين بلاستيكيتين بطرفي توصيلة ثلاثية","أربط بالونتين بإحكام في الطرف السائب لكل أنبوبة","أنفخ من الطرف العلوي للتوصيلة فينتفخ البالونان كما تنتفخ الرئتان في الشهيق"]},{"t":"p","x":"تذكّر: جهاز الدوران ينقل الدم المحمّل بالأوكسجين والغذاء إلى الجسم، وجهاز التنفس يأخذ الأوكسجين ويطرح ثنائي أوكسيد الكاربون، فهما يعملان معاً."}],"q":[{"k":"fill","q":"تركيب أنبوبي يتفرع إلى فرعين يدخل كل فرع إلى إحدى الرئتين: ___","o":["القصبة الهوائية","المريء","الوريد"],"a":0},{"k":"fill","q":"أحد مكونات الدم المسؤول عن حماية الجسم من الأمراض هو ___","o":["خلايا الدم البيضاء","خلايا الدم الحمراء","البلازما"],"a":0},{"k":"mcq","q":"تقع الرئتان داخل القفص الصدري ويحدّهما من الأسفل:","o":["الكليتان","القصبة الهوائية","البلعوم","الحجاب الحاجز"],"a":3},{"k":"mcq","q":"وظيفة الدم هي:","o":["هضم الطعام","نقل الغازات والمواد الغذائية والفضلات","نقل الإيعازات العصبية"],"a":1},{"k":"match","q":"صِل كل مفردة بمعناها","p":[["القلب","يضخّ الدم"],["الشرايين","تنقل الدم من القلب"],["الدورة الدموية","حركة الدم من القلب وإليه"],["التبادل الغازي","يحدث داخل الرئتين"]]},{"k":"tf","q":"في أنموذج الجهاز التنفسي يمثّل البالونان الرئتين.","a":true},{"k":"tf","q":"خلايا الدم الحمراء تعطي الدم لونه الأحمر.","a":true},{"k":"sort","q":"صنّف الأعضاء","bins":["جهاز الدوران","جهاز التنفس"],"items":[["القلب",0],["الأوردة",0],["الشرايين",0],["البلعوم",1],["القصبة الهوائية",1],["الرئتان",1]]},{"k":"mcq","q":"لماذا يُنصح بعدم استنشاق الهواء الملوث؟","o":["لأنه يضرّ الجهاز التنفسي","لأنه يقوّي الرئتين","لأنه يزيد الحديد في الدم"],"a":0}]},{"id":"u2-l4","title":"الجهاز الهضمي وصحته","pages":"70-75","e":"🍎","learn":[{"t":"rule","x":"الجهاز الهضمي أحد أجهزة جسم الإنسان، وظيفته الهضم والامتصاص."},{"t":"list","title":"أعضاء القناة الهضمية","items":["الفم: فيه الأسنان واللسان","البلعوم","المريء: أنبوب عضلي طويل يمر منه الغذاء إلى المعدة","المعدة: عضو عضلي يشبه الكيس له فتحتان","الأمعاء الدقيقة: أنبوب طويل ملتف طوله نحو 6 أمتار","الأمعاء الغليظة: أنبوب عضلي طوله 1.5 م، ينتهي بفتحة المخرج"]},{"t":"list","title":"الغدد الملحقة بالجهاز الهضمي","items":["الكبد: مثلث الشكل في الجهة اليمنى من البطن، يفرز الصفراء التي تساعد في هضم الدهون","البنكرياس: أسفل المعدة، يفرز مواد تكمل الهضم، ويفرز الإنسولين الذي ينظّم مستوى السكر في الدم"]},{"t":"word","w":"الهضم","d":"عملية تحويل الغذاء إلى مواد بسيطة ليسهل امتصاصه."},{"t":"p","x":"يبدأ الهضم في الفم: الأسنان تقطّع الغذاء، واللعاب يرطّبه ويحوّله إلى مواد أبسط، واللسان يدفعه إلى البلعوم ثم المريء ثم المعدة."},{"t":"p","x":"في المعدة نوعان من الهضم: حركتها التموّجية تفتّت الغذاء، وموادها الكيميائية تحلّله، فيتحوّل إلى كتلة سائلة. في الأمعاء الدقيقة يكتمل الهضم ويحدث الامتصاص. ولا يحدث في الأمعاء الغليظة أي نوع من الهضم."},{"t":"list","title":"صحة الجهاز الهضمي","items":["مضغ الطعام جيداً قبل بلعه","تناول غذاء صحي متوازن بكميات معتدلة","تجنّب طعام الباعة المتجولين المكشوف","ترك وقت كافٍ بين الوجبات لتجنّب عسر الهضم","ممارسة الرياضة وعدم النوم بعد الطعام مباشرة","من أمراضه قرحة المعدة"]}],"q":[{"k":"order","q":"رتّب مسار الغذاء في القناة الهضمية","o":["الفم","البلعوم","المريء","المعدة","الأمعاء الدقيقة","الأمعاء الغليظة"]},{"k":"mcq","q":"مادة تُفرز في الفم تعمل على ترطيب الطعام:","o":["السكر","اللعاب","العرق"],"a":1},{"k":"mcq","q":"يفرز الكبد مادة تعمل على هضم المواد:","o":["السكرية","النشوية","الدهنية","البروتينية"],"a":2},{"k":"num","q":"يبلغ طول الأمعاء الدقيقة نحو كم متراً؟","a":"6"},{"k":"num","q":"كم متراً يبلغ طول الأمعاء الغليظة؟","a":"1.5"},{"k":"fill","q":"الغدة التي تفرز الإنسولين لتنظيم السكر في الدم هي ___","o":["البنكرياس","الكبد","المعدة"],"a":0},{"k":"tf","q":"لا يحدث في الأمعاء الغليظة أي نوع من أنواع الهضم.","a":true},{"k":"tf","q":"يقع الكبد في الجهة اليسرى من البطن.","a":false,"h":"يقع الكبد في الجهة اليمنى من البطن."},{"k":"match","q":"صِل كل عضو بعمله","p":[["الأسنان","تقطيع الطعام"],["المريء","يمرّ منه الغذاء إلى المعدة"],["الأمعاء الدقيقة","إكمال الهضم والامتصاص"],["الأمعاء الغليظة","طرح غير المهضوم"]]},{"k":"sort","q":"صنّف الأعضاء","bins":["القناة الهضمية","الغدد الملحقة"],"items":[["المريء",0],["المعدة",0],["الأمعاء الدقيقة",0],["الكبد",1],["البنكرياس",1]]},{"k":"tf","q":"النوم بعد الطعام مباشرة عادة صحية للجهاز الهضمي.","a":false,"h":"الجسم يصبح أبطأ نشاطاً عند النوم فيُصاب بالتخمة."},{"k":"mcq","q":"من أمراض الجهاز الهضمي:","o":["قرحة المعدة","الربو","الإنفلونزا"],"a":0}]},{"id":"u2-l5","title":"الجهاز البولي وصحته","pages":"76-80","e":"💧","learn":[{"t":"rule","x":"الجهاز البولي وظيفته الإخراج، أي طرح الفضلات والمواد الزائدة خارج الجسم، فبعضها سام وضار إذا تراكم."},{"t":"list","title":"أعضاء الجهاز البولي","items":["الكليتان: في جانبي الجسم، الكلية تشبه حبة الفاصولياء ولها طبقتان: القشرة واللب","الحالب: أنبوب يصل بين الكلية والمثانة","المثانة: عضو عضلي يشبه الكيس أسفل البطن، مرن يتمدد بحسب كمية البول","الإحليل: أنبوب ينقل البول من المثانة إلى خارج الجسم"]},{"t":"p","x":"تتجمع الفضلات المستخلصة من الدم في حوض الكلية ثم تمر إلى الحالب. وتمرّ كمية الدم كلها عبر الكليتين لتنقيتها حوالي 30 مرة في اليوم."},{"t":"p","x":"يتكون البول من الماء بنسبة 95٪ والأملاح بنسبة 2٪، والباقي مادة حامضية تسمّى اليوريا تنتج من هضم البروتينات."},{"t":"word","w":"الإخراج","d":"عملية تخلّص الجسم من الفضلات الناتجة عن العمليات الحيوية من ماء زائد وأملاح عن طريق الكلية."},{"t":"p","x":"تتراوح نسبة الماء في جسم الإنسان بين 60 و70٪ من وزنه، ويدخل الماء في تركيب الأعضاء والدم."},{"t":"list","title":"صحة الجهاز البولي","items":["شرب الماء بكميات معتدلة يومياً","تجنّب الحركات العنيفة والصدمات على الجنبين والظهر","تجنّب الإكثار من الأغذية المالحة مثل المخللات، لأن الأملاح تكوّن الرمل والحصى في الكلية","من أمراضه الفشل الكلوي"]}],"q":[{"k":"mcq","q":"النسبة التي يشكّلها الماء في البول تبلغ:","o":["5٪","75٪","85٪","95٪"],"a":3},{"k":"mcq","q":"العنصر الغذائي الذي يسبّب الإكثار منه تكوّن الحصى في الكلية:","o":["الفيتامينات","الأملاح","الدهون","النشويات"],"a":1},{"k":"mcq","q":"تتم عملية تصفية الدم من الفضلات في:","o":["الكلية","الحالب","المثانة"],"a":0},{"k":"mcq","q":"يُطرح البول خارج الجسم عن طريق:","o":["المخرج","الإحليل","المثانة"],"a":1},{"k":"fill","q":"العضو الذي يربط الكلية بالمثانة هو ___","o":["الحالب","الإحليل","المريء"],"a":0},{"k":"order","q":"رتّب مسار البول","o":["الكلية","الحالب","المثانة","الإحليل"]},{"k":"num","q":"كم مرة تقريباً يمر الدم كله عبر الكليتين في اليوم؟","a":"30"},{"k":"tf","q":"الكلية عضو يشبه حبة الفاصولياء.","a":true},{"k":"tf","q":"تتكون الكلية من ثلاث طبقات.","a":false,"h":"تتكون الكلية من طبقتين: القشرة واللب."},{"k":"tf","q":"المثانة لها مرونة كبيرة تسمح لها بالتمدّد بحسب كمية البول.","a":true},{"k":"match","q":"صِل كل عضو بما يناسبه","p":[["الكليتان","تنقية الدم من الفضلات"],["الحالب","أنبوب بين الكلية والمثانة"],["المثانة","خزن البول"],["الإحليل","طرح البول خارج الجسم"]]}]},{"id":"u2-l6","title":"مراجعة الفصل الرابع: الجهازان الهضمي والبولي","pages":"81-83","e":"🩺","learn":[{"t":"h","x":"قراءة علمية: الديلزة (غسل الكلى)"},{"t":"p","x":"الديلزة عملية تسحب الفضلات والمواد السامة من جسم المصاب بالفشل الكلوي، فهي تعمل عمل الكلى في تنقية الدم من الفضلات والماء الزائد."},{"t":"p","x":"يخضع مرضى الفشل الكلوي للديلزة من حين لآخر في المستشفى تحت إشراف أطباء وممرضين، وقد تكون في المنزل في حالات نادرة."},{"t":"list","title":"أجزاء جهاز الديلزة","items":["مضخة: تضخ الدم من المريض إلى جهاز التنقية ثم تعيده","جهاز الإنفاذ: غشاء نصف نافذ يسمح بمرور مواد معينة","أنابيب لتوصيل الدم","مصيدة الفقاعات: تخلّص الدم من الفقاعات الهوائية","أجهزة تنبيه ومؤشرات الضغط والحرارة وصمامات الأمان"]}],"q":[{"k":"mcq","q":"تتراوح نسبة الماء في جسم الإنسان:","o":["20-30٪","60-70٪","90-95٪","15-25٪"],"a":1},{"k":"fill","q":"عضو كروي الشكل وظيفته خزن البول يسمّى ___","o":["المثانة","المعدة","الكبد"],"a":0},{"k":"fill","q":"عضوان وظيفتهما تنقية الدم من الفضلات هما ___","o":["الكليتان","الرئتان","الأذنان"],"a":0},{"k":"fill","q":"عضو عضلي يشبه الكيس له فتحة لدخول الطعام وأخرى لخروجه يسمّى ___","o":["المعدة","المثانة","المريء"],"a":0},{"k":"match","q":"صِل كل عملية بمعناها","p":[["الهضم","تحويل الغذاء إلى مواد بسيطة"],["الإخراج","التخلّص من الفضلات"],["الديلزة","غسل الكلى"]]},{"k":"mcq","q":"ما وظيفة مصيدة الفقاعات في جهاز الديلزة؟","o":["تخليص الدم من الفقاعات الهوائية","ضخ الدم","قياس الحرارة"],"a":0},{"k":"tf","q":"الديلزة تعمل عمل الكلى في تنقية الدم.","a":true},{"k":"tf","q":"يحدث امتصاص الغذاء المهضوم في المثانة.","a":false,"h":"يحدث الامتصاص في الأمعاء الدقيقة."},{"k":"sort","q":"صنّف الأعضاء","bins":["الجهاز الهضمي","الجهاز البولي"],"items":[["المريء",0],["البنكرياس",0],["الكبد",0],["الكليتان",1],["الحالب",1],["المثانة",1]]},{"k":"mcq","q":"ماذا يحدث للجسم لو توقفت الكليتان عن العمل؟","o":["تتراكم الفضلات في الجسم","يزداد الهضم","تقوى الرئتان"],"a":0}]}]},{"no":3,"title":"الوحدة الثالثة: المادة","lessons":[{"id":"u3-l1","title":"العناصر وأنواعها","pages":"86-91","e":"⚗️","learn":[{"t":"rule","x":"العنصر أبسط وحدة بنائية للمواد من حولنا، ولا يمكن تجزئته إلى مواد أخرى أبسط منه بالتغيرات الفيزيائية والكيميائية."},{"t":"p","x":"تتكون جميع المواد من عناصر، مثل الطابوق والحجر والحديد والزجاج. ونتعامل كل يوم مع عناصر مثل رقائق الألمنيوم لحفظ الأطعمة، والفضة لطلاء أدوات الزينة، والأوكسجين والنتروجين المكوّنين للهواء."},{"t":"p","x":"عدد العناصر المعروفة إلى يومنا هذا 118 عنصراً، يوجد منها 94 عنصراً في الطبيعة، والبقية حضّرها الإنسان."},{"t":"list","title":"حالات العناصر في الطبيعة","items":["صلبة: مثل الذهب","سائلة: مثل البروم والزئبق","غازية: مثل الأوكسجين"]},{"t":"word","w":"الفلزات","d":"عناصر لها بريق معدني، قابلة للطرق والسحب، توصل الحرارة والكهرباء، أغلبها صلبة مثل الحديد والنحاس والذهب والفضة والرصاص، أما الزئبق فسائل."},{"t":"word","w":"اللافلزات","d":"عناصر بلا بريق معدني، غير قابلة للطرق والسحب، لا توصل الحرارة والكهرباء، أغلبها غازية مثل الأوكسجين والنتروجين والكلور، والبروم سائل، والصلبة منها هشة مثل الكاربون والكبريت."},{"t":"word","w":"أشباه الفلزات","d":"عناصر لها صفات بين الفلزات واللافلزات، مثل السيليكون الذي يوصل الحرارة والكهرباء بنسبة أقل من الفلزات."}],"q":[{"k":"mcq","q":"أي عنصر يُعدّ من مجموعة الفلزات؟","o":["أوكسجين","كاربون","نحاس","هيدروجين"],"a":2},{"k":"mcq","q":"ما العنصر الهش الرديء التوصيل للحرارة والكهرباء؟","o":["حديد","كبريت","ألمنيوم","زئبق"],"a":1},{"k":"num","q":"كم عدد العناصر التي تم التعرف عليها إلى يومنا هذا؟","a":"118"},{"k":"num","q":"كم عنصراً يوجد في الطبيعة؟","a":"94"},{"k":"sort","q":"صنّف العناصر بحسب حالتها","bins":["صلبة","سائلة","غازية"],"items":[["الحديد",0],["النحاس",0],["الزئبق",1],["البروم",1],["الأوكسجين",2],["الهيدروجين",2]]},{"k":"sort","q":"صنّف العناصر","bins":["فلزات","لافلزات","أشباه فلزات"],"items":[["الذهب",0],["الفضة",0],["الكبريت",1],["الكلور",1],["السيليكون",2]]},{"k":"fill","q":"العناصر القابلة للطرق والسحب تُسمّى ___","o":["الفلزات","اللافلزات","أشباه الفلزات"],"a":0},{"k":"tf","q":"الزئبق فلز سائل.","a":true},{"k":"tf","q":"اللافلزات توصل الكهرباء جيداً.","a":false,"h":"اللافلزات ليس لها القدرة على توصيل الحرارة والكهرباء."},{"k":"match","q":"صِل كل عنصر بصفته","p":[["الزئبق","الفلز الوحيد السائل"],["الكرافيت","لافلز هش"],["السيليكون","شبه فلز"],["البروم","لافلز سائل"]]},{"k":"mcq","q":"لماذا يُستخدم النحاس في صناعة الأسلاك الكهربائية؟","o":["لأنه يوصل الكهرباء","لأنه هش","لأنه غاز"],"a":0}]},{"id":"u3-l2","title":"العناصر الشائعة وخصائصها","pages":"92-97","e":"💎","learn":[{"t":"rule","x":"العناصر الشائعة عناصر لها أهمية كبيرة في حياتنا، ومن أهمها الكاربون والأوكسجين والهيدروجين والحديد."},{"t":"word","w":"الخاصية الكيميائية","d":"قابلية المادة على التغير الكيميائي الذي ينتج عنه مواد جديدة. فالحديد يتغير بسهولة في الهواء فيصدأ، والكاربون لا يتغير."},{"t":"p","x":"الكاربون: لافلز يحتل المرتبة الخامسة عشرة في ترتيب العناصر في الطبيعة، ويوجد بصورتين: الماس والكرافيت. يحترق بسهولة ولا يساعد على الاحتراق ولا يذوب في الماء. يُستخدم في إنتاج الحديد الصلب وأقلام الرصاص."},{"t":"p","x":"الماس من أثمن العناصر وأصلبها، يُستعمل في الحلي وفي قطع الزجاج والمجوهرات."},{"t":"p","x":"الأوكسجين: غاز عديم اللون والطعم والرائحة، لا يحترق لكنه يساعد على الاحتراق، ويذوب في الماء بكميات قليلة. تعوّضه النباتات بالبناء الضوئي فتبقى نسبته ثابتة في الهواء."},{"t":"list","title":"استخدامات الأوكسجين","items":["علاج حالات الإغماء والاختناق والغرق في المستشفيات","أجهزة تنفس رجال الإطفاء","الغواصون وعمال المناجم ومتسلقو الجبال","السفن الفضائية"]},{"t":"p","x":"الهيدروجين: من أخف العناصر، غاز عديم اللون والطعم والرائحة، يحترق لكنه لا يساعد على الاحتراق ولا يذوب في الماء. أهم استخداماته وقوداً للصواريخ والمركبات الفضائية، وفي زيوت الطبخ والمواد المعقمة."},{"t":"p","x":"الحديد: من أرخص المعادن، صلب، يُستخدم في المباني والجسور والسيارات وهياكل السفن. يصدأ في الهواء فيسبب خسارة اقتصادية. يوجد في الكرفس والسبانخ والفلفل وفي الدم، ونقصه يسبب فقر الدم."}],"q":[{"k":"mcq","q":"أي عنصر مما يأتي يُعدّ من أرخص العناصر؟","o":["الأوكسجين","الهيدروجين","الكاربون","الحديد"],"a":3},{"k":"mcq","q":"عنصر يُستخدم في تشييد المباني والعمارات:","o":["الحديد","الكاربون","الهيدروجين"],"a":0},{"k":"mcq","q":"أي مما يأتي من أثمن العناصر وأصلبها؟","o":["الأوكسجين","الهيدروجين","الحديد","الماس"],"a":3},{"k":"mcq","q":"غاز يُستعمل لعلاج حالات الإغماء والاختناق والغرق:","o":["الكاربون","الأوكسجين","الحديد","الهيدروجين"],"a":1},{"k":"fill","q":"الماس والكرافيت صورتان لعنصر ___","o":["الكاربون","الحديد","الأوكسجين"],"a":0},{"k":"fill","q":"أفضل عنصر يُستعمل وقوداً للصواريخ ومركبات الفضاء هو ___","o":["الهيدروجين","الحديد","الكاربون"],"a":0},{"k":"tf","q":"الأوكسجين يحترق لكنه لا يساعد على الاحتراق.","a":false,"h":"الأوكسجين لا يحترق لكنه يساعد على الاحتراق."},{"k":"tf","q":"الهيدروجين يحترق لكنه لا يساعد على الاحتراق.","a":true},{"k":"tf","q":"الحديد يصدأ عند تعرّضه للهواء الجوي.","a":true},{"k":"match","q":"صِل كل عنصر باستخدامه","p":[["الكرافيت","أقلام الرصاص"],["الماس","قطع الزجاج"],["الحديد","الجسور والمباني"],["الهيدروجين","وقود الصواريخ"]]},{"k":"mcq","q":"ما العنصر الذي يؤدي نقصه إلى فقر الدم؟","o":["الحديد","الهيدروجين","الكبريت"],"a":0},{"k":"num","q":"ما مرتبة الكاربون في ترتيب العناصر في الطبيعة؟","a":"15"}]},{"id":"u3-l3","title":"مراجعة الفصل الخامس: العناصر","pages":"98-100","e":"👳","learn":[{"t":"h","x":"مهن مرتبطة مع العلوم: عالم الكيمياء جابر بن حيان"},{"t":"p","x":"جابر بن حيان بن عبد الله عالم مسلم عربي، برع في الكيمياء والفلك والهندسة وعلم المعادن والفلسفة والطب والصيدلة. يُعدّ أول من استخدم الكيمياء عملياً في التاريخ، وبنى معلوماته على التجارب، وقام بعمليات مثل التبخر والإذابة والانصهار."},{"t":"list","title":"من إنجازات جابر بن حيان","items":["أول من حضّر ماء الذهب (الماء الملكي) وزيت الزاج والزاج الأزرق","أول من أدخل طريقة فصل الذهب عن الفضة","أول من اكتشف الحوامض: الهيدروكلوريك والنتريك والكبريتيك","من كتبه: كتاب الزئبق، والحواس، والوصية"]},{"t":"list","title":"المنهج العلمي عند جابر بن حيان","items":["الملاحظة (المشاهدة)","الافتراض (الفرضيات)","التجريب (التجربة المختبرية)"]}],"q":[{"k":"fill","q":"مادة لا يمكن تجزئتها بالتغيرات الفيزيائية والكيميائية هي ___","o":["العنصر","المخلوط","المركب"],"a":0},{"k":"fill","q":"تُسمّى قابلية العنصر للاستجابة للتغير الكيميائي بـ___","o":["الخاصية الكيميائية","الصلابة","البريق"],"a":0},{"k":"fill","q":"العناصر التي لها خواص مشتركة بين الفلزات واللافلزات هي ___","o":["أشباه الفلزات","العناصر الشائعة","الفلزات"],"a":0},{"k":"fill","q":"تُعدّ عناصر الكاربون والأوكسجين والهيدروجين والحديد من ___","o":["العناصر الشائعة","أشباه الفلزات","المخاليط"],"a":0},{"k":"mcq","q":"عنصر يحترق لكنه لا يساعد على الاحتراق:","o":["الأوكسجين","النحاس","الهيدروجين","الحديد"],"a":2},{"k":"order","q":"رتّب خطوات المنهج العلمي عند جابر بن حيان","o":["الملاحظة","الافتراض","التجريب"]},{"k":"tf","q":"جابر بن حيان أول من اكتشف الحوامض مثل الهيدروكلوريك والنتريك والكبريتيك.","a":true},{"k":"tf","q":"جابر بن حيان برع في الكيمياء فقط.","a":false,"h":"برع أيضاً في الفلك والهندسة وعلم المعادن والطب والصيدلة."},{"k":"mcq","q":"لماذا لا تُستخدم اللافلزات في الأجهزة الكهربائية لنقل الكهرباء؟","o":["لأنها لا توصل الكهرباء","لأنها لامعة","لأنها قابلة للسحب"],"a":0},{"k":"mcq","q":"ما الذي أدخله جابر بن حيان ولا يزال شائعاً إلى يومنا؟","o":["طريقة فصل الذهب عن الفضة","صناعة السيارات","المجهر الإلكتروني"],"a":0}]},{"id":"u3-l4","title":"المركبات الكيميائية وأنواعها","pages":"102-107","e":"🧂","learn":[{"t":"rule","x":"المركب هو المادة الناتجة من اتحاد عنصرين أو أكثر بنسب ثابتة، فتتكون مادة جديدة تختلف خصائصها عن خصائص العناصر المكونة لها، ويصعب فصل مكوناتها."},{"t":"p","x":"الماء وملح الطعام والسكر والأدوية والنفط مركبات. وتنتج المركبات من التغيرات الكيميائية في الطبيعة أو المختبر أو المطبخ."},{"t":"list","title":"أمثلة على المركبات","items":["صدأ الحديد: من الحديد والأوكسجين","ملح الطعام: من الصوديوم والكلور، وكلاهما سام، لكن الملح مفيد للإنسان","الماء: من الأوكسجين والهيدروجين","ثنائي أوكسيد الكاربون: من الأوكسجين والكاربون، تستعمله النباتات ونطرحه في الزفير"]},{"t":"p","x":"عند تسخين مزيج برادة الحديد والكبريت تتكون مادة جديدة تختلف خواصها عن المواد الأصلية. ورغم أن عدد العناصر في الطبيعة 94 عنصراً، فإن المركبات الناتجة منها كثيرة جداً."},{"t":"list","title":"أنواع المركبات بحسب خواصها","items":["الحوامض: طعمها لاذع مثل الخل وحامض الليمون، وبعضها حارق للجلد","القواعد: طعمها مر وملمسها صابوني مثل الصابون، وبعضها ضار جداً فلا نلمسها ولا نتذوقها","الأملاح: مركبات صلبة طعمها مالح مثل كلوريد الصوديوم (ملح الطعام)"]}],"q":[{"k":"mcq","q":"أي المواد التالية يمثّل مركباً؟","o":["الأوكسجين","الماء","الهيدروجين","الحديد"],"a":1},{"k":"mcq","q":"مركب يوجد في الحالة الصلبة:","o":["الخل","الماء","ملح الطعام"],"a":2},{"k":"mcq","q":"ماذا ينتج من اتحاد غاز الكلور مع عنصر الصوديوم؟","o":["ملح الطعام","الماء","صدأ الحديد"],"a":0},{"k":"match","q":"صِل كل مركب بالعناصر المكونة له","p":[["الماء","الهيدروجين والأوكسجين"],["ملح الطعام","الصوديوم والكلور"],["صدأ الحديد","الحديد والأوكسجين"],["ثنائي أوكسيد الكاربون","الكاربون والأوكسجين"]]},{"k":"sort","q":"صنّف المركبات","bins":["حوامض","قواعد","أملاح"],"items":[["الخل",0],["حامض الليمون",0],["الصابون",1],["ملح الطعام",2]]},{"k":"fill","q":"المادة ذات الطعم المر والملمس الصابوني تسمّى ___","o":["القاعدة","الحامض","الملح"],"a":0},{"k":"tf","q":"يحافظ كل عنصر على خواصه الأصلية عند تكوين المركب.","a":false,"h":"يفقد كل عنصر خواصه الأصلية وتتكون مادة جديدة."},{"k":"tf","q":"تكوّن صدأ الحديد مثال على التغير الكيميائي.","a":true},{"k":"tf","q":"الصوديوم والكلور مادتان سامتان، أما ملح الطعام الناتج منهما فمفيد للإنسان.","a":true},{"k":"sort","q":"صنّف المواد","bins":["عنصر","مركب"],"items":[["الأوكسجين",0],["الحديد",0],["الماء",1],["ملح الطعام",1],["السكر",1]]},{"k":"mcq","q":"إذا تذوقت طعاماً مر المذاق فنوعه غالباً:","o":["قاعدة","حامض","ملح"],"a":0}]},{"id":"u3-l5","title":"المخاليط وأنواعها","pages":"108-114","e":"🥤","learn":[{"t":"rule","x":"المخلوط مزيج يتكون من خلط مادتين أو أكثر بأي نسبة دون أن تنتج مادة جديدة، وتحتفظ مكوناته بخواصها، ويمكن فصلها بطرائق فيزيائية بسيطة."},{"t":"word","w":"المخلوط غير المتجانس","d":"مخلوط يمكن تمييز مكوناته بوضوح، مثل برادة الحديد مع الرمل، والزيتون مع الخل."},{"t":"word","w":"المخلوط المتجانس (المحلول)","d":"مخلوط لا يمكن تمييز مكوناته بسهولة لأنها تذوب مع بعضها، مثل السكر والماء، والملح والماء، وعصير الليمون."},{"t":"list","title":"أنواع المخاليط المتجانسة","items":["صلب مع سائل: السكر في الشاي","سائل مع سائل: الخل والماء","سائل مع غاز: الغيوم والمشروبات الغازية","صلب مع غاز: الغبار في الجو","غاز مع غاز: الهواء الجوي (نتروجين وأوكسجين وثنائي أوكسيد الكاربون)","صلب مع صلب: السبائك"]},{"t":"word","w":"السبائك","d":"مخلوط متجانس من فلزات، مثل سبيكة الفولاذ من الحديد والكاربون، قوية ومقاومة للصدأ، وتُصنع منها العملات المعدنية."},{"t":"rule","x":"الفرق: المركب من اتحاد عناصر بنسب ثابتة وتفقد مكوناته خواصها وتُفصل بطرائق كيميائية، والمخلوط بأي نسبة وتحتفظ مكوناته بخواصها وتُفصل بطرائق فيزيائية."},{"t":"list","title":"طرائق فصل المخاليط","items":["فيزيائية بسيطة: الفصل باليد، المغناطيس، الطفو، الترشيح، الغربال","فيزيائية غير بسيطة: التبخر والغليان"]},{"t":"list","title":"فوائد المخاليط","items":["المياه المعدنية: فيها أملاح معدنية مفيدة","العصائر الطبيعية: فيها ألياف وفيتامينات","الشامبو والصابون: للغسيل والاستحمام والتعقيم"]}],"q":[{"k":"mcq","q":"الهواء الجوي خليط من:","o":["الأوكسجين والهيدروجين فقط","الأوكسجين والنتروجين فقط","عدة غازات"],"a":2},{"k":"mcq","q":"يُفصل الملح عن الماء بطريقة:","o":["التبخر","الغربال","اليد","الترشيح"],"a":0},{"k":"sort","q":"صنّف المخاليط","bins":["متجانس","غير متجانس"],"items":[["السكر والماء",0],["عصير الليمون",0],["الهواء الجوي",0],["برادة الحديد مع الرمل",1],["الزيتون مع الخل",1],["مسحوق الطباشير في الماء",1]]},{"k":"match","q":"صِل كل مخلوط بنوعه","p":[["الغيوم","سائل مع غاز"],["الغبار في الجو","صلب مع غاز"],["الخل والماء","سائل مع سائل"],["السبائك","صلب مع صلب"]]},{"k":"fill","q":"المخلوط المتجانس المتكوّن من ذوبان مكوناته يُسمّى ___","o":["المحلول","السبيكة","المركب"],"a":0},{"k":"fill","q":"النقود المعدنية مخلوط صلب مع صلب وتسمّى ___","o":["السبائك","المحاليل","الأملاح"],"a":0},{"k":"mcq","q":"ما الطريقة المناسبة لفصل برادة الحديد عن الرمل؟","o":["المغناطيس","التبخر","الغليان"],"a":0},{"k":"tf","q":"تحتفظ مكونات المخلوط بخواصها الأصلية.","a":true},{"k":"tf","q":"تُفصل مكونات المركب بطرائق فيزيائية بسيطة.","a":false,"h":"تُفصل مكونات المركب بطرائق كيميائية."},{"k":"tf","q":"سبيكة الفولاذ يُصنع معظمها من الحديد والكاربون.","a":true},{"k":"sort","q":"صنّف طرائق الفصل","bins":["فيزيائية بسيطة","فيزيائية غير بسيطة"],"items":[["الترشيح",0],["الغربال",0],["المغناطيس",0],["التبخر",1],["الغليان",1]]}]},{"id":"u3-l6","title":"مراجعة الفصل السادس: المركبات والمخاليط","pages":"115-117","e":"🌊","learn":[{"t":"h","x":"قراءة علمية: صناعة الأملاح في بلدي"},{"t":"p","x":"تتكون الأملاح بتفاعل الحوامض والقواعد. نحصل عليها من الرواسب، ومن المحاليل الملحية كمياه البحار والبحيرات والمياه الجوفية والينابيع. وأهم المصادر مياه البحار، وخاصة شط العرب في جنوب العراق."},{"t":"p","x":"تُنشأ أحواض تُغذّى بالمياه المالحة، ويُركّز المحلول ويترسّب الملح بعملية التبخير، ثم يُصرف الماء."},{"t":"list","title":"استخدامات ملح الطعام","items":["الصناعات الكيميائية مثل البلاستك والصابون والزجاج","حفظ اللحوم والأسماك","صناعة الورق والسيراميك","حفر آبار النفط ودباغة الجلود"]}],"q":[{"k":"match","q":"صِل كل كلمة بمثالها","p":[["حامض","الخل"],["قاعدة","الصابون"],["ملح","ملح الطعام"],["مخلوط متجانس","مشروب غازي"],["مخلوط غير متجانس","المكسرات"]]},{"k":"fill","q":"مركب صلب ذو طعم مالح يُسمّى ___","o":["الملح","الحامض","القاعدة"],"a":0},{"k":"fill","q":"خليط من عنصرين أو أكثر أحدهما معدني يُسمّى ___","o":["السبيكة","المحلول","الحامض"],"a":0},{"k":"fill","q":"نستخدم عملية ___ لفصل الملح عن الماء.","o":["التبخر","المغناطيس","الغربال"],"a":0},{"k":"mcq","q":"ماذا يتكون عند تسخين مزيج من برادة الحديد والكبريت؟","o":["مركب","مخلوط","عنصر"],"a":0},{"k":"mcq","q":"كيف يترسّب الملح في أحواض الملح؟","o":["بعملية التبخير","بالمغناطيس","بالتجميد"],"a":0},{"k":"tf","q":"المدالية الرياضية مثال على السبائك.","a":true},{"k":"tf","q":"الماء مخلوط من الهيدروجين والأوكسجين يمكن فصلهما بالغربال.","a":false,"h":"الماء مركب ناتج من اتحاد الهيدروجين والأوكسجين."},{"k":"sort","q":"صنّف","bins":["مركب","مخلوط"],"items":[["الماء",0],["ملح الطعام",0],["صدأ الحديد",0],["عصير البرتقال",1],["الهواء الجوي",1],["المكسرات",1]]},{"k":"mcq","q":"من أهم مصادر الملح في العراق:","o":["شط العرب في جنوب العراق","جبال الشمال","الصحراء الغربية"],"a":0}]}]},{"no":4,"title":"الوحدة الرابعة: القوة والطاقة","lessons":[{"id":"u4-l1","title":"قوة الاحتكاك","pages":"118-125","e":"⚽","learn":[{"t":"p","x":"عندما تتدحرج كرة القدم على أرضية الملعب تتباطأ تدريجيًا إلى أن تتوقف. القوة التي أبطأتها وأوقفتها تسمى قوة الاحتكاك."},{"t":"rule","x":"الاحتكاك قوة تبطئ حركة جسم ما على سطح آخر يلامسه، أو توقفه، وتكون باتجاه معاكس لاتجاه حركته، ويختلف من سطح إلى آخر."},{"t":"word","w":"قوة الاحتكاك","d":"قوة تعمل على إبطاء حركة الجسم أو إيقافه، وتؤثر باتجاه معاكس لاتجاه حركته."},{"t":"list","title":"السطح الأملس والسطح الخشن","items":["على السطح الأملس: سرعة الجسم أكبر والمسافة التي يقطعها أطول، لقلة قوة الاحتكاك.","على السطح الخشن: سرعة الجسم أقل والمسافة التي يقطعها أقصر، لزيادة قوة الاحتكاك.","حقيقة علمية: لا يوجد سطح أملس تمامًا."]},{"t":"rule","x":"تعتمد قوة الاحتكاك على عاملين: طبيعة السطحين المتلامسين، ووزن الجسم المتحرك."},{"t":"eg","x":"الممحاة تتآكل بسرعة على سطح منضدة خشبية أكثر من غلاف الكتاب الأملس. وتحريك عربة فارغة أسهل من تحريكها محملة بالمواد، لأن زيادة الوزن تزيد قوة الاحتكاك."},{"t":"list","title":"أهمية الاحتكاك في حياتنا","items":["يمكّن المركبات من الحركة دون انزلاق.","يسهّل المشي ويحفظ توازن الإنسان في أثناء السير.","يساعدنا على الإمساك بالأشياء من دون انزلاقها."]},{"t":"p","x":"ينصح سائقو المركبات بتقليل السرعة في الأيام الممطرة. وتحتوي أغطية القناني على نتوءات وأخاديد لتسهيل مسكها، وتحتاج السيارة إلى المكابح لإيقافها."}],"q":[{"k":"mcq","q":"القوة التي تنشأ عند حركة جسم على سطح جسم آخر وتؤثر في اتجاه معاكس لاتجاه الحركة هي قوة:","o":["المغناطيس","الاحتكاك","الجاذبية الأرضية","الشد"],"a":1},{"k":"mcq","q":"تعتمد قوة الاحتكاك على:","o":["طبيعة السطحين المتلامسين ووزن الجسم المتحرك","درجة حرارة الجسمين وطبيعة السطحين","وزن الجسم وطول السطح","درجة حرارة الجسمين ومساحة السطح"],"a":0},{"k":"tf","q":"تكون قوة الاحتكاك باتجاه حركة الجسم نفسه.","a":false,"h":"تكون باتجاه معاكس لاتجاه الحركة."},{"k":"tf","q":"لا يوجد سطح أملس تمامًا.","a":true},{"k":"fill","q":"يسمى السطح الذي يتحرك عليه الجسم بسرعة كبيرة ويقطع مسافة أطول السطح ___.","o":["الأملس","الخشن"],"a":0},{"k":"fill","q":"تكون قوة الاحتكاك على السطح ___ أكبر من قوة الاحتكاك على السطح الأملس.","o":["الخشن","الزجاجي","المبلل"],"a":0},{"k":"mcq","q":"تزداد قوة الاحتكاك بزيادة:","o":["وزن الجسم","طول الجسم","المسافة"],"a":0},{"k":"tf","q":"تحريك عربة محملة بالمواد أسهل من تحريكها وهي فارغة.","a":false,"h":"زيادة الوزن تزيد قوة الاحتكاك."},{"k":"sort","q":"صنّف: أين تكون الحركة أسهل وأين تكون أصعب؟","bins":["سطح أملس (احتكاك أقل)","سطح خشن (احتكاك أكبر)"],"items":[["لوح الزجاج",0],["لوح الخشب",1],["غلاف الكتاب",0],["طريق غير معبد",1],["قطعة النايلون",0],["قطعة القماش",1]]},{"k":"match","q":"صِل كل موقف بما يفسّره:","p":[["تتباطأ الكرة على العشب","قوة الاحتكاك"],["لا ننزلق عند المشي","الاحتكاك يحفظ التوازن"],["نتوءات أغطية القناني","تسهيل الإمساك"],["مكابح السيارة","إيقاف السيارة"]]},{"k":"mcq","q":"لماذا يقلل السائقون السرعة في الأيام الممطرة؟","o":["لأن الماء يقلل الاحتكاك فتنزلق السيارة","لأن المطر يزيد وزن السيارة","لأن الطريق يصبح أخشن"],"a":0},{"k":"tf","q":"يتولد بين أسطح الأجسام المتحركة فوق بعضها حرارة نتيجة قوة الاحتكاك.","a":true}]},{"id":"u4-l2","title":"أنواع الاحتكاك","pages":"126-131","e":"🛢️","learn":[{"t":"rule","x":"الاحتكاك أنواع مختلفة، منها: الاحتكاك السكوني، والاحتكاك الانزلاقي، والاحتكاك التدحرجي. وللهواء والماء قوة احتكاك تسمى المقاومة للأجسام التي تتحرك فيها."},{"t":"word","w":"الاحتكاك السكوني","d":"احتكاك ينشأ عندما لا توجد حركة بين السطحين المتلامسين، مثل دفع برميل لا أتمكن من تحريكه، أو جلوسي على كرسي."},{"t":"word","w":"الاحتكاك الانزلاقي","d":"احتكاك ينشأ عندما توجد حركة بين السطحين المتلامسين، مثل دفع البرميل على الأرض وتحريكه، ويكون عادة أقل من الاحتكاك السكوني."},{"t":"word","w":"الاحتكاك التدحرجي","d":"احتكاك ينشأ من تدحرج جسم فوق سطح معين، مثل دحرجة البرميل، ويكون أقل من الاحتكاك الانزلاقي."},{"t":"word","w":"مقاومة الهواء","d":"نوع من قوى الاحتكاك ينشأ عند حركة جسم في الهواء، مثل السيارة والقطار."},{"t":"word","w":"مقاومة الماء","d":"نوع من قوى الاحتكاك ينشأ عند حركة جسم في الماء، مثل السفينة والسمكة."},{"t":"p","x":"صُممت السيارات الحديثة والصواريخ والطائرات والقطارات بشكل انسيابي لتقليل مساحة السطح المعرض للهواء، فتقل قوة الاحتكاك بالهواء."},{"t":"list","title":"أضرار الاحتكاك وطرائق تقليله","items":["الاحتكاك بين أجزاء الآلات المتحركة يرفع حرارتها ويتلفها.","نضع الزيوت والشحوم بين الأجزاء المتحركة فتنزلق بسهولة، لذا تحتاج الآلات إلى تزييت مستمر مثل آلة الخياطة.","نستخدم الكرات المعدنية الصغيرة بين الأجزاء المتحركة.","نستخدم العجلات والأنابيب الدوارة، كما في نقل الحقائب في المطارات."]}],"q":[{"k":"match","q":"صِل كل نوع من الاحتكاك بمثاله:","p":[["الاحتكاك السكوني","صعوبة تحريك برميل ثقيل"],["الاحتكاك الانزلاقي","دفع كتاب على طاولة"],["الاحتكاك التدحرجي","عجلة الدراجة على الطريق"],["مقاومة الهواء","الطائر يفرد جناحيه"],["مقاومة الماء","حركة السمكة في الماء"]]},{"k":"mcq","q":"أي أنواع الاحتكاك هو الأكبر؟","o":["الاحتكاك الانزلاقي","الاحتكاك السكوني","الاحتكاك التدحرجي"],"a":1},{"k":"order","q":"رتّب أنواع الاحتكاك من الأكبر إلى الأصغر:","o":["الاحتكاك السكوني","الاحتكاك الانزلاقي","الاحتكاك التدحرجي"]},{"k":"mcq","q":"لتقليل قوة الاحتكاك تأخذ الأجسام المتحركة في الهواء شكلًا:","o":["أسطوانيًا","انسيابيًا","مكعبًا","مسطحًا"],"a":1},{"k":"mcq","q":"ماذا نستخدم لتقليل الاحتكاك بين الأجزاء المتحركة داخل الآلات الميكانيكية؟","o":["كرات معدنية صغيرة","مسحوق الطباشير","الماء"],"a":0},{"k":"mcq","q":"أي العبارات الآتية غير صحيحة؟","o":["الاحتكاك يبطئ حركة الأشياء","الاحتكاك يولد حرارة","الاحتكاك يمكنه إيقاف الأجسام المتحركة","الاحتكاك مفيد دائمًا"],"a":3},{"k":"mcq","q":"عند جلوسي داخل سيارة متحركة يحدث بيني وبين السيارة احتكاك من نوع:","o":["احتكاك انزلاقي","احتكاك تدحرجي","احتكاك سكوني","مقاومة الهواء"],"a":2},{"k":"mcq","q":"تعتمد قوة الاحتكاك للأجسام المتحركة في الهواء والماء على:","o":["درجة الحرارة","نوع المادة","المساحة السطحية للجسم","قوة الجاذبية"],"a":2},{"k":"fill","q":"القوة التي تنشأ عند حركة جسم في الماء تسمى مقاومة ___.","o":["الماء","الهواء","الأرض"],"a":0},{"k":"tf","q":"الاحتكاك يحدث بين المواد الصلبة فقط.","a":false,"h":"تنشأ قوى احتكاك على الأجسام المتحركة في الهواء والماء أيضًا."},{"k":"tf","q":"تحتاج الآلات إلى تزييت مستمر للمحافظة على أجزائها المتحركة من التلف.","a":true},{"k":"tf","q":"حركة الكرسي ذي العجلات أصعب من حركة كرسي مماثل من دون عجلات.","a":false,"h":"العجلات تجعل الاحتكاك تدحرجيًا وهو أقل."},{"k":"sort","q":"صنّف كل طريقة:","bins":["تقلل الاحتكاك","تزيد الاحتكاك"],"items":[["الزيوت والشحوم",0],["الكرات المعدنية الصغيرة",0],["العجلات",0],["زيادة وزن الجسم",1],["السطح الخشن",1],["الشكل الانسيابي",0]]}]},{"id":"u4-l3","title":"مراجعة الفصل السابع: الاحتكاك","pages":"132-134","e":"🧴","learn":[{"t":"h","x":"أعمل كالعلماء: كيف أقلل الاحتكاك بين سطحين متلامسين؟"},{"t":"p","x":"أضع على صينية بلاستيكية ممحاة ومبراة وكأسًا بلاستيكيًا وأرفع أحد جوانبها، فلا تنزلق بعض الأشياء بسهولة بسبب الاحتكاك."},{"t":"eg","x":"أمسح سطح الصينية بزيت الطعام ثم أرفع أحد جوانبها ببطء، فتنزلق الأشياء بسهولة أكبر، لأن الزيت يقلل الاحتكاك."},{"t":"list","title":"ملخص الفصل","items":["قوة الاحتكاك تقلل سرعة حركة الأجسام.","تعتمد قوة الاحتكاك على طبيعة السطحين المتلامسين ووزن الجسم.","أنواع الاحتكاك: السكوني والانزلاقي والتدحرجي، ومقاومة الهواء ومقاومة الماء.","نقلل الاحتكاك بالزيوت والشحوم والكرات المعدنية والعجلات والشكل الانسيابي."]}],"q":[{"k":"fill","q":"تعمل ___ على إبطاء سرعة الدراجة أو إيقافها.","o":["قوة الاحتكاك","مقاومة الماء","الكهربائية الساكنة"],"a":0},{"k":"fill","q":"كلما زادت مساحة السطح للجسم المتحرك في الهواء ازداد مقدار ___ له.","o":["مقاومة الهواء","الاحتكاك السكوني","وزن الجسم"],"a":0},{"k":"fill","q":"يسمى الاحتكاك الذي ينشأ عندما لا توجد حركة بين السطحين المتلامسين الاحتكاك ___.","o":["السكوني","التدحرجي","الانزلاقي"],"a":0},{"k":"fill","q":"تحريك جسم على سطح أملس أسهل من تحريكه على سطح ___.","o":["خشن","زجاجي","مزيت"],"a":0},{"k":"fill","q":"تصنع القوارب بشكل انسيابي لتقليل مقاومة ___.","o":["الماء","الهواء"],"a":0},{"k":"mcq","q":"تزداد قوة الاحتكاك عند:","o":["زيادة الوزن","نقصان الوزن","مسح السطح بالزيت"],"a":0},{"k":"tf","q":"قوة الاحتكاك الانزلاقي أقل من قوة الاحتكاك السكوني.","a":true},{"k":"tf","q":"يرش الرمل على سكة الحديد المزيتة لتقليل الاحتكاك.","a":false,"h":"يرش الرمل لزيادة الاحتكاك حتى لا تنزلق العجلات."},{"k":"mcq","q":"لماذا يفضل استخدام المضاجع الكروية (البولبرين) عند تحريك الأجسام الثقيلة؟","o":["لأنها تجعل الاحتكاك تدحرجيًا وهو أقل","لأنها تزيد وزن الجسم","لأنها تجعل السطح خشنًا"],"a":0},{"k":"order","q":"رتّب خطوات تجربة تقليل الاحتكاك على الصينية:","o":["أضع الممحاة والمبراة والكأس على الصينية","أرفع أحد جوانب الصينية وألاحظ","أمسح سطح الصينية بزيت الطعام","أرفع أحد جوانبها ببطء وألاحظ"]},{"k":"mcq","q":"في أي نوع من الاحتكاك تكون قوة الاحتكاك أقل ما يمكن؟","o":["الاحتكاك التدحرجي","الاحتكاك السكوني","الاحتكاك الانزلاقي"],"a":0},{"k":"tf","q":"يضم متسابقو الغطس أيديهم حول الرأس عند القفز إلى الماء لتقليل مقاومة الماء.","a":true}]},{"id":"u4-l4","title":"الكهربائية الساكنة","pages":"135-141","e":"🎈","learn":[{"t":"p","x":"يمكن للمواد أن تتجاذب أو تتنافر من دون أن تتلامس. عندما ندلك مسطرة بلاستيكية بقطعة صوف ثم نقربها من قصاصات ورق صغيرة تنجذب القصاصات إليها."},{"t":"rule","x":"التكهرب ظاهرة تحدث نتيجة فقدان أو اكتساب الشحنات الكهربائية على سطوح الأجسام. والشحنات الكهربائية نوعان: موجبة (+) وسالبة (-)."},{"t":"word","w":"الشحنات الكهربائية","d":"جسيمات صغيرة جدًا لا يمكن رؤيتها، تتولد على سطوح الأجسام عند احتكاك بعضها ببعض، وهي نوعان: سالبة وموجبة."},{"t":"word","w":"الكهربائية الساكنة","d":"ظاهرة تجمع الشحنات الكهربائية على سطوح الأجسام نتيجة فقدان أو اكتساب هذه الشحنات، مثل المسطرة التي تظهر عليها شحنة سالبة بعد دلكها بالصوف."},{"t":"list","title":"تأثير الشحنات بعضها في بعض","items":["الشحنات المتشابهة تتنافر.","الشحنات المختلفة تتجاذب.","الجسم المتعادل كهربائيًا: عدد الشحنات الموجبة عليه يساوي عدد الشحنات السالبة.","البالونان المدلوكان بالصوف والمعلقان من النقطة نفسها يتنافران."]},{"t":"word","w":"التفريغ الكهربائي","d":"فقدان الجسم المشحون لشحنته الكهربائية، مثل الصعقة الخفيفة عند لمس مقبض باب معدني بعد المشي على سجادة صوف."},{"t":"p","x":"البرق: إذا اقتربت سحابتان، طرف إحداهما مشحون بشحنات سالبة والأخرى بشحنات موجبة، انتقلت الشحنات السالبة عبر الهواء مولدة حرارة هائلة وضوءًا شديدًا وصوتًا قويًا."},{"t":"word","w":"الصاعقة","d":"تفريغ كهربائي للشحنات السالبة من سحابة قريبة من سطح الأرض إلى سطح الأرض، مصحوب بشرارة قوية جدًا. نحمي البنايات منها بساق معدنية في أعلاها تسمى مانعة الصواعق."}],"q":[{"k":"match","q":"صِل كل مفردة بما يناسبها:","p":[["الشحنات الكهربائية","جسيمات صغيرة جدًا سالبة وموجبة"],["الكهربائية الساكنة","تجمع الشحنات على سطح جسم"],["التفريغ الكهربائي","فقدان الجسم المشحون لشحنته"],["مانعة الصواعق","ساق معدنية أعلى البناية"]]},{"k":"mcq","q":"الأجسام المتعادلة كهربائيًا يكون فيها:","o":["عدد الشحنات الموجبة مساويًا لعدد الشحنات السالبة","عدد الشحنات الموجبة أكثر","عدد الشحنات السالبة أكثر"],"a":0},{"k":"mcq","q":"يتجاذب جسمان متجاوران عندما يكونان:","o":["مشحونين بشحنتين موجبتين","مشحونين بشحنتين سالبتين","أحدهما موجب الشحنة والآخر سالب الشحنة"],"a":2},{"k":"mcq","q":"يحدث التفريغ الكهربائي عندما:","o":["أسير على السجادة فقط","ألمس جسمًا معدنيًا فقط","أسير على السجادة وبعدها ألمس جسمًا معدنيًا","تتساقط الأمطار"],"a":2},{"k":"mcq","q":"يلتصق البالون بالحائط بعد شحنه بالدلك بسبب:","o":["أن الشحنات على الحائط والبالون متشابهة","أن الشحنات على الحائط والبالون مختلفة","أن الحائط أثقل من البالون"],"a":1},{"k":"tf","q":"الشحنات الكهربائية المتشابهة تتجاذب.","a":false,"h":"المتشابهة تتنافر والمختلفة تتجاذب."},{"k":"tf","q":"تظهر على المسطرة البلاستيكية شحنة سالبة بعد دلكها بالصوف.","a":true},{"k":"fill","q":"يرمز للشحنة السالبة بالإشارة ___.","o":["-","+"],"a":0},{"k":"fill","q":"تسمى الساق المعدنية التي توضع أعلى البناية لتفريغ شحنات السحابة ___.","o":["مانعة الصواعق","البوصلة","المفتاح الكهربائي"],"a":0},{"k":"sort","q":"صنّف كل حالة:","bins":["تجاذب","تنافر"],"items":[["شحنة موجبة وشحنة سالبة",0],["شحنتان سالبتان",1],["شحنتان موجبتان",1],["بالون مدلوك والحائط",0],["بالونان مدلوكان بالصوف",1]]},{"k":"tf","q":"الصاعقة تفريغ كهربائي للشحنات السالبة من السحابة إلى سطح الأرض.","a":true},{"k":"order","q":"رتّب خطوات نشاط قصاصات الورق:","o":["أضع قصاصات ورق صغيرة في قعر علبة بلاستيكية وأغلقها","أدلك الغطاء بقطعة صوف مدة دقيقة","ألاحظ التصاق القصاصات بالغطاء","أجعل مشبك الورق المعدني يلامس الغطاء"]}]},{"id":"u4-l5","title":"الكهربائية المتحركة","pages":"142-147","e":"💡","learn":[{"t":"p","x":"نستعمل كثيرًا من الأجهزة الكهربائية مثل التلفاز والمروحة والمكواة ومصابيح الإضاءة والثلاجة، وكلها تحتاج إلى الطاقة الكهربائية لكي تعمل."},{"t":"p","x":"تتولد الطاقة الكهربائية في محطات توليد الطاقة، وتصل إلى منازلنا ومدارسنا ومصانعنا بوساطة أسلاك التوصيل، وتسمى الكهربائية المتحركة، وهي ناتجة من حركة الشحنات الكهربائية عبر أسلاك موصلة."},{"t":"word","w":"التيار الكهربائي","d":"شحنات كهربائية تنتقل من نقطة إلى أخرى خلال أسلاك موصلة، ويشغّل الأجهزة الكهربائية."},{"t":"word","w":"الدارة الكهربائية","d":"مسار مغلق يسمح بمرور التيار الكهربائي عبره."},{"t":"list","title":"أجزاء الدارة الكهربائية البسيطة","items":["البطارية: مصدر للطاقة الكهربائية يزود الدارة بالطاقة.","المصباح الكهربائي.","أسلاك التوصيل: توصل أجزاء الدارة.","المفتاح الكهربائي: أداة نتحكم بها في غلق الدارة وفتحها."]},{"t":"rule","x":"عندما أغلق المفتاح يضيء المصباح، فالدارة مغلقة ويمر فيها التيار. وعندما أفتح المفتاح لا يضيء المصباح، فالدارة مفتوحة ولا يمر فيها التيار."},{"t":"p","x":"إنتاج الطاقة الكهربائية يكلفنا مبالغ كثيرة، لذا يجب علينا ترشيد استهلاكها."}],"q":[{"k":"mcq","q":"الجزء الذي يتحكم في غلق الدارة الكهربائية وفتحها هو:","o":["المفتاح الكهربائي","أسلاك التوصيل","البطارية","المصباح الكهربائي"],"a":0},{"k":"mcq","q":"إضاءة المصباح الكهربائي في الدارة تعني أن:","o":["الدارة مفتوحة","الدارة مغلقة","الدارة لا يسري فيها تيار"],"a":1},{"k":"mcq","q":"تعمل البطارية في الدارة الكهربائية على:","o":["توصيل القطع الكهربائية","التحكم في فتح الدارة وغلقها","تجهيز الدارة بالطاقة"],"a":2},{"k":"mcq","q":"انطفاء المصباح في دارة كهربائية مغلقة يكون بسبب:","o":["وجود قطع في السلك","أن السلك من النحاس","أن المفتاح مغلق"],"a":0},{"k":"fill","q":"انتقال الشحنات الكهربائية من نقطة إلى أخرى خلال سلك موصل يسمى ___.","o":["التيار الكهربائي","التفريغ الكهربائي","المجال المغناطيسي"],"a":0},{"k":"fill","q":"المسار المغلق الذي يسمح بمرور التيار الكهربائي يسمى ___.","o":["الدارة الكهربائية","المفتاح الكهربائي","البطارية"],"a":0},{"k":"match","q":"صِل كل جزء من الدارة بعمله:","p":[["البطارية","مصدر الطاقة الكهربائية"],["أسلاك التوصيل","توصل أجزاء الدارة"],["المفتاح الكهربائي","يفتح الدارة ويغلقها"],["المصباح","يضيء عند مرور التيار"]]},{"k":"tf","q":"تتولد الطاقة الكهربائية في محطات توليد الطاقة.","a":true},{"k":"tf","q":"في الدارة المفتوحة يمر التيار الكهربائي ويضيء المصباح.","a":false,"h":"في الدارة المفتوحة لا يمر التيار ولا يضيء المصباح."},{"k":"mcq","q":"تزداد إضاءة المصباح في دارة مغلقة عندما:","o":["يزداد التيار الكهربائي","يقل التيار الكهربائي","يزداد طول السلك"],"a":0},{"k":"sort","q":"صنّف حسب حالة الدارة:","bins":["دارة مغلقة","دارة مفتوحة"],"items":[["المصباح يضيء",0],["المصباح لا يضيء",1],["التيار يمر",0],["التيار لا يمر",1]]},{"k":"tf","q":"سميت الكهربائية المتحركة بهذا الاسم لأنها ناتجة من حركة الشحنات الكهربائية عبر الأسلاك.","a":true}]},{"id":"u4-l6","title":"المغناطيسية","pages":"148-153","e":"🧲","learn":[{"t":"p","x":"يوجد المغناطيس في الطبيعة على شكل حجر يسمى المغناطيس الطبيعي، وصنع الإنسان مغانط بأشكال مختلفة: المستقيم وحدوة الفرس والحلقة والقرص."},{"t":"word","w":"المواد المغناطيسية","d":"المواد التي يجذبها المغناطيس، مثل الحديد والكوبلت والنيكل."},{"t":"word","w":"المواد غير المغناطيسية","d":"المواد التي لا يجذبها المغناطيس، مثل الخشب والبلاستك والزجاج والمطاط والنحاس."},{"t":"p","x":"يجذب المغناطيس المواد المغناطيسية من خلال المواد غير المغناطيسية مثل الماء والزجاج والورق المقوى."},{"t":"rule","x":"لكل مغناطيس قطبان: شمالي (N) وجنوبي (S) تتركز فيهما قوة المغناطيس. الأقطاب المتشابهة تتنافر، والأقطاب المختلفة تتجاذب. وإذا قطعنا المغناطيس إلى قطع صغيرة صارت كل قطعة مغناطيسًا له قطبان."},{"t":"p","x":"يفقد المغناطيس مغناطيسيته بالطرق الشديد أو التسخين."},{"t":"word","w":"المجال المغناطيسي","d":"المنطقة المحيطة بالمغناطيس من كل الجهات وتظهر فيها آثار قوته. نراه حين نرش برادة الحديد فتترتب بشكل خطوط منحنية تتركز عند القطبين."},{"t":"list","title":"طرائق التمغنط","items":["الدلك: ندلك مسمار الحديد بأحد طرفي المغناطيس باتجاه واحد مرات عدة فيصبح مغناطيسًا.","الحث (التقريب): نضع المسمار قرب مغناطيس قوي فيصبح مغناطيسًا، ويفقد مغناطيسيته عند إبعاد المغناطيس عنه.","البوصلة: إبرة ممغنطة بالدلك تشير إلى الشمال والجنوب، ونستعملها لتحديد الاتجاهات."]}],"q":[{"k":"sort","q":"صنّف المواد:","bins":["مواد مغناطيسية","مواد غير مغناطيسية"],"items":[["الحديد",0],["الكوبلت",0],["النيكل",0],["الخشب",1],["الزجاج",1],["النحاس",1],["المطاط",1],["الفولاذ",0]]},{"k":"mcq","q":"تتركز قوة المغناطيس عند:","o":["القطب الشمالي فقط","القطب الجنوبي فقط","منتصفه","قطبيه"],"a":3},{"k":"mcq","q":"يفقد المغناطيس مغناطيسيته عند:","o":["الطرق الشديد أو التسخين","تقريبه من مغناطيس آخر","تعليقه حر الحركة","تقريبه من برادة الحديد"],"a":0},{"k":"mcq","q":"من خواص المغناطيس:","o":["يفقد مغناطيسيته بالطرق الشديد أو التسخين","يجذب الأجسام الحديدية من خلال مواد أخرى","الأقطاب المتشابهة تتنافر والمختلفة تتجاذب","جميع ما ذكر"],"a":3},{"k":"tf","q":"الأقطاب المغناطيسية المتشابهة تتجاذب.","a":false,"h":"المتشابهة تتنافر والمختلفة تتجاذب."},{"k":"tf","q":"إذا قطعنا مغناطيسًا إلى قطع صغيرة صارت كل قطعة مغناطيسًا له قطبان.","a":true},{"k":"num","q":"إذا قطعت مغناطيسًا مستقيمًا إلى 4 قطع، فعلى كم قطب شمالي أحصل؟","a":"4"},{"k":"fill","q":"المنطقة المحيطة بالمغناطيس التي تظهر فيها آثار قوته تسمى ___.","o":["المجال المغناطيسي","القطب الشمالي","التيار الكهربائي"],"a":0},{"k":"match","q":"صِل كل مفردة بمثالها:","p":[["المواد المغناطيسية","حديد وكوبلت ونيكل"],["المواد غير المغناطيسية","خشب وبلاستك ومطاط"],["قوة المغناطيس","تنافر الأقطاب المتشابهة"],["المجال المغناطيسي","خطوط برادة الحديد المنحنية"]]},{"k":"mcq","q":"المسمار الذي يصبح مغناطيسًا عند تقريبه من مغناطيس قوي ويفقد مغناطيسيته عند إبعاده، تمغنط بطريقة:","o":["الحث","الدلك","التسخين"],"a":0},{"k":"mcq","q":"الأداة التي يستعمل فيها المغناطيس لتحديد الاتجاهات هي:","o":["البوصلة","البطارية","المفتاح الكهربائي"],"a":0},{"k":"order","q":"رتّب خطوات صنع مغناطيس بالدلك:","o":["أضع المغناطيس على المسمار عند النقطة الأولى","أحرك المغناطيس ملامسًا للمسمار إلى النقطة الثانية","أرفع المغناطيس في الهواء وأعود إلى النقطة الأولى","أكرر الحركة بالاتجاه نفسه مرات عدة"]}]},{"id":"u4-l7","title":"مراجعة الفصل الثامن: الكهربائية والمغناطيسية","pages":"154-157","e":"🧭","learn":[{"t":"h","x":"كتابة علمية: المغناطيسية الأرضية"},{"t":"p","x":"تقول إحدى النظريات: في لب الكرة الأرضية معادن منصهرة من سبائك الحديد والنيكل وبعض العناصر المشعة، تدور مع دوران الأرض فتولد تيارات كهربائية قوية، وهذه التيارات تولد المجال المغناطيسي للأرض."},{"t":"rule","x":"تعد الأرض مغناطيسًا كبيرًا، قطبه الشمالي يتمركز عند القطب الجغرافي الجنوبي، وقطبه الجنوبي يتمركز عند القطب الجغرافي الشمالي."},{"t":"p","x":"يحمي المجال المغناطيسي الأرض من الجسيمات المشحونة التي تقذفها الشمس، وتسمى الرياح الشمسية؛ فهو يعمل كدرع واقٍ يحول مسارها بعيدًا."},{"t":"list","title":"ملخص الفصل","items":["الكهربائية الساكنة: تجمع الشحنات على سطوح الأجسام.","التفريغ الكهربائي: فقدان الجسم المشحون لشحنته.","الدارة البسيطة: بطارية ومصباح وأسلاك توصيل ومفتاح.","للمغناطيس قطبان ومجال مغناطيسي، ونصنعه بالدلك أو الحث."]}],"q":[{"k":"fill","q":"تسمى المواد التي يجذبها المغناطيس المواد ___.","o":["المغناطيسية","غير المغناطيسية"],"a":0},{"k":"fill","q":"يكون الجسم متعادلًا كهربائيًا إذا تساوى عدد ___ الموجبة والسالبة فيه.","o":["الشحنات","الأقطاب","الأسلاك"],"a":0},{"k":"fill","q":"تؤثر المغانط بعضها في بعض بقوة تجاذب أو تنافر وهذه القوة تسمى قوة ___.","o":["المغناطيس","الاحتكاك","الجاذبية"],"a":0},{"k":"mcq","q":"من طرائق التكهرب:","o":["الدلك","التبريد","مرور الضوء"],"a":0},{"k":"mcq","q":"ماذا ينتج عن انتقال الشحنات الكهربائية من نقطة إلى أخرى خلال سلك موصل؟","o":["جسم متعادل","تيار كهربائي","مغناطيس"],"a":1},{"k":"tf","q":"القطب الشمالي لمغناطيس الأرض يتمركز عند القطب الجغرافي الجنوبي.","a":true},{"k":"tf","q":"المجال المغناطيسي للأرض يسمح للجسيمات المشحونة القادمة من الشمس بالوصول إليها.","a":false,"h":"يعمل كدرع واقٍ يحول مسارها بعيدًا."},{"k":"mcq","q":"تتكون المعادن المنصهرة في لب الأرض من سبائك:","o":["الحديد والنيكل","النحاس والذهب","الخشب والبلاستك"],"a":0},{"k":"match","q":"صِل كل مفهوم بمعناه:","p":[["الصاعقة","تفريغ شحنات السحابة إلى الأرض"],["الرياح الشمسية","جسيمات مشحونة من الشمس"],["الدارة الكهربائية","مسار مغلق للتيار"],["التمغنط بالحث","التقريب من مغناطيس قوي"]]},{"k":"tf","q":"ينصح في الأيام الممطرة بعدم الوقوف تحت الأشجار العالية لخطر الصواعق.","a":true},{"k":"sort","q":"صنّف كل مفهوم حسب درسه:","bins":["الكهربائية","المغناطيسية"],"items":[["الشحنات الموجبة والسالبة",0],["الدارة الكهربائية",0],["القطب الشمالي والجنوبي",1],["برادة الحديد",1],["التفريغ الكهربائي",0],["البوصلة",1]]}]}]},{"no":5,"title":"الوحدة الخامسة: الأرض والكون","lessons":[{"id":"u5-l1","title":"البحار والمحيطات","pages":"158-167","e":"🌊","learn":[{"t":"p","x":"تبدو أرضنا ثابتة المعالم، وهي في الواقع في تغير مستمر بسبب حركتها وتأثرها بعوامل خارجية. والمياه في حركة دائمة بين البحار والمحيطات واليابسة."},{"t":"rule","x":"يتكون سطح الأرض من اليابسة والماء، وتشكل المياه نحو 71% من مساحة سطح الأرض (ثلاثة أرباعه تقريبًا)، والباقي القارات."},{"t":"word","w":"البحار","d":"تجمعات مائية كبيرة تمثل الجزء الذي يحيط باليابسة، وأصنافها ثلاثة: بحار خارجية متصلة بالمحيط، وبحار داخلية تتصل بالمحيط بقنوات، وبحار مغلقة تحيطها اليابسة من كل جانب."},{"t":"word","w":"المحيطات","d":"مساحات مائية شاسعة تمتد مياهها من المناطق القطبية الجليدية إلى المياه الدافئة في المناطق الاستوائية، ومنها المحيط الهادي والهندي والأطلسي."},{"t":"list","title":"تضاريس قاع البحار والمحيطات","items":["سلاسل الجبال.","السهول البحرية، وتغطي معظم قاع المحيط.","براكين بحرية قد تصل إلى سطح الماء فتشكل الجزر.","خنادق ووديان عميقة.","حواف القارات: جزء القارات المتصل بالبحار والمحيطات مباشرة."]},{"t":"p","x":"يدرس العلماء الأعماق بتقنيات السونار وآلات التصوير في الغواصات والأقمار الصناعية. ونقيس العمق بصدى الصوت: يرسل جهاز صوتًا إلى القاع ويستقبل صداه، ومن زمن الذهاب والإياب نعرف العمق."},{"t":"list","title":"أهمية البحار والمحيطات","items":["مصدر للغذاء كالأسماك، وللطاقة كالنفط والغاز الطبيعي.","المواصلات البحرية لنقل البضائع بين القارات.","نستخرج منها الأملاح والمعادن مثل ملح الطعام واليود.","تنظم درجة حرارة هواء الأرض وتوفر الرطوبة للأمطار."]},{"t":"word","w":"دورة الماء","d":"انتقال الماء من البحار والمحيطات إلى الغلاف الجوي بالتبخر بحرارة الشمس، ثم تكاثفه سحبًا، ثم هطوله مطرًا أو ثلجًا وعودته إلى البحار من جديد."},{"t":"word","w":"الملوحة","d":"كمية الأملاح الذائبة في كيلوغرام واحد من ماء البحر. أصلها اليابسة: تذيب المياه الجارية أملاح الصخور وتنقلها إلى البحار. ماء المحيط 96% ماء و4% أملاح ومواد صلبة."},{"t":"p","x":"تقل حرارة مياه البحار كلما تعمقنا حتى تنعدم أشعة الشمس عند عمق 360 مترًا تقريبًا. وتتجمد مياه المحيط قرب القطبين وتكون حارة عند خط الاستواء."}],"q":[{"k":"mcq","q":"يسمى انتقال الماء من البحار إلى الجو ثم عودته إلى الأرض:","o":["التبخر","التكاثف","دورة الماء","دورة الحياة"],"a":2},{"k":"mcq","q":"تتميز مياه البحار والمحيطات بأنها:","o":["عذبة","مالحة","عديمة الطعم","حامضة"],"a":1},{"k":"num","q":"كم في المئة تقريبًا تشكل المياه من مساحة سطح الأرض؟","a":"71"},{"k":"mcq","q":"شكل قاع البحار والمحيطات يبدو وكأنه:","o":["أرض منبسطة","يشبه التضاريس التي على سطح الأرض","أغلبه وديان عميقة","أغلبه براكين بحرية"],"a":1},{"k":"mcq","q":"يدرس العلماء أعماق البحار والمحيطات من خلال:","o":["تقنيات السونار الحديثة","آلات التصوير في الغواصات","الأقمار الصناعية","جميع ما ذكر"],"a":3},{"k":"fill","q":"المنطقة التي تتصل فيها اليابسة بالماء بشكل مباشر تسمى ___.","o":["حواف القارات","البحار المغلقة","الجزر"],"a":0},{"k":"fill","q":"تقسم المياه على الكرة الأرضية بحسب حجمها إلى بحار و___.","o":["محيطات","أنهار","ينابيع"],"a":0},{"k":"order","q":"رتّب مراحل دورة الماء:","o":["تبخر مياه البحار بحرارة الشمس","تكاثف البخار في الجو فتتكون السحب","هطول المطر أو الثلج على الأرض","عودة الماء إلى البحار والمحيطات"]},{"k":"tf","q":"أصل ملوحة مياه البحار هو اليابسة.","a":true,"h":"تذيب المياه الجارية أملاح الصخور وتنقلها إلى البحار."},{"k":"tf","q":"تزداد درجة حرارة مياه البحار كلما تعمقنا فيها.","a":false,"h":"تقل الحرارة مع العمق لقلة أشعة الشمس."},{"k":"num","q":"عند أي عمق بالأمتار تقريبًا تنعدم أشعة الشمس في مياه البحار؟","a":"360"},{"k":"match","q":"صِل كل مفردة بما يناسبها:","p":[["مياه المحيط","نستخرج منها ملح الطعام واليود"],["دورة الماء","تبخر وتكاثف وهطول"],["الملوحة","أملاح ذائبة في ماء البحر"],["المحيط الأطلسي","مثال على المحيطات"]]},{"k":"sort","q":"صنّف فوائد البحار والمحيطات:","bins":["غذاء","طاقة"],"items":[["الأسماك",0],["النفط",1],["الغاز الطبيعي",1],["ملح الطعام",0]]},{"k":"mcq","q":"البحار التي تحيطها اليابسة من كل جانب ولا تتصل بالمحيطات تسمى:","o":["بحارًا مغلقة","بحارًا خارجية","بحارًا داخلية"],"a":0}]},{"id":"u5-l2","title":"الطاقات المتجددة","pages":"168-176","e":"☀️","learn":[{"t":"p","x":"نحتاج إلى الطاقة في تشغيل المصانع وتحريك وسائل النقل وتشغيل الأدوات المنزلية."},{"t":"word","w":"الطاقة غير المتجددة","d":"طاقة تنفد نتيجة استخدام الإنسان لها، مثل احتراق الوقود الأحفوري (الفحم والنفط والغاز الطبيعي)، وتؤدي إلى تلوث البيئة."},{"t":"word","w":"الطاقة المتجددة","d":"طاقة من مصادر طبيعية دائمة ومتوفرة لا تنفد، وغير ملوثة للبيئة ولا ينتج عنها نفايات ضارة، وهي البديل لمصادر الطاقة غير المتجددة."},{"t":"word","w":"الطاقة الشمسية","d":"طاقة متجددة مستمدة من الشمس. تستثمر في البيوت الزجاجية للزراعة، والسخان الشمسي، وتدفئة المنازل، وتحويلها إلى كهرباء بألواح الخلايا الشمسية."},{"t":"word","w":"طاقة الرياح","d":"طاقة متجددة مستمدة من حركة الرياح. استعملت في المراكب الشراعية وطواحين الهواء، واليوم تدير ريش المراوح المتصلة بمولدات الكهرباء."},{"t":"p","x":"توضع مراوح الرياح بأعداد كبيرة على مساحات واسعة ذات رياح دائمة، وتعتمد كمية الكهرباء المنتجة على سرعة الرياح. ولا تستثمر في المناطق السكنية لأن المباني تبطئ الرياح."},{"t":"word","w":"الطاقة المائية","d":"طاقة متجددة مستمدة من حركة المياه المستمرة في الأنهار والجداول والسدود، تدير التوربينات التي تشغل المولدات الكهربائية."},{"t":"word","w":"طاقة المد والجزر","d":"ارتفاع مياه الساحل يسمى المد وانحسارها يسمى الجزر، بسبب جاذبية القمر والشمس. تخزن السدود الماء عند المد وتطلقه عند الجزر عبر مراوح فتولد الكهرباء."},{"t":"word","w":"طاقة الأرض الجوفية","d":"طاقة متجددة مستمدة من حرارة باطن الأرض، التي تزداد بزيادة العمق. تستثمر في تدفئة المنازل ومحطات توليد الكهرباء. ومن الينابيع الحارة في العراق عين حمام العليل."}],"q":[{"k":"mcq","q":"مصادر الطاقة المتجددة هي مصادر:","o":["قابلة للنفاد وملوثة للبيئة","غير قابلة للنفاد وغير ملوثة للبيئة","قابلة للنفاد وغير ملوثة للبيئة"],"a":1},{"k":"mcq","q":"من مصادر الطاقة الطبيعية المتجددة:","o":["الشمس والنفط","المعادن والورق","الرياح والشمس","الرياح والنفط"],"a":2},{"k":"mcq","q":"الطاقة المتجددة المستمدة من حرارة باطن الأرض تسمى:","o":["طاقة الرياح","الطاقة الشمسية","طاقة الأرض الجوفية","الطاقة المائية"],"a":2},{"k":"mcq","q":"لتوليد الكهرباء من طاقة الرياح نحتاج إلى:","o":["وضع مراوح بأعداد كبيرة على مساحات شاسعة","وجود رياح دائمة","وجود رياح قوية","جميع ما ذكر"],"a":3},{"k":"sort","q":"صنّف مصادر الطاقة:","bins":["متجددة","غير متجددة"],"items":[["الفحم",1],["الرياح",0],["الماء",0],["النفط",1],["الشمس",0],["المد والجزر",0],["الغاز الطبيعي",1]]},{"k":"fill","q":"تعتمد كمية الطاقة الكهربائية المنتجة من طاقة الرياح على ___ الرياح.","o":["سرعة","لون","حرارة"],"a":0},{"k":"fill","q":"تستعمل ألواح الخلايا الشمسية لتحويل الطاقة ___ إلى طاقة كهربائية.","o":["الشمسية","المائية","الجوفية"],"a":0},{"k":"match","q":"صِل كل طاقة بمصدرها:","p":[["الطاقة الشمسية","الشمس"],["طاقة الرياح","حركة الرياح"],["الطاقة المائية","حركة المياه المستمرة"],["طاقة المد والجزر","ارتفاع مياه البحر وانحسارها"],["طاقة الأرض الجوفية","حرارة باطن الأرض"]]},{"k":"tf","q":"ارتفاع مياه الساحل يسمى الجزر وانحسارها يسمى المد.","a":false,"h":"الارتفاع هو المد، والانحسار هو الجزر."},{"k":"tf","q":"سبب المد والجزر هو تأثر مياه البحار بجاذبية القمر والشمس.","a":true},{"k":"tf","q":"يفضل استثمار طاقة الرياح في المناطق السكنية.","a":false,"h":"المباني تعمل مصدات فتكون الرياح بطيئة وغير منتظمة."},{"k":"tf","q":"تزداد درجة حرارة باطن الأرض بزيادة العمق.","a":true},{"k":"mcq","q":"الطاقة الناتجة من احتراق الوقود الأحفوري وتلوث البيئة تعرف بـ:","o":["الطاقة غير المتجددة","الطاقة المتجددة","الطاقة الشمسية"],"a":0}]},{"id":"u5-l3","title":"مراجعة الفصل التاسع: الأرض ومواردها","pages":"177-180","e":"🔋","learn":[{"t":"h","x":"قراءة علمية: ألواح الخلايا الشمسية"},{"t":"p","x":"تحوّل الخلايا الشمسية ضوء الشمس مباشرة إلى طاقة كهربائية، وتخزن الكهرباء في بطاريات خاصة لاستخدامها عند غياب الشمس."},{"t":"list","title":"مميزات الخلايا الشمسية واستخداماتها","items":["لا تستهلك وقودًا ولا تلوث البيئة، وحياتها طويلة وتحتاج إلى قليل من الصيانة.","تثبت على أسطح المباني لتوليد الكهرباء والتدفئة وتسخين المياه.","تشغيل الاتصالات وإنارة الشوارع وضخ المياه إلى المزارع.","صممت حديثًا سيارات وطائرات تعمل بالطاقة الشمسية.","صنعت خلايا بقاعدة متحركة تتبع الشمس طوال النهار."]},{"t":"p","x":"في الفضاء تزود الأقمار الصناعية بألواح الخلايا الشمسية لمدها بالكهرباء دون تأثر بالتقلبات الجوية، وتشغل المحرك الكهربائي للمسبار."},{"t":"list","title":"ملخص الفصل","items":["البحار والمحيطات تشكل ثلاثة أرباع سطح الأرض تقريبًا.","دورة الماء تؤمن الماء العذب للأرض.","الطاقات المتجددة: الشمسية والرياح والمائية والمد والجزر والأرض الجوفية."]}],"q":[{"k":"mcq","q":"تتكون مياه المحيط من مزيج من:","o":["الغازات والأملاح","الأملاح والحوامض","الماء والأملاح والمواد الصلبة المذابة","الحوامض والماء"],"a":2},{"k":"fill","q":"تسمى الطاقة الناتجة من حرارة باطن الأرض طاقة ___.","o":["الأرض الجوفية","الرياح","المد والجزر"],"a":0},{"k":"fill","q":"لا تستثمر طاقة ___ في المناطق السكنية.","o":["الرياح","الشمس","الأرض الجوفية"],"a":0},{"k":"fill","q":"يتميز طعم مياه المحيطات بـ___.","o":["الملوحة","الحلاوة","الحموضة"],"a":0},{"k":"fill","q":"تسمى الطاقة المتجددة المستمدة من حركة المياه المستمرة الطاقة ___.","o":["المائية","الشمسية","الجوفية"],"a":0},{"k":"tf","q":"تخزن الطاقة الكهربائية الناتجة من الخلايا الشمسية في بطاريات خاصة لاستخدامها عند غياب الشمس.","a":true},{"k":"tf","q":"الخلايا الشمسية تستهلك وقودًا كثيرًا وتلوث البيئة.","a":false},{"k":"mcq","q":"لماذا تزود الأقمار الصناعية بألواح الخلايا الشمسية؟","o":["لمدها بالطاقة الكهربائية","لتبريد الأرض","لقياس أعماق البحار"],"a":0},{"k":"sort","q":"صنّف:","bins":["من البحار والمحيطات","من الطاقات المتجددة"],"items":[["حواف القارات",0],["الملوحة",0],["طاقة الرياح",1],["الطاقة الشمسية",1],["السهول البحرية",0],["طاقة المد والجزر",1]]},{"k":"mcq","q":"تتميز الطاقة المائية بأنها:","o":["نوع من الطاقة المتجددة","لا يمكن أن تنفد","مستمدة من حركة المياه المستمرة","جميع ما ذكر"],"a":3},{"k":"tf","q":"السيارة التي تعمل بالطاقة الشمسية لا تلوث البيئة كما تلوثها السيارة التي تعمل بالبنزين.","a":true},{"k":"match","q":"صِل كل استخدام بنوع الطاقة:","p":[["السخان الشمسي","الطاقة الشمسية"],["المراكب الشراعية","طاقة الرياح"],["التوربينات خلف السدود","الطاقة المائية"],["تدفئة المنازل بحرارة باطن الأرض","طاقة الأرض الجوفية"]]}]},{"id":"u5-l4","title":"نشأة الأرض","pages":"181-189","e":"🌍","learn":[{"t":"rule","x":"الأرض كروية الشكل، تتكون من طبقات متمركزة تختلف في درجة حرارتها وطبيعة مادتها. ونعرف تاريخ الأرض من خلال سلم الزمن الجيولوجي والتطورات الرئيسة في كل دهر وحقبة."},{"t":"list","title":"أدلة كروية الأرض","items":["الليل والنهار: الشمس لا تشرق على جميع أجزاء الأرض في الوقت نفسه، فتختلف الأوقات بين الدول.","نرى الأجزاء العليا للأجسام البعيدة أولًا، مثل أعلام السفينة القادمة إلى ميناء البصرة قبل أجزائها السفلى.","صور الأرض من الفضاء بالأقمار الصناعية تبين أنها منحنية السطح كالكرة تقريبًا."]},{"t":"p","x":"تبدو الأرض منبسطة عند السير عليها لأن المساحة التي نسير عليها صغيرة جدًا بالنسبة لمساحتها الكلية. والأرض الكوكب الوحيد الذي تظهر عليه الحياة، ويدرسها علم الأرض (الجيولوجيا)."},{"t":"list","title":"طبقات الأرض (تشبه ثمرة الخوخ)","items":["القشرة الأرضية: الطبقة الخارجية، وهي أقل الطبقات حرارة، وقسماها القشرة القارية والقشرة المحيطية.","الستار: تحت القشرة، فيه صخور منصهرة، وهو مصدر الحمم البركانية وحرارته عالية.","اللب: قلب الأرض، كرة من معادن وصخور صلبة وسائلة حرارتها مرتفعة جدًا."]},{"t":"word","w":"الزمن الجيولوجي","d":"تاريخ الأرض، وهو التغيرات والأحداث التي طرأت عليها منذ نشأتها حتى الآن."},{"t":"word","w":"سلم الزمن الجيولوجي","d":"ترتيب الأحداث التي مرت بها الأرض وكائناتها ترتيبًا زمنيًا منذ تكوين الأرض حتى عصرنا. أكبر وحداته الدهر، وأصغرها الحقبة."},{"t":"word","w":"الحقبة","d":"المدة الزمنية المحصورة بين ظهور بعض الكائنات الحية وانقراض بعضها الآخر."},{"t":"word","w":"الأحافير","d":"بصمات أو بقايا كائنات حية عاشت على الأرض منذ ملايين السنين. نقدّر بها عمر طبقات الأرض، ونستدل على تطور الحياة والمناخ؛ فأحافير النخيل تدل على مناخ حار."},{"t":"list","title":"دهور الأرض","items":["دهر الحياة المستترة: من نشأة الأرض إلى بداية ظهور الحياة، ويشكل 80% من عمر الأرض.","دهر الحياة الظاهرة: من ظهور الكائنات الحية حتى الآن، وفيه ثلاث حقب.","حقبة الحياة القديمة: ظهرت اللافقريات والنباتات اللازهرية ونشطت البراكين.","حقبة الحياة المتوسطة: شاعت الزواحف والديناصورات التي ظهرت وانقرضت فيها، وكانت زمن هدوء وسكون.","حقبة الحياة الحديثة: ازدهرت الأسماك والثدييات والطيور وظهرت النباتات الزهرية وارتفعت سلاسل الجبال."]}],"q":[{"k":"order","q":"رتّب طبقات الأرض من الخارج إلى الداخل:","o":["القشرة الأرضية","الستار","اللب"]},{"k":"mcq","q":"الطبقة المركزية للأرض هي:","o":["القشرة الأرضية","اللب","القشرة المحيطية","الستار"],"a":1},{"k":"mcq","q":"أي طبقات الأرض أكثر حرارة؟","o":["القشرة الأرضية","الستار","اللب"],"a":2},{"k":"mcq","q":"تفيدنا الأحافير في:","o":["تقدير عمر الأرض","معرفة الأحوال المناخية في فترة معينة","الاستدلال على تطور الحياة","جميع ما ذكر"],"a":3},{"k":"mcq","q":"ظهور الكائنات اللافقرية والنباتات اللازهرية كان في حقبة الحياة:","o":["القديمة","المتوسطة","الحديثة"],"a":0},{"k":"mcq","q":"يمكن معرفة تاريخ الأرض من خلال:","o":["دهر الحياة المستترة","سلم الزمن الجيولوجي","دهر الحياة الظاهرة"],"a":1},{"k":"num","q":"كم في المئة من عمر الأرض يشكل دهر الحياة المستترة؟","a":"80"},{"k":"match","q":"صِل كل جزء من البيضة المسلوقة بما يمثله من طبقات الأرض:","p":[["قشرة البيضة","القشرة الأرضية"],["بياض البيضة","الستار"],["صفار البيضة","اللب"]]},{"k":"match","q":"صِل كل حقبة بما ميّزها:","p":[["حقبة الحياة القديمة","ظهور اللافقريات"],["حقبة الحياة المتوسطة","الديناصورات"],["حقبة الحياة الحديثة","ظهور النباتات الزهرية"]]},{"k":"order","q":"رتّب حقب دهر الحياة الظاهرة من الأقدم إلى الأحدث:","o":["حقبة الحياة القديمة","حقبة الحياة المتوسطة","حقبة الحياة الحديثة"]},{"k":"fill","q":"المدة الزمنية المحصورة بين ظهور بعض الكائنات وانقراض بعضها الآخر تسمى ___.","o":["الحقبة","الدهر","الأحافير"],"a":0},{"k":"tf","q":"الستار هو مصدر الحمم البركانية.","a":true},{"k":"tf","q":"أكبر وحدة في سلم الزمن الجيولوجي هي الحقبة.","a":false,"h":"أكبر وحدة هي الدهر، والحقبة أصغر منه."},{"k":"tf","q":"ظاهرة الليل والنهار من الأدلة على كروية الأرض.","a":true}]},{"id":"u5-l5","title":"العمليات الجيولوجية","pages":"190-197","e":"⛰️","learn":[{"t":"rule","x":"التجوية والتعرية والترسيب عمليات جيولوجية تغير سطح الأرض."},{"t":"word","w":"التجوية","d":"عملية تغيير لسطح الأرض بتفتت الصخور إلى أجزاء أصغر بفعل الرياح والرطوبة والمياه والحرارة، وتبقى نواتجها في موقعها. من مظاهرها تقشر الصخور وتشققها وتفتتها."},{"t":"word","w":"التجوية الفيزيائية","d":"تفتت الصخور إلى أجزاء أصغر دون تغير في تركيبها الكيميائي."},{"t":"list","title":"أسباب التجوية الفيزيائية","items":["اختلاف الحرارة بين الليل والنهار: يتمدد الصخر وينكمش فيتقشر أو يتشقق.","تجمد مياه الأمطار داخل شقوق الصخور في الشتاء.","نمو جذور النباتات الكبيرة يضغط على الصخور ويفتتها.","حيوانات وحشرات كالنمل والديدان تحفر أنفاقًا داخل الصخور."]},{"t":"word","w":"التجوية الكيميائية","d":"تفتت الصخور وتحللها مع تغير تركيبها الكيميائي، مثل ذوبان أملاح الصخور بمياه الأمطار وتلف التماثيل الأثرية، وصدأ الحديد."},{"t":"word","w":"التعرية","d":"عملية تغير شكل صخور سطح الأرض بنقل الفتات الصخري الناتج من التجوية إلى أماكن أخرى، بفعل الرياح والمطر القوي وأمواج البحر والمياه الجارية والجبال الجليدية والجاذبية الأرضية."},{"t":"list","title":"نقلل أضرار التعرية (مثل انجراف التربة) بـ","items":["زراعة الأشجار.","بناء الجدران أو السلاسل الاستنادية على المنحدرات.","مصدات الرياح.","زراعة الأعشاب على سفوح المنحدرات."]},{"t":"word","w":"الترسيب","d":"تراكم ما تحمله الرياح والمياه من فتات صخري عندما تقل سرعتها. تتماسك الرواسب طبقات وتتصلب فتكوّن الصخور الرسوبية."}],"q":[{"k":"fill","q":"تفتت الصخور إلى أجزاء أصغر يسمى ___.","o":["التجوية","التعرية","الترسيب"],"a":0},{"k":"fill","q":"نقل الفتات الصخري الناتج من التجوية إلى أماكن جديدة يسمى ___.","o":["التعرية","التجوية","الترسيب"],"a":0},{"k":"fill","q":"صدأ الحديد مثال على التجوية ___.","o":["الكيميائية","الفيزيائية"],"a":0},{"k":"mcq","q":"الترسيب ناتج عن عملية:","o":["التجوية فقط","التعرية فقط","التجوية والتعرية"],"a":2},{"k":"mcq","q":"من العمليات التي تحدث تغيرًا في سطح الأرض:","o":["التعرية فقط","الترسيب فقط","التجوية فقط","جميع ما ذكر"],"a":3},{"k":"mcq","q":"العوامل الجوية التي تؤثر في الصخور هي:","o":["الرياح","المياه","الحرارة","جميع ما ذكر"],"a":3},{"k":"sort","q":"صنّف أسباب التجوية:","bins":["تجوية فيزيائية","تجوية كيميائية"],"items":[["تجمد الماء في شقوق الصخور",0],["نمو جذور النباتات",0],["ذوبان أملاح الصخور بالأمطار",1],["صدأ الحديد",1],["النمل والديدان تحفر أنفاقًا",0],["اختلاف حرارة الليل والنهار",0]]},{"k":"tf","q":"في التجوية تبقى نواتجها في موقعها، وفي التعرية ينقل الفتات إلى مكان آخر.","a":true},{"k":"tf","q":"التجوية الفيزيائية تغير التركيب الكيميائي للصخور.","a":false,"h":"الفيزيائية تفتتها دون تغير تركيبها الكيميائي."},{"k":"tf","q":"يحدث الترسيب عندما تقل سرعة الرياح أو المياه المحملة بالفتات الصخري.","a":true},{"k":"order","q":"رتّب العمليات الجيولوجية حسب حدوثها:","o":["التجوية: تفتت الصخور","التعرية: نقل الفتات","الترسيب: تراكم الفتات"]},{"k":"mcq","q":"أي مما يأتي يقلل من أثر التعرية؟","o":["زراعة الأشجار","قطع الأعشاب من المنحدرات","إزالة مصدات الرياح"],"a":0},{"k":"mcq","q":"تتكون الصخور الرسوبية من:","o":["تماسك الرواسب وتصلبها","انصهار الصخور في الستار","نمو جذور النباتات"],"a":0}]},{"id":"u5-l6","title":"مراجعة الفصل العاشر: الكون","pages":"198-200","e":"🗿","learn":[{"t":"h","x":"كتابة علمية: المحافظة على الآثار القديمة من التجوية والتعرية"},{"t":"p","x":"الآثار العراقية ملك كل العراقيين وخاصة الأجيال القادمة، فلا بد من حمايتها من عوامل التجوية والتعرية. وتتولى ذلك الهيئة العامة للسياحة والآثار (قسم صيانة الآثار)."},{"t":"list","title":"طرائق الحفاظ على الآثار","items":["عدم الصعود على الآثار، وخاصة أسد بابل، وعدم الكتابة أو الحفر عليها.","نقل الآثار الصغيرة إلى المتحف العراقي (قسم المختبرات المركزي).","دعم الهياكل العظمية القديمة المتآكلة بقضبان معدنية وأسلاك.","استبدال العظام المفقودة بعظام اصطناعية."]},{"t":"list","title":"ملخص الفصل","items":["الأرض كروية وطبقاتها: القشرة والستار واللب.","سلم الزمن الجيولوجي يقسم تاريخ الأرض إلى دهور وحقب.","التجوية والتعرية والترسيب تغير سطح الأرض."]}],"q":[{"k":"mcq","q":"تحدث التعرية والترسيب بفعل العوامل الآتية ما عدا واحدًا هو:","o":["المياه","الضوء","الجليد","الرياح"],"a":1},{"k":"mcq","q":"من مميزات طبقة الستار أنها:","o":["مكونة للقارات","مكونة لقاع المحيطات","مصدر الحمم البركانية"],"a":2},{"k":"mcq","q":"أكثر طبقات الأرض سخونة:","o":["القشرة القارية","اللب","الستار","القشرة المحيطية"],"a":1},{"k":"order","q":"رتّب طبقات الأرض من الأكثر حرارة إلى الأقل حرارة:","o":["اللب","الستار","القشرة الأرضية"]},{"k":"fill","q":"بصمات أو بقايا نباتات أو حيوانات عاشت على الأرض منذ ملايين السنين هي ___.","o":["الأحافير","الرواسب","الحمم"],"a":0},{"k":"fill","q":"ترتيب الأحداث التي مرت بها الأرض والكائنات من الأقدم إلى الأحدث يسمى ___.","o":["سلم الزمن الجيولوجي","التجوية","الدهر"],"a":0},{"k":"fill","q":"تجميع الرواسب الناتجة من التجوية والتعرية في مكان جديد يسمى ___.","o":["الترسيب","التجوية الكيميائية","الحقبة"],"a":0},{"k":"tf","q":"يجوز الصعود على أسد بابل والكتابة عليه.","a":false,"h":"يجب عدم الصعود على الآثار أو الكتابة والحفر عليها."},{"k":"tf","q":"تستبدل العظام المفقودة في الهياكل القديمة بعظام اصطناعية.","a":true},{"k":"tf","q":"سميت حقبة الحياة المتوسطة زمن هدوء وسكون لأن قشرة الأرض لم تتعرض فيها لاضطرابات أو حركات أرضية.","a":true},{"k":"match","q":"صِل كل مفهوم بمعناه:","p":[["الدهر","أكبر وحدة زمنية"],["الحقبة","أصغر من الدهر"],["التعرية","نقل الفتات الصخري"],["التجوية","تفتت الصخور"]]},{"k":"sort","q":"صنّف المفاهيم حسب درسها:","bins":["نشأة الأرض","العمليات الجيولوجية"],"items":[["الستار",0],["الأحافير",0],["الترسيب",1],["انجراف التربة",1],["الدهر",0],["التجوية الكيميائية",1]]}]}]}],"title":"العلوم","color":"#0c8599","color2":"#82c91e","soft":"#e3fafc","gradeName":"الصف الخامس الابتدائي","digits":"ar"};</script>
+<script>/* Copyright (c) 2026 Prof. Dr. Imad Mohammed Farhan Aldulaimi (GitHub: imadmfas). All rights reserved.
+ * حقوق الملكية الفكرية محفوظة © 2026 — المؤلف والمطوّر: أ.د. عماد محمد فرحان الدليمي
+ * محرك كتب الألعاب للصفوف الابتدائية (الثاني إلى الخامس) في «اللوح المحاور».
+ * البيانات في window.BOOK، والتقدّم في localStorage على مفتاح kg-prog-<id> بالصيغة التي تقرؤها البوابة. */
+(() => {
+'use strict';
+const B = window.BOOK;
+const $ = (s, r = document) => r.querySelector(s);
+const el = (t, c, h) => { const e = document.createElement(t); if (c) e.className = c; if (h != null) e.innerHTML = h; return e; };
+const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const IND = B.digits !== 'latin';
+const dg = (s) => (IND ? String(s).replace(/[0-9]/g, (d) => '٠١٢٣٤٥٦٧٨٩'[d]) : String(s));
+const AR = (n) => String(n).replace(/[0-9]/g, (d) => '٠١٢٣٤٥٦٧٨٩'[d]);
+const latin = (s) => /[A-Za-z]/.test(s || '') && !/[؀-ۿ]/.test(s || '');
+const T = (s) => { const t = dg(esc(s)); return latin(s) ? `<span class="en">${t}</span>` : t; };
+const shuffle = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const EN = B.subject === 'english';
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} },
+};
+const PK = 'kg-prog-' + B.id, SK = 'pg-settings', CK = 'pg-coins';
+let prog = store.get(PK, {});
+let sets = Object.assign({ sound: true, voice: true, calm: false, big: false }, store.get(SK, {}));
+const saveSets = () => { store.set(SK, sets); document.body.classList.toggle('calm', sets.calm); document.body.classList.toggle('big', sets.big); };
+const AVATARS = [['🦁', '#ffe8cc'], ['🐯', '#fff3bf'], ['🐼', '#e9ecef'], ['🦊', '#ffe3e3'], ['🐰', '#f3d9fa'], ['🐢', '#d3f9d8'], ['🦉', '#e5dbff'], ['🐬', '#d0ebff'], ['🐝', '#fff9db'], ['🦋', '#c5f6fa'], ['🚀', '#dbe4ff'], ['⭐', '#fff0f6']];
+let profile = store.get('allawh-profile', null);
+
+/* ---------- الأصوات ---------- */
+let AC = null;
+const beep = (f, d = 0.12, type = 'sine', vol = 0.12, to = null, delay = 0) => {
+  if (!sets.sound) return;
+  try {
+    AC = AC || new (window.AudioContext || window.webkitAudioContext)();
+    const o = AC.createOscillator(), g = AC.createGain(), t = AC.currentTime + delay;
+    o.type = type; o.frequency.setValueAtTime(f, t); if (to) o.frequency.exponentialRampToValueAtTime(to, t + d);
+    g.gain.setValueAtTime(vol, t); g.gain.exponentialRampToValueAtTime(0.001, t + d);
+    o.connect(g); g.connect(AC.destination); o.start(t); o.stop(t + d + 0.02);
+  } catch (e) {}
+};
+const SFX = {
+  tap: () => beep(660, 0.06, 'triangle', 0.07),
+  ok: () => [784, 988, 1319].forEach((f, i) => beep(f, 0.16, 'sine', 0.1, null, i * 0.07)),
+  no: () => { beep(220, 0.18, 'sawtooth', 0.05, 150); },
+  pop: () => { beep(900, 0.08, 'square', 0.05, 200); },
+  win: () => [523, 659, 784, 1047, 1319, 1568].forEach((f, i) => beep(f, 0.22, 'triangle', 0.09, null, i * 0.1)),
+  coin: () => { beep(988, 0.08, 'square', 0.05); beep(1319, 0.2, 'square', 0.05, null, 0.08); },
+  whoosh: () => beep(300, 0.25, 'sine', 0.05, 1200),
+};
+// نطق النصوص بصوت الجهاز. الآيات لا تُنطق آليًا أبدًا: لها تسجيل الشيخ عبد الباسط عبد الصمد.
+const Voice = {
+  audio: new Audio(),
+  stop() { try { speechSynthesis.cancel(); } catch (e) {} try { this.audio.pause(); } catch (e) {} },
+  say(text, lang) {
+    if (!sets.voice || !text || !window.speechSynthesis) return;
+    this.stop();
+    const clean = String(text).replace(/___+/g, lang === 'en' ? ' blank ' : ' فراغ ').replace(/[﴿﴾«»]/g, '');
+    const u = new SpeechSynthesisUtterance(clean);
+    u.lang = lang === 'en' ? 'en-US' : 'ar-SA';
+    const vs = speechSynthesis.getVoices();
+    const v = vs.find((x) => x.lang && x.lang.toLowerCase().startsWith(lang === 'en' ? 'en' : 'ar') && /female|zira|salma|laila|hoda|mariam|samantha|google/i.test(x.name)) || vs.find((x) => x.lang && x.lang.toLowerCase().startsWith(lang === 'en' ? 'en' : 'ar'));
+    if (v) u.voice = v;
+    u.rate = lang === 'en' ? 0.85 : 0.9;
+    try { speechSynthesis.speak(u); } catch (e) {}
+  },
+  auto(text) { this.say(text, latin(text) ? 'en' : 'ar'); },
+  file(src) { this.stop(); this.audio.src = src; const p = this.audio.play(); if (p && p.catch) p.catch(() => {}); },
+};
+try { speechSynthesis.getVoices(); speechSynthesis.onvoiceschanged = () => {}; } catch (e) {}
+
+/* ---------- التقدّم ---------- */
+const lessons = [];
+B.units.forEach((u, ui) => u.lessons.forEach((l, li) => { l._u = ui; l._i = li; lessons.push(l); }));
+const starsOf = (id) => ((prog[id] && prog[id].stars) || []).length;
+const totalStars = () => Object.values(prog).reduce((n, x) => n + ((x && x.stars) || []).length, 0);
+const maxStars = () => (lessons.length + B.units.length) * 3;
+const coins = () => store.get(CK, 0);
+const addCoins = (n) => store.set(CK, coins() + n);
+const level = () => 1 + Math.floor(totalStars() / 12);
+function record(id, stars) {
+  const old = starsOf(id);
+  if (stars > old) prog[id] = { stars: Array(stars).fill(1), t: Date.now() };
+  else prog[id] = Object.assign(prog[id] || {}, { t: Date.now(), stars: (prog[id] && prog[id].stars) || [] });
+  store.set(PK, prog);
+  return Math.max(0, stars - old);
+}
+const nextLesson = () => lessons.find((l) => !starsOf(l.id)) || null;
+
+/* ---------- العوالم ---------- */
+const WORLDS = [
+  { n: 'الغابة المسحورة', e: '🌳', bg: 'linear-gradient(160deg,#d3f9d8,#8ce99a)', c: '#2b8a3e', d: ['🌲', '🍄', '🦋', '🌼'] },
+  { n: 'مملكة البحر', e: '🐠', bg: 'linear-gradient(160deg,#d0ebff,#74c0fc)', c: '#1971c2', d: ['🐚', '🐙', '🫧', '🐳'] },
+  { n: 'مدينة الفضاء', e: '🚀', bg: 'linear-gradient(160deg,#dbe4ff,#9775fa)', c: '#5f3dc4', d: ['🪐', '⭐', '🌙', '☄️'] },
+  { n: 'واحة الصحراء', e: '🐪', bg: 'linear-gradient(160deg,#fff3bf,#ffc078)', c: '#d9480f', d: ['🌴', '🏜️', '☀️', '🦂'] },
+  { n: 'مملكة الحلوى', e: '🍭', bg: 'linear-gradient(160deg,#fff0f6,#faa2c1)', c: '#c2255c', d: ['🍬', '🧁', '🍩', '🍓'] },
+  { n: 'القلعة الملكية', e: '🏰', bg: 'linear-gradient(160deg,#f3f0ff,#b197fc)', c: '#6741d9', d: ['👑', '🛡️', '🗝️', '🚩'] },
+  { n: 'جبال الثلج', e: '⛄', bg: 'linear-gradient(160deg,#e3fafc,#99e9f2)', c: '#0c8599', d: ['❄️', '🏔️', '🐧', '🎿'] },
+  { n: 'وادي الديناصورات', e: '🦕', bg: 'linear-gradient(160deg,#ebfbee,#c0eb75)', c: '#5c940d', d: ['🦖', '🌋', '🥚', '🌿'] },
+  { n: 'جزيرة الكنز', e: '🏝️', bg: 'linear-gradient(160deg,#fff9db,#ffe066)', c: '#e67700', d: ['💰', '🦜', '⚓', '🗺️'] },
+  { n: 'مدينة العلوم', e: '🔭', bg: 'linear-gradient(160deg,#e7f5ff,#a5d8ff)', c: '#1864ab', d: ['🔬', '🧪', '⚙️', '💡'] },
+  { n: 'حديقة الأزهار', e: '🌷', bg: 'linear-gradient(160deg,#fff5f5,#ffc9c9)', c: '#e03131', d: ['🌸', '🐞', '🌻', '🐝'] },
+  { n: 'جزر السحاب', e: '☁️', bg: 'linear-gradient(160deg,#f8f9fa,#d0bfff)', c: '#7048e8', d: ['🌈', '🎈', '🕊️', '☁️'] },
+];
+const QUIET = B.subject === 'islamic';
+const worldOf = (ui) => WORLDS[(ui + (B.worldShift || 0)) % WORLDS.length];
+
+/* ---------- الواجهة العامة ---------- */
+const app = $('#app');
+function topbar(title, back) {
+  return `<div class="top">${back ? `<button class="ib" data-go="${back}" aria-label="رجوع">➡️</button>` : ''}<span class="ttl">${esc(title)}</span>
+  <span class="chip st">⭐ ${AR(totalStars())}</span><span class="chip co">🪙 ${AR(coins())}</span>
+  <button class="ib" id="snd" aria-label="الصوت">${sets.voice ? '🔊' : '🔇'}</button><button class="ib" id="opt" aria-label="الإعدادات">⚙️</button></div>`;
+}
+function bindTop() {
+  app.querySelectorAll('[data-go]').forEach((b) => (b.onclick = () => { SFX.tap(); Voice.stop(); location.hash = b.dataset.go; }));
+  const s = $('#snd'); if (s) s.onclick = () => { sets.voice = !sets.voice; sets.sound = sets.voice; saveSets(); s.textContent = sets.voice ? '🔊' : '🔇'; if (!sets.voice) Voice.stop(); };
+  const o = $('#opt'); if (o) o.onclick = openSettings;
+}
+function avHTML() {
+  const [e, bg] = AVATARS[(profile && profile.av) || 0] || AVATARS[0];
+  return `<span class="av" style="--bg:${bg}">${e}</span>`;
+}
+function confetti(n = 26) {
+  if (sets.calm || QUIET) return;
+  const E = ['🎉', '⭐', '✨', '🎈', '🌟', '💫', '🍬'];
+  for (let i = 0; i < n; i++) {
+    const c = el('span', 'conf', E[i % E.length]);
+    c.style.left = Math.random() * 100 + 'vw'; c.style.animationDelay = Math.random() * 0.5 + 's'; c.style.fontSize = 16 + Math.random() * 20 + 'px';
+    document.body.appendChild(c); setTimeout(() => c.remove(), 2400);
+  }
+}
+function flash(text, col) { const f = el('div', 'feedback', text); if (col) f.style.color = col; document.body.appendChild(f); setTimeout(() => f.remove(), 950); }
+const PRAISE = EN ? ['Great!', 'Well done!', 'Super!', 'Excellent!'] : ['أحسنت!', 'رائع!', 'ممتاز!', 'بطل!', 'مذهل!'];
+const TRY = EN ? 'Try again' : 'حاول مرة أخرى';
+
+/* ---------- الخريطة ---------- */
+function viewMap() {
+  const nx = nextLesson();
+  const ts = totalStars(), lv = level();
+  let h = topbar(B.title + ' — ' + B.gradeName, '');
+  h += `<div class="hero">${avHTML()}<div style="flex:1;position:relative;z-index:1"><h1>${profile ? 'أهلًا ' + esc(profile.name) : 'أهلًا بك يا بطل'}!</h1>
+    <p>${esc(B.title)} · ${esc(B.gradeName)}</p>
+    <div class="lv"><span class="chip">🏅 المستوى ${AR(lv)}</span><span class="chip st">⭐ ${AR(ts)} من ${AR(maxStars())}</span></div>
+    <div class="xpbar"><i style="width:${Math.min(100, Math.round((ts / maxStars()) * 100))}%"></i></div></div></div>
+    <div class="row" style="margin-top:0">${nx ? `<button class="btn go" data-go="#/s/${nx.id}">▶ تابع: ${esc(nx.title)}</button>` : '<span class="chip st">🏆 أنهيت كل المراحل!</span>'}<button class="btn alt" data-go="#/bag">🎒 حقيبتي</button>${profile ? '' : '<button class="btn alt" id="mkp">✏️ اكتب اسمك</button>'}</div>`;
+  B.units.forEach((u, ui) => {
+    const w = worldOf(ui);
+    const done = u.lessons.filter((l) => starsOf(l.id)).length;
+    h += `<section class="world" style="--wbg:${w.bg}" id="w${ui}">
+      ${w.d.map((d, i) => `<span class="deco" style="top:${15 + ((i * 23) % 70)}%;${i % 2 ? 'left' : 'right'}:${4 + ((i * 7) % 12)}%;animation-delay:${i * 0.7}s">${d}</span>`).join('')}
+      <div class="wh"><span class="we">${w.e}</span><div><b>${esc(u.title)}</b><small>${w.n}</small></div><span class="ring">${AR(done)} / ${AR(u.lessons.length)}</span></div>
+      <div class="path">`;
+    u.lessons.forEach((l, li) => {
+      const s = starsOf(l.id), off = [0, 60, 0, -60][li % 4];
+      const isNext = nx && nx.id === l.id;
+      h += `<a class="node ${s ? 'done' : ''} ${isNext ? 'cur' : ''}" href="#/s/${l.id}" style="--nc:${w.c};transform:translateX(${off}px)">
+        ${isNext ? `<span class="me">${AVATARS[(profile && profile.av) || 0][0]}</span>` : ''}
+        <span class="dot"><span class="n">${AR(li + 1)}</span>${l.e || w.e}</span>
+        <span class="stars">${[1, 2, 3].map((k) => `<span class="${k <= s ? 'on' : ''}">★</span>`).join('')}</span>
+        <span class="nt">${T(l.title)}</span></a>`;
+    });
+    const bs = starsOf('boss' + ui);
+    h += `<a class="node boss ${bs ? 'done' : ''}" href="#/b/${ui}" style="--nc:#e67700"><span class="dot">${bs ? '🏆' : '👑'}</span>
+      <span class="stars">${[1, 2, 3].map((k) => `<span class="${k <= bs ? 'on' : ''}">★</span>`).join('')}</span><span class="nt">تحدّي ${esc(w.n)}</span></a></div></section>`;
+  });
+  h += `<p class="foot">${esc(B.sourceNote || '')}<br>إعداد البروفيسور عماد محمد فرحان، باستعمال المساعد الذكي كلاود (Claude)</p>`;
+  app.innerHTML = h; bindTop();
+  const m = $('#mkp'); if (m) m.onclick = openProfile;
+  app.querySelectorAll('.path').forEach(drawPath);
+  if (nx && !sessionStorage.getItem('pg-scrolled-' + B.id)) { sessionStorage.setItem('pg-scrolled-' + B.id, 1); const n = app.querySelector('.node.cur'); if (n) setTimeout(() => n.scrollIntoView({ block: 'center', behavior: 'smooth' }), 300); }
+}
+function drawPath(p) {
+  const nodes = [...p.querySelectorAll('.dot')]; if (nodes.length < 2) return;
+  const r0 = p.getBoundingClientRect();
+  const pts = nodes.map((d) => { const r = d.getBoundingClientRect(); return [r.left - r0.left + r.width / 2, r.top - r0.top + r.height / 2]; });
+  let d = `M${pts[0][0]} ${pts[0][1]}`;
+  for (let i = 1; i < pts.length; i++) { const [x0, y0] = pts[i - 1], [x1, y1] = pts[i]; const my = (y0 + y1) / 2; d += ` C${x0} ${my} ${x1} ${my} ${x1} ${y1}`; }
+  const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); s.setAttribute('class', 'line');
+  s.innerHTML = `<path d="${d}" fill="none" stroke="#ffffffcc" stroke-width="14" stroke-linecap="round"/><path d="${d}" fill="none" stroke="#00000030" stroke-width="5" stroke-dasharray="2 14" stroke-linecap="round"/>`;
+  p.prepend(s);
+}
+
+/* ---------- الحقيبة: الملصقات والكؤوس ---------- */
+function viewBag() {
+  let h = topbar('🎒 حقيبتي', '#/');
+  const got = lessons.filter((l) => starsOf(l.id));
+  h += `<div class="hero">${avHTML()}<div style="position:relative;z-index:1"><h1>حقيبة ${profile ? esc(profile.name) : 'البطل'}</h1><p>${AR(got.length)} ملصقًا من ${AR(lessons.length)} · ${AR(B.units.filter((u, ui) => starsOf('boss' + ui)).length)} كأسًا من ${AR(B.units.length)}</p></div></div>`;
+  B.units.forEach((u, ui) => {
+    const w = worldOf(ui), bs = starsOf('boss' + ui);
+    h += `<div class="card"><h3>${w.e} ${esc(u.title)}</h3><div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px">${u.lessons.map((l) => {
+      const s = starsOf(l.id);
+      return `<a href="#/s/${l.id}" title="${esc(l.title)}" style="width:64px;height:64px;border-radius:16px;display:grid;place-items:center;font-size:34px;background:${s ? '#fff9db' : '#f1f3f5'};box-shadow:0 4px 0 ${s ? '#f0c419' : '#dee2e6'};${s ? '' : 'filter:grayscale(1);opacity:.45'}">${l.e || w.e}</a>`;
+    }).join('')}<a href="#/b/${ui}" style="width:64px;height:64px;border-radius:16px;display:grid;place-items:center;font-size:34px;background:${bs ? '#ffe066' : '#f1f3f5'};${bs ? '' : 'filter:grayscale(1);opacity:.45'}">🏆</a></div></div>`;
+  });
+  app.innerHTML = h; bindTop(); window.scrollTo(0, 0);
+}
+
+/* ---------- المرحلة: تعلّم ---------- */
+function learnCard(c) {
+  const say = (t, lang) => `<button class="say" data-say="${esc(t)}" data-lang="${lang || (latin(t) ? 'en' : 'ar')}" aria-label="استمع">🔊</button>`;
+  switch (c.t) {
+    case 'ayah': {
+      const txt = c.text || '';
+      return `<div class="card ayah">${txt}<button class="say" data-ayah="${esc((c.files || []).join(','))}" aria-label="استمع إلى التلاوة">🔊</button><span class="rec">${esc(c.ref || '')} — بصوت الشيخ عبد الباسط عبد الصمد</span></div>`;
+    }
+    case 'word': return `<div class="card word">${say(c.w + '. ' + (c.d || ''))}<b>${T(c.w)}</b><span>${T(c.d || '')}</span></div>`;
+    case 'rule': return `<div class="card rule p">${say(c.x)}${T(c.x)}</div>`;
+    case 'eg': return `<div class="card eg p">${say(c.x)}${T(c.x)}</div>`;
+    case 'en': return `<div class="card en p">${say(c.x, 'en')}<span class="en">${esc(c.x)}</span>${c.ar ? `<span class="ar">${T(c.ar)}</span>` : ''}</div>`;
+    case 'list': return `<div class="card list p">${say((c.title || '') + '. ' + (c.items || []).join('. '))}${c.title ? `<h3>${T(c.title)}</h3>` : ''}<ul>${(c.items || []).map((x) => `<li>${T(x)}</li>`).join('')}</ul></div>`;
+    case 'table': return `<div class="card tablec">${c.title ? `<h3>${T(c.title)}</h3>` : ''}<table>${c.head ? `<tr>${c.head.map((x) => `<th>${T(x)}</th>`).join('')}</tr>` : ''}${(c.rows || []).map((r) => `<tr>${r.map((x) => `<td>${T(x)}</td>`).join('')}</tr>`).join('')}</table></div>`;
+    case 'h': return `<h3 style="margin:16px 4px 8px;font-size:21px">${T(c.x)}</h3>`;
+    default: return `<div class="card p">${say(c.x || '')}${T(c.x || '')}</div>`;
+  }
+}
+function bindSay(root) {
+  root.querySelectorAll('[data-say]').forEach((b) => (b.onclick = (e) => { e.stopPropagation(); SFX.tap(); Voice.say(b.dataset.say, b.dataset.lang); }));
+  root.querySelectorAll('[data-ayah]').forEach((b) => (b.onclick = (e) => {
+    e.stopPropagation(); const fs = b.dataset.ayah.split(',').filter(Boolean); let i = 0;
+    const next = () => { if (i >= fs.length) return; Voice.file('audio/' + fs[i++]); Voice.audio.onended = next; };
+    Voice.audio.onended = null; next();
+  }));
+}
+function viewStage(id, tab) {
+  const l = lessons.find((x) => x.id === id); if (!l) return viewMap();
+  const w = worldOf(l._u), s = starsOf(l.id);
+  const hasLearn = l.learn && l.learn.length;
+  tab = tab || (hasLearn ? 'learn' : 'play');
+  let h = topbar(B.title, '#/');
+  h += `<div class="stagehead"><span class="em">${l.e || w.e}</span><div><h2>${T(l.title)}</h2><small>${esc(B.units[l._u].title)}${l.pages ? ' · صفحات الكتاب ' + dg(l.pages) : ''}</small>
+    <div class="stars">${[1, 2, 3].map((k) => `<span class="${k <= s ? 'on' : ''}">★</span>`).join('')}</div></div></div>`;
+  if (hasLearn) h += `<div class="tabs"><button aria-pressed="${tab === 'learn'}" data-tab="learn">📖 تعلّم</button><button aria-pressed="${tab === 'play'}" data-tab="play">🎮 العب (${AR(l.q.length)})</button></div>`;
+  if (tab === 'learn') {
+    h += `<div id="learn">${l.learn.map(learnCard).join('')}</div><div class="row"><button class="btn go" id="toPlay">🎮 هيا نلعب</button></div>`;
+  } else {
+    h += `<div class="card" style="text-align:center"><div style="font-size:60px">${w.e}</div><b style="font-size:22px">${AR(l.q.length)} ${l.q.length > 10 ? 'تحديًا' : 'تحديات'} في ${esc(w.n)}</b>
+      <p style="margin:6px 0">أجب من المحاولة الأولى لتجمع ثلاث نجوم ⭐⭐⭐</p><button class="btn go" id="start">▶ ابدأ اللعب</button></div>`;
+  }
+  app.innerHTML = h; bindTop(); bindSay(app);
+  app.querySelectorAll('[data-tab]').forEach((b) => (b.onclick = () => { SFX.tap(); Voice.stop(); viewStage(id, b.dataset.tab); }));
+  const tp = $('#toPlay'); if (tp) tp.onclick = () => { SFX.whoosh(); Voice.stop(); play(l.q, { id: l.id, title: l.title, back: '#/s/' + l.id, next: true, l }); };
+  const st = $('#start'); if (st) st.onclick = () => { SFX.whoosh(); play(l.q, { id: l.id, title: l.title, back: '#/s/' + l.id, next: true, l }); };
+  window.scrollTo(0, 0);
+}
+function viewBoss(ui) {
+  const u = B.units[ui]; if (!u) return viewMap();
+  const pool = shuffle(u.lessons.flatMap((l) => l.q.filter((q) => q.k !== 'match' && q.k !== 'sort')));
+  const qs = pool.slice(0, Math.min(10, pool.length));
+  play(qs, { id: 'boss' + ui, title: 'تحدّي ' + worldOf(ui).n, back: '#/', boss: true });
+}
+
+/* ---------- اللعب ---------- */
+let run = null;
+function play(qs, meta) {
+  run = { qs, meta, i: 0, perfect: 0, wrong: 0 };
+  location.hash = '#/p';
+}
+function viewPlay() {
+  if (!run) return viewMap();
+  const { qs, i } = run;
+  if (i >= qs.length) return finish();
+  const q = qs[i];
+  let h = topbar(run.meta.title, run.meta.back);
+  h += `<div class="playtop"><div class="prog"><i style="width:${Math.round((i / qs.length) * 100)}%"></i></div><b>${AR(i + 1)} / ${AR(qs.length)}</b></div><div class="qbox" id="qb"></div><div class="nextbar hide" id="nx"><button class="btn go">${EN ? 'Next ◀' : 'التالي ◀'}</button></div>`;
+  app.innerHTML = h; bindTop();
+  const box = $('#qb');
+  const ctx = { tries: 0, box, done: (first) => answered(q, first) };
+  (TPL[q.k] || TPL.mcq)(q, box, ctx);
+  bindSay(box);
+  if (sets.voice) setTimeout(() => { const qt = q.say || q.q; if (qt && run && run.qs[run.i] === q) Voice.auto(qt); }, 350);
+  window.scrollTo(0, 0);
+}
+function answered(q, first) {
+  if (first) { run.perfect++; SFX.ok(); flash(PRAISE[Math.floor(Math.random() * PRAISE.length)], '#2b8a3e'); confetti(10); }
+  else { run.wrong++; SFX.ok(); }
+  if (q.h) { const e = el('div', 'expl', '💡 ' + T(q.h)); $('#qb').appendChild(e); }
+  const nx = $('#nx'); nx.classList.remove('hide');
+  nx.querySelector('button').onclick = () => { SFX.tap(); Voice.stop(); run.i++; viewPlay(); };
+}
+function finish() {
+  const { qs, perfect, meta } = run;
+  const miss = qs.length - perfect;
+  const stars = miss <= Math.max(1, Math.round(qs.length * 0.1)) ? 3 : miss <= Math.round(qs.length * 0.35) ? 2 : 1;
+  const gained = record(meta.id, stars);
+  const c = stars * 5 + gained * 5 + (meta.boss ? 10 : 0); addCoins(c);
+  const nl = meta.l ? lessons[lessons.indexOf(meta.l) + 1] : null;
+  let h = topbar(meta.title, '#/');
+  h += `<div class="result"><div class="big">${meta.boss ? '🏆' : stars === 3 ? '🥇' : stars === 2 ? '🥈' : '🥉'}</div>
+    <div class="stars">${[1, 2, 3].map((k) => `<span class="${k <= stars ? 'on' : ''}">★</span>`).join('')}</div>
+    <h2>${stars === 3 ? 'مذهل! ثلاث نجوم' : stars === 2 ? 'رائع! نجمتان' : 'أحسنت! نجمة'}${profile ? ' يا ' + esc(profile.name) : ''}</h2>
+    <p>أجبت ${AR(perfect)} من ${AR(qs.length)} من المحاولة الأولى · ربحت 🪙 ${AR(c)}</p>
+    ${meta.l && meta.l.e ? `<div class="card" style="display:inline-block;padding:10px 26px"><span style="font-size:48px">${meta.l.e}</span><br><b>ملصق جديد في حقيبتك</b></div>` : ''}
+    <div class="row">${nl ? `<button class="btn go" data-go="#/s/${nl.id}">▶ المرحلة التالية</button>` : ''}<button class="btn alt" id="again">🔁 العب مرة أخرى</button><button class="btn alt" data-go="#/">🗺️ الخريطة</button></div></div>`;
+  app.innerHTML = h; bindTop(); SFX.win(); confetti(40);
+  if (sets.voice) Voice.say(stars === 3 ? 'مذهل! ثلاث نجوم' : 'أحسنت!', 'ar');
+  $('#again').onclick = () => { run = { qs: shuffle(qs), meta, i: 0, perfect: 0, wrong: 0 }; viewPlay(); };
+  run = null; history.replaceState(null, '', '#/r');
+}
+
+/* ---------- القوالب ---------- */
+const qHead = (q, tag) => `<span class="qtag">${tag}</span><button class="say" data-say="${esc(q.say || q.q || '')}" data-lang="${latin(q.say || q.q) ? 'en' : 'ar'}" aria-label="استمع">🔊</button>${q.q ? `<div class="qtext ${latin(q.q) ? 'en' : ''}">${T(q.q)}</div>` : ''}`;
+const COLORS = ['#e64980', '#4c6ef5', '#12b886', '#fd7e14', '#7950f2', '#f59f00'];
+function wrongFx(node, ctx) { ctx.tries++; SFX.no(); node.classList.add('shake'); setTimeout(() => node.classList.remove('shake'), 460); if (ctx.tries === 1) flash(TRY, '#c92a2a'); }
+const TPL = {
+  mcq(q, box, ctx) {
+    const skin = q.o.every((o) => String(o).length <= 18) && q.o.length <= 4 ? ['bal', 'cards', 'chest'][Math.floor(Math.random() * 3)] : 'cards';
+    const tag = skin === 'bal' ? '🎈 فرقع البالون الصحيح' : skin === 'chest' ? '💎 افتح الصندوق الصحيح' : '👆 اختر الجواب';
+    box.innerHTML = qHead(q, EN ? (skin === 'bal' ? '🎈 Pop the right balloon' : '👆 Choose') : tag);
+    const order = shuffle(q.o.map((o, i) => i));
+    const wrap = el('div', skin === 'bal' ? 'balloons' : 'opts');
+    order.forEach((oi, k) => {
+      const b = el('button', skin === 'bal' ? 'bal' : skin === 'chest' ? 'chest' : 'opt' + (latin(q.o[oi]) ? ' en' : ''), T(q.o[oi]));
+      if (skin === 'bal') b.style.background = COLORS[k % COLORS.length];
+      b.onclick = () => {
+        if (ctx.over) return;
+        Voice.stop();
+        if (oi === q.a) { ctx.over = true; b.classList.add('ok'); if (skin === 'bal') SFX.pop(); ctx.done(ctx.tries === 0); wrap.querySelectorAll('button').forEach((x) => (x.disabled = true)); }
+        else { b.classList.add('no'); b.disabled = true; wrongFx(b, ctx); if (ctx.tries >= 2) { const c = [...wrap.children][order.indexOf(q.a)]; c.classList.add('hint'); } }
+      };
+      wrap.appendChild(b);
+    });
+    box.appendChild(wrap);
+  },
+  tf(q, box, ctx) {
+    box.innerHTML = qHead(q, EN ? '✔️ True or False?' : '🚪 صح أم خطأ؟');
+    const w = el('div', 'tf');
+    [[true, EN ? 'True' : 'صح', '✅', 't'], [false, EN ? 'False' : 'خطأ', '❌', 'f']].forEach(([v, lab, ic, c]) => {
+      const b = el('button', 'opt ' + c, `<span>${ic}</span>${lab}`);
+      b.onclick = () => {
+        if (ctx.over) return;
+        if (v === q.a) { ctx.over = true; b.classList.add('ok'); ctx.done(ctx.tries === 0); }
+        else { b.classList.add('no'); wrongFx(b, ctx); ctx.tries = 2; ctx.over = true; [...w.children].find((x) => x !== b).classList.add('ok'); ctx.done(false); }
+      };
+      w.appendChild(b);
+    });
+    box.appendChild(w);
+  },
+  match(q, box, ctx) {
+    const mem = q.p.length >= 3 && q.p.length <= 5 && q.p.every((p) => String(p[0]).length < 24 && String(p[1]).length < 24) && Math.random() < 0.35;
+    if (mem) return TPL.memory(q, box, ctx);
+    box.innerHTML = qHead(q, EN ? '🔗 Match' : '🔗 صِل كل كلمة بما يناسبها');
+    const m = el('div', 'match'), L = el('div', 'col'), R = el('div', 'col');
+    const left = shuffle(q.p.map((p, i) => i)), right = shuffle(q.p.map((p, i) => i));
+    let sel = null, left_ok = 0;
+    const mk = (i, side) => {
+      const b = el('button', 'opt' + (latin(q.p[i][side]) ? ' en' : ''), T(q.p[i][side])); b.dataset.i = i; b.dataset.s = side;
+      b.onclick = () => {
+        if (b.classList.contains('ok')) return;
+        SFX.tap(); Voice.auto(q.p[i][side]);
+        if (!sel || sel.dataset.s === b.dataset.s) { if (sel) sel.classList.remove('sel'); sel = b; b.classList.add('sel'); return; }
+        if (sel.dataset.i === b.dataset.i) {
+          [sel, b].forEach((x) => { x.classList.remove('sel'); x.classList.add('ok'); x.style.background = ['#d3f9d8', '#d0ebff', '#fff3bf', '#f3d9fa', '#ffe8cc', '#c5f6fa'][left_ok % 6]; });
+          sel = null; left_ok++; SFX.coin();
+          if (left_ok === q.p.length) ctx.done(ctx.tries <= 1);
+        } else { const s0 = sel; sel.classList.remove('sel'); sel = null; wrongFx(b, ctx); wrongFx(s0, { tries: 5 }); }
+      };
+      return b;
+    };
+    left.forEach((i) => L.appendChild(mk(i, 0))); right.forEach((i) => R.appendChild(mk(i, 1)));
+    m.append(L, R); box.appendChild(m);
+  },
+  memory(q, box, ctx) {
+    box.innerHTML = qHead(q, EN ? '🧠 Memory: find the pairs' : '🧠 لعبة الذاكرة: اقلب بطاقتين متناسبتين');
+    const cards = shuffle(q.p.flatMap((p, i) => [[i, 0], [i, 1]]));
+    const g = el('div', 'mem'); let open = [], found = 0, busy = false;
+    cards.forEach(([i, s]) => {
+      const b = el('button', 'opt back' + (latin(q.p[i][s]) ? ' en' : ''), T(q.p[i][s]));
+      b.onclick = () => {
+        if (busy || !b.classList.contains('back')) return;
+        SFX.tap(); b.classList.remove('back'); Voice.auto(q.p[i][s]); open.push([b, i]);
+        if (open.length === 2) {
+          busy = true;
+          const [[b1, i1], [b2, i2]] = open; open = [];
+          if (i1 === i2 && b1 !== b2) { setTimeout(() => { b1.classList.add('ok'); b2.classList.add('ok'); SFX.coin(); busy = false; found++; if (found === q.p.length) ctx.done(ctx.tries <= q.p.length); }, 350); }
+          else { ctx.tries++; setTimeout(() => { b1.classList.add('back'); b2.classList.add('back'); busy = false; }, 900); }
+        }
+      };
+      g.appendChild(b);
+    });
+    box.appendChild(g);
+  },
+  order(q, box, ctx) {
+    box.innerHTML = qHead(q, EN ? '🚂 Put in order' : '🚂 رتّب عربات القطار');
+    const slots = el('div', 'slots train'), pool = el('div', 'pool');
+    slots.innerHTML = `<span class="ph">🚂</span>`;
+    const picked = [];
+    const items = shuffle(q.o.map((o, i) => i));
+    const check = () => {
+      if (picked.length < q.o.length) return;
+      if (picked.every((v, k) => q.o[v] === q.o[k])) { ctx.over = true; slots.querySelectorAll('.opt').forEach((x) => x.classList.add('ok')); ctx.done(ctx.tries === 0); }
+      else {
+        wrongFx(slots, ctx);
+        if (ctx.tries >= 2) { ctx.over = true; slots.innerHTML = '<span class="ph">🚂</span>' + q.o.map((o) => `<span class="opt ok">${T(o)}</span>`).join(''); pool.innerHTML = ''; ctx.done(false); }
+        else setTimeout(() => { picked.length = 0; slots.querySelectorAll('.opt').forEach((x) => x.remove()); pool.querySelectorAll('.opt').forEach((x) => x.classList.remove('used')); }, 600);
+      }
+    };
+    items.forEach((i) => {
+      const b = el('button', 'opt' + (latin(q.o[i]) ? ' en' : ''), T(q.o[i]));
+      b.onclick = () => {
+        if (ctx.over || b.classList.contains('used')) return;
+        SFX.tap(); b.classList.add('used'); picked.push(i);
+        const c = el('button', 'opt' + (latin(q.o[i]) ? ' en' : ''), T(q.o[i]));
+        c.onclick = () => { if (ctx.over) return; const k = picked.indexOf(i); if (k >= 0) picked.splice(k, 1); c.remove(); b.classList.remove('used'); };
+        slots.appendChild(c); check();
+      };
+      pool.appendChild(b);
+    });
+    box.append(slots, pool);
+  },
+  fill(q, box, ctx) {
+    const parts = String(q.q).split(/_{3,}/);
+    const qq = Object.assign({}, q, { q: '' });
+    box.innerHTML = qHead(Object.assign(qq, { say: q.q }), EN ? '✏️ Fill in the blank' : '✏️ أكمل الفراغ');
+    const s = el('div', 'sentence' + (latin(q.q) ? ' en' : ''), T(parts[0]) + '<span class="blank">؟</span>' + T(parts.slice(1).join(' ')));
+    const pool = el('div', 'pool');
+    const order = shuffle(q.o.map((o, i) => i));
+    order.forEach((oi) => {
+      const b = el('button', 'opt' + (latin(q.o[oi]) ? ' en' : ''), T(q.o[oi]));
+      b.onclick = () => {
+        if (ctx.over) return;
+        if (oi === q.a) { ctx.over = true; const bl = s.querySelector('.blank'); bl.innerHTML = T(q.o[oi]); bl.classList.add('ok'); b.classList.add('ok'); ctx.done(ctx.tries === 0); }
+        else { b.classList.add('no'); b.disabled = true; wrongFx(b, ctx); if (ctx.tries >= 2) [...pool.children][order.indexOf(q.a)].classList.add('hint'); }
+      };
+      pool.appendChild(b);
+    });
+    box.append(s, pool);
+  },
+  sort(q, box, ctx) {
+    box.innerHTML = qHead(q, EN ? '🧺 Sort into baskets' : '🧺 ضع كل بطاقة في سلّتها');
+    const items = shuffle(q.items.map((x, i) => i));
+    const cur = el('div', 'sortq'), bins = el('div', 'bins');
+    let k = 0, miss = 0, wrongHere = 0;
+    const show = () => {
+      if (k >= items.length) { ctx.done(miss === 0); return; }
+      const it = q.items[items[k]]; wrongHere = 0;
+      cur.innerHTML = `<span class="opt${latin(it[0]) ? ' en' : ''}">${T(it[0])}</span>`;
+      if (sets.voice) Voice.auto(it[0]);
+    };
+    q.bins.forEach((bn, bi) => {
+      const b = el('button', 'bin', `${T(bn)}<span class="got"></span>`);
+      b.onclick = () => {
+        if (k >= items.length) return;
+        const it = q.items[items[k]];
+        if (it[1] === bi) { SFX.coin(); b.querySelector('.got').insertAdjacentHTML('beforeend', `<span>${T(it[0])}</span>`); bins.querySelectorAll('.bin').forEach((x) => x.classList.remove('hint')); k++; show(); }
+        else { wrongHere++; if (wrongHere === 1) miss++; ctx.tries++; SFX.no(); b.classList.add('shake'); setTimeout(() => b.classList.remove('shake'), 460); if (wrongHere >= 2) bins.children[it[1]].classList.add('hint'); }
+      };
+      bins.appendChild(b);
+    });
+    box.append(cur, bins); show();
+  },
+  num(q, box, ctx) {
+    box.innerHTML = qHead(q, EN ? '🔢 Type the answer' : '🔢 اكتب الجواب');
+    const ans = String(q.a).replace(/[٠-٩]/g, (d) => '٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/\s/g, '');
+    const disp = el('div', 'numdisp', '&nbsp;'); let v = '';
+    const extra = [...new Set(ans.replace(/[0-9]/g, '').split(''))];
+    const keys = ['7', '8', '9', 'del', '4', '5', '6', ...extra.slice(0, 1), '1', '2', '3', 'ok', '0', ...extra.slice(1, 3)];
+    if (!extra.length) keys.splice(7, 0, '');
+    const pad = el('div', 'pad');
+    const paint = () => { disp.textContent = v ? dg(v) : ' '; };
+    keys.forEach((k) => {
+      if (k === '') { pad.appendChild(el('span')); return; }
+      const b = el('button', k === 'ok' ? 'k-ok' : k === 'del' ? 'k-del' : '', k === 'ok' ? '✔' : k === 'del' ? '⌫' : dg(k));
+      if (k === 'ok') b.style.gridRow = 'span 2';
+      b.onclick = () => {
+        if (ctx.over) return; SFX.tap();
+        if (k === 'del') v = v.slice(0, -1);
+        else if (k === 'ok') {
+          if (!v) return;
+          if (v === ans || (+v === +ans && !isNaN(+ans))) { ctx.over = true; disp.classList.add('ok'); ctx.done(ctx.tries === 0); }
+          else { disp.classList.add('no'); wrongFx(disp, ctx); setTimeout(() => disp.classList.remove('no'), 500); v = ''; if (ctx.tries >= 2) { ctx.over = true; v = ans; paint(); disp.classList.add('ok'); ctx.done(false); return; } }
+        } else if (v.length < 14) v += k;
+        paint();
+      };
+      pad.appendChild(b);
+    });
+    paint(); box.append(disp, pad);
+  },
+  spell(q, box, ctx) {
+    box.innerHTML = qHead(q, EN ? '🔤 Spell the word' : '🔤 رتّب الحروف');
+    const word = String(q.a), letters = [...word.replace(/\s/g, '')];
+    const slots = el('div', 'slots' + (latin(word) ? ' en' : '')), pool = el('div', 'pool');
+    if (latin(word)) { slots.style.direction = 'ltr'; pool.style.direction = 'ltr'; }
+    const picked = [];
+    shuffle(letters.map((c, i) => i)).forEach((i) => {
+      const b = el('button', 'opt' + (latin(word) ? ' en' : ''), esc(letters[i]));
+      b.onclick = () => {
+        if (ctx.over || b.classList.contains('used')) return;
+        SFX.tap(); b.classList.add('used'); picked.push(i);
+        const c = el('span', 'opt', esc(letters[i])); slots.appendChild(c);
+        if (picked.length === letters.length) {
+          const got = picked.map((j) => letters[j]).join('');
+          if (got === letters.join('')) { ctx.over = true; slots.querySelectorAll('.opt').forEach((x) => x.classList.add('ok')); Voice.auto(word); ctx.done(ctx.tries === 0); }
+          else {
+            wrongFx(slots, ctx);
+            if (ctx.tries >= 2) { ctx.over = true; slots.innerHTML = letters.map((x) => `<span class="opt ok">${esc(x)}</span>`).join(''); ctx.done(false); }
+            else setTimeout(() => { picked.length = 0; slots.innerHTML = ''; pool.querySelectorAll('.opt').forEach((x) => x.classList.remove('used')); }, 600);
+          }
+        }
+      };
+      pool.appendChild(b);
+    });
+    box.append(slots, pool);
+  },
+};
+
+/* ---------- ملف الطالب والإعدادات ---------- */
+function openProfile() {
+  const d = el('dialog'); let pick = profile ? profile.av : 0;
+  d.innerHTML = `<h2 style="margin:0">اختر اسمك وصورتك</h2><input id="pn" maxlength="20" placeholder="اسمك" value="${esc(profile ? profile.name : '')}">
+    <div class="avs">${AVATARS.map((a, i) => `<button type="button" style="--bg:${a[1]}" data-i="${i}" aria-pressed="${i === pick}">${a[0]}</button>`).join('')}</div>
+    <div class="row"><button class="btn go" id="pok">حفظ</button><button class="btn alt" id="pno">إلغاء</button></div>`;
+  document.body.appendChild(d); d.showModal();
+  d.querySelector('.avs').onclick = (e) => { const b = e.target.closest('button'); if (!b) return; pick = +b.dataset.i; d.querySelectorAll('.avs button').forEach((x) => x.setAttribute('aria-pressed', x === b)); };
+  d.querySelector('#pok').onclick = () => { const n = d.querySelector('#pn').value.trim(); if (!n) return; profile = { name: n, av: pick, since: (profile && profile.since) || Date.now() }; store.set('allawh-profile', profile); d.close(); d.remove(); route(); };
+  d.querySelector('#pno').onclick = () => { d.close(); d.remove(); };
+}
+function openSettings() {
+  const d = el('dialog');
+  const row = (k, lab) => `<label style="display:flex;align-items:center;gap:10px;margin:10px 0;font-size:19px"><input type="checkbox" data-k="${k}" ${sets[k] ? 'checked' : ''} style="width:26px;height:26px;margin:0">${lab}</label>`;
+  d.innerHTML = `<h2 style="margin:0 0 6px">الإعدادات</h2>${row('voice', 'قراءة الأسئلة بصوت مسموع')}${row('sound', 'المؤثرات الصوتية')}${row('calm', 'هدوء: بلا قصاصات ولا زينة متحركة')}${row('big', 'تكبير الخط')}
+    <div class="row"><button class="btn alt" id="prof">✏️ اسمي وصورتي</button><button class="btn go" id="sok">تم</button></div>`;
+  document.body.appendChild(d); d.showModal();
+  d.querySelectorAll('[data-k]').forEach((c) => (c.onchange = () => { sets[c.dataset.k] = c.checked; saveSets(); }));
+  d.querySelector('#sok').onclick = () => { d.close(); d.remove(); route(); };
+  d.querySelector('#prof').onclick = () => { d.close(); d.remove(); openProfile(); };
+}
+
+/* ---------- التوجيه ---------- */
+function route() {
+  profile = store.get('allawh-profile', null); prog = store.get(PK, {});
+  const h = location.hash.replace(/^#\/?/, '').split('/');
+  if (h[0] === 's' && h[1]) return viewStage(decodeURIComponent(h[1]));
+  if (h[0] === 'b' && h[1] != null) return viewBoss(+h[1]);
+  if (h[0] === 'p') return viewPlay();
+  if (h[0] === 'r') return;
+  if (h[0] === 'bag') return viewBag();
+  Voice.stop(); viewMap();
+}
+document.documentElement.style.setProperty('--a', B.color || '#e5484d');
+document.documentElement.style.setProperty('--b', B.color2 || '#3aa0e0');
+document.documentElement.style.setProperty('--soft', B.soft || '#fff5f5');
+saveSets();
+window.addEventListener('hashchange', route);
+route();
+// للاختبار الآلي: يحلّ السؤال الحالي
+window.__pg = { B, TPL, get run() { return run; }, lessons };
+})();
+</script>
+</body></html>

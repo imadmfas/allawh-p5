@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>الاجتماعيات — الصف الخامس الابتدائي | اللوح المحاور</title>
+<meta name="description" content="كتاب الاجتماعيات لـالصف الخامس الابتدائي على شكل لعبة مراحل ونجوم، مجانًا في منصة اللوح المحاور.">
+<meta name="theme-color" content="#a0522d">
+<link rel="preload" href="fonts/noto-naskh-arabic-arabic-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:Naskh;src:url(fonts/noto-naskh-arabic-arabic-500-normal.woff2) format('woff2');font-weight:400 500;font-display:swap}
+@font-face{font-family:Naskh;src:url(fonts/noto-naskh-arabic-arabic-700-normal.woff2) format('woff2');font-weight:600 900;font-display:swap}
+@font-face{font-family:Kid;src:url(fonts/andika-latin-400-normal.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Kid;src:url(fonts/andika-latin-700-normal.woff2) format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:Mushaf;src:url(fonts/scheherazade-new-arabic-400-normal.woff2) format('woff2');font-display:swap}
+:root{--a:#e5484d;--b:#3aa0e0;--soft:#fff5f5;--ink:#2b2140;--card:#fff;--ok:#2f9e44;--bad:#e03131;--gold:#fab005;--r:22px}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;min-height:100%}
+body{font-family:Naskh,Kid,Tahoma,sans-serif;color:var(--ink);background:linear-gradient(180deg,var(--soft),#fff 60%);font-size:19px;line-height:1.75;overscroll-behavior:none}
+body.big{font-size:22px}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+.en{font-family:Kid,Tahoma,sans-serif;direction:ltr;unicode-bidi:isolate}
+.hide{display:none!important}
+#app{max-width:980px;margin:0 auto;padding:0 12px 120px}
+/* الشريط العلوي */
+.top{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:8px;padding:8px 4px;background:rgba(255,255,255,.88);backdrop-filter:blur(8px);border-bottom:2px solid #0000000d;margin:0 -12px 10px;padding-inline:12px}
+.top .ib{width:46px;height:46px;border-radius:14px;background:#fff;box-shadow:0 2px 0 #0002,0 0 0 2px #0000000f inset;font-size:22px;display:grid;place-items:center}
+.top .ttl{flex:1;font-weight:800;font-size:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chip{display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:99px;background:#fff;box-shadow:0 0 0 2px #0000000f inset;font-weight:800;font-size:16px}
+.chip.st{color:#b07800}.chip.co{color:#c2410c}
+/* البطل */
+.hero{display:flex;align-items:center;gap:14px;padding:14px;border-radius:var(--r);background:linear-gradient(135deg,var(--a),var(--b));color:#fff;box-shadow:0 8px 0 #0000001f;margin:6px 0 16px;position:relative;overflow:hidden}
+.hero:after{content:'';position:absolute;inset:auto -40px -60px auto;width:180px;height:180px;border-radius:50%;background:#ffffff26}
+.av{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;font-size:42px;background:var(--bg,#fff3bf);box-shadow:0 0 0 4px #fff,0 6px 0 #0003;flex:none}
+.hero h1{margin:0;font-size:24px;line-height:1.3}
+.hero p{margin:2px 0 0;opacity:.95;font-size:16px}
+.hero .lv{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.hero .chip{background:#ffffffe6;color:var(--ink)}
+.xpbar{height:12px;border-radius:9px;background:#ffffff55;margin-top:8px;overflow:hidden}.xpbar i{display:block;height:100%;background:#fff;border-radius:9px}
+/* العوالم */
+.world{border-radius:28px;padding:16px 12px 22px;margin:0 0 20px;position:relative;overflow:hidden;background:var(--wbg);box-shadow:0 8px 0 #0000001a}
+.world .wh{display:flex;align-items:center;gap:10px;position:relative;z-index:2;background:#ffffffd9;border-radius:18px;padding:8px 12px}
+.world .wh .we{font-size:38px}
+.world .wh b{display:block;font-size:19px;line-height:1.4}
+.world .wh small{display:block;opacity:.75;font-size:15px}
+.world .ring{margin-inline-start:auto;font-weight:900;font-size:15px;background:#fff;border-radius:99px;padding:3px 10px;white-space:nowrap}
+.deco{position:absolute;font-size:34px;opacity:.55;pointer-events:none;z-index:1;animation:bob 5s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-8px) rotate(6deg)}}
+.path{position:relative;z-index:2;padding-top:10px}
+.path svg.line{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.node{position:relative;display:flex;flex-direction:column;align-items:center;width:150px;margin:6px auto 4px;text-align:center}
+.node .dot{width:86px;height:86px;border-radius:50%;display:grid;place-items:center;font-size:36px;background:#fff;box-shadow:0 7px 0 var(--nc,#c92a2a),0 0 0 6px #ffffffb3;transition:transform .15s;position:relative}
+.node:active .dot{transform:translateY(5px);box-shadow:0 2px 0 var(--nc),0 0 0 6px #ffffffb3}
+.node.done .dot{background:#fff9db}
+.node.cur .dot{animation:pulse 1.6s infinite}
+@keyframes pulse{50%{box-shadow:0 7px 0 var(--nc),0 0 0 14px #ffffff80}}
+.node .n{position:absolute;top:-6px;inset-inline-start:-6px;background:var(--nc);color:#fff;border-radius:99px;min-width:30px;height:30px;font-size:15px;font-weight:900;display:grid;place-items:center;box-shadow:0 0 0 3px #fff}
+.node .nt{margin-top:8px;font-weight:800;font-size:15px;line-height:1.35;background:#ffffffe6;border-radius:12px;padding:2px 8px;max-width:170px}
+.stars{color:#ced4da;font-size:20px;letter-spacing:1px;line-height:1}.stars .on{color:var(--gold);text-shadow:0 2px 0 #b07800}
+.node .me{position:absolute;top:-34px;font-size:34px;filter:drop-shadow(0 3px 0 #0003);animation:hop 1.2s infinite}
+@keyframes hop{50%{transform:translateY(-8px)}}
+.node.boss .dot{border-radius:26px;width:100px;height:92px;font-size:44px;background:linear-gradient(#fff3bf,#ffd43b)}
+/* الأزرار */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:58px;padding:8px 22px;border-radius:18px;font-weight:800;font-size:20px;background:var(--a);color:#fff;box-shadow:0 6px 0 #0000003b;transition:transform .1s}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 #0000003b}
+.btn.alt{background:#fff;color:var(--ink);box-shadow:0 6px 0 #0002,0 0 0 2px #0000001a inset}
+.btn.go{background:var(--ok)}
+.btn.gold{background:linear-gradient(#ffd43b,#fab005);color:#4a2c00}
+.row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:16px 0}
+/* التعلّم */
+.stagehead{display:flex;align-items:center;gap:12px;margin:4px 0 12px}
+.stagehead .em{font-size:44px}
+.stagehead h2{margin:0;font-size:23px;line-height:1.35}
+.stagehead small{opacity:.7;font-size:15px}
+.tabs{display:flex;gap:8px;margin-bottom:12px}
+.tabs button{flex:1;min-height:54px;border-radius:16px;background:#fff;font-weight:800;box-shadow:0 0 0 2px #0000001a inset}
+.tabs button[aria-pressed=true]{background:var(--b);color:#fff;box-shadow:0 5px 0 #0003}
+.card{background:var(--card);border-radius:var(--r);padding:14px 16px;margin:0 0 12px;box-shadow:0 5px 0 #0000001a,0 0 0 2px #0000000d inset;position:relative}
+.card .say{position:absolute;top:8px;inset-inline-end:8px;width:44px;height:44px;border-radius:50%;background:var(--soft);font-size:20px}
+.card.p{padding-inline-end:60px}
+.card.rule{background:linear-gradient(135deg,#fff9db,#fff);box-shadow:0 5px 0 #f0c419,0 0 0 2px #f0c41955 inset}
+.card.rule:before{content:'💡';font-size:26px;margin-inline-end:6px}
+.card.eg{background:#e7f5ff}
+.card.eg:before{content:'مثال';display:inline-block;background:#1c7ed6;color:#fff;border-radius:9px;padding:0 10px;font-size:15px;margin-inline-end:8px;font-weight:800}
+.card.word{display:flex;gap:10px;align-items:center;background:#f3f0ff}
+.card.word b{font-size:24px;color:#5f3dc4}
+.card.list ul{margin:6px 0 0;padding-inline-start:22px}
+.card.list li{margin:4px 0}
+.card h3{margin:0 0 4px;font-size:19px}
+.ayah{font-family:Mushaf,Naskh,serif;font-size:30px;line-height:2.1;text-align:center;background:linear-gradient(#fffdf5,#fff8e6);box-shadow:0 5px 0 #e9c46a,0 0 0 3px #e9c46a66 inset}
+.ayah .am{font-size:.8em;color:#9c6b00}
+.ayah .rec{display:block;font-family:Naskh;font-size:14px;opacity:.75;margin-top:4px}
+.card.en{background:#edf2ff;font-size:21px}
+.card.en .ar{display:block;direction:rtl;font-family:Naskh;font-size:16px;opacity:.75}
+.tablec{overflow:auto}
+.tablec table{border-collapse:collapse;width:100%;font-size:17px}
+.tablec td,.tablec th{border:2px solid #e9ecef;padding:6px 8px;text-align:center}
+.tablec th{background:var(--soft)}
+/* اللعب */
+.playtop{display:flex;align-items:center;gap:10px;margin:4px 0 10px}
+.prog{flex:1;height:18px;border-radius:12px;background:#e9ecef;overflow:hidden;box-shadow:0 0 0 2px #0000000f inset}
+.prog i{display:block;height:100%;background:linear-gradient(90deg,var(--b),var(--a));border-radius:12px;transition:width .4s}
+.qbox{background:#fff;border-radius:26px;padding:16px 16px 18px;box-shadow:0 7px 0 #0000001c,0 0 0 2px #0000000d inset;position:relative;min-height:300px}
+.qtag{display:inline-flex;gap:6px;align-items:center;background:var(--soft);border-radius:99px;padding:2px 12px;font-weight:800;font-size:15px;margin-bottom:6px}
+.qtext{font-size:23px;font-weight:700;line-height:1.7;margin:4px 0 14px;padding-inline-end:52px}
+.qtext.en,.opt.en{font-size:24px}
+.qbox .say{position:absolute;top:14px;inset-inline-end:14px;width:50px;height:50px;border-radius:50%;background:var(--soft);font-size:24px}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}
+.opt{min-height:66px;border-radius:18px;background:#fff;padding:10px 14px;font-weight:700;font-size:21px;box-shadow:0 6px 0 #0000002b,0 0 0 3px #0000001a inset;text-align:center;line-height:1.5;transition:transform .12s,background .2s}
+.opt:active{transform:translateY(4px)}
+.opt.ok{background:#d3f9d8;box-shadow:0 6px 0 #2b8a3e,0 0 0 3px #2b8a3e inset}
+.opt.no{background:#ffe3e3;box-shadow:0 6px 0 #c92a2a,0 0 0 3px #c92a2a inset;opacity:.75}
+.opt.hint{animation:glow 1s infinite}
+@keyframes glow{50%{box-shadow:0 6px 0 #2b8a3e,0 0 0 6px #69db7c inset;background:#ebfbee}}
+.shake{animation:shake .45s}
+@keyframes shake{20%{transform:translateX(-9px)}40%{transform:translateX(8px)}60%{transform:translateX(-6px)}80%{transform:translateX(4px)}}
+/* بالونات */
+.balloons{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;padding:8px 0 4px}
+.bal{width:min(44%,190px);min-height:150px;border-radius:50% 50% 46% 46%/55% 55% 45% 45%;color:#fff;font-weight:800;font-size:20px;padding:20px 12px;display:grid;place-items:center;position:relative;box-shadow:inset -12px -16px 0 #0000001f,inset 10px 10px 0 #ffffff3d;animation:float 3.2s ease-in-out infinite;text-shadow:0 2px 0 #0004;line-height:1.4}
+.bal:after{content:'';position:absolute;bottom:-26px;left:50%;width:2px;height:26px;background:#8888}
+.bal:nth-child(2){animation-delay:.6s}.bal:nth-child(3){animation-delay:1.2s}.bal:nth-child(4){animation-delay:1.8s}
+@keyframes float{50%{transform:translateY(-12px)}}
+.bal.ok{animation:pop .5s forwards}
+@keyframes pop{60%{transform:scale(1.25)}100%{transform:scale(0);opacity:0}}
+.bal.no{filter:grayscale(.8);opacity:.6}
+.bal.hint{outline:6px solid #69db7c;outline-offset:4px}
+/* صناديق */
+.chest{display:flex;flex-direction:column;align-items:center;gap:4px;padding:12px;border-radius:20px;background:linear-gradient(#a0522d,#7a3e1f);color:#fff;box-shadow:0 7px 0 #4a2511;font-weight:800;font-size:20px;min-height:90px;justify-content:center;text-align:center}
+.chest:before{content:'🔒';font-size:26px}
+.chest.ok{background:linear-gradient(#ffe066,#fab005);color:#4a2c00}.chest.ok:before{content:'💎'}
+.chest.no{opacity:.55}.chest.hint{outline:6px solid #69db7c;outline-offset:3px}
+/* صح وخطأ */
+.tf{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.tf .opt{min-height:120px;font-size:30px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.tf .opt span{font-size:52px;line-height:1}
+.tf .t{background:#ebfbee}.tf .f{background:#fff5f5}
+/* توصيل */
+.match{display:grid;grid-template-columns:1fr 1fr;gap:10px 26px;position:relative}
+.match .col{display:flex;flex-direction:column;gap:10px}
+.match .opt{min-height:60px;font-size:19px}
+.match .opt.sel{background:#fff3bf;box-shadow:0 6px 0 #f08c00,0 0 0 3px #f08c00 inset}
+.match .opt.done{opacity:.95}
+.mem{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.mem .opt{min-height:96px;font-size:18px;perspective:600px}
+.mem .opt.back{background:linear-gradient(135deg,var(--a),var(--b));color:transparent;text-shadow:none}
+.mem .opt.back:after{content:'❓';color:#fff;font-size:34px}
+/* ترتيب وإكمال */
+.slots{display:flex;flex-wrap:wrap;gap:8px;min-height:74px;padding:10px;border-radius:18px;background:#f1f3f5;box-shadow:0 0 0 3px #dee2e6 inset;margin-bottom:12px;align-items:center}
+.slots.train .opt{border-radius:14px 14px 22px 22px;background:#fff3bf}
+.slots.train .opt:after{content:'⚫ ⚫';display:block;font-size:11px;letter-spacing:8px;margin-top:2px}
+.slots .ph{opacity:.5;font-size:16px;padding:0 6px}
+.pool{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.pool .opt,.slots .opt{min-height:56px;padding:8px 14px;font-size:20px}
+.pool .opt.used{visibility:hidden}
+.sentence{font-size:24px;line-height:2.2;font-weight:700;margin:6px 0 14px}
+.blank{display:inline-block;min-width:110px;border-bottom:4px dashed var(--b);text-align:center;color:var(--b);padding:0 6px}
+.blank.ok{border-bottom-color:var(--ok);color:var(--ok);border-bottom-style:solid}
+/* السلال */
+.sortq{display:flex;justify-content:center;margin:8px 0 18px;min-height:76px}
+.sortq .opt{font-size:22px;padding:10px 24px;background:#fff9db;animation:float 2.6s infinite}
+.bins{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.bin{min-height:130px;border-radius:12px 12px 34px 34px;background:linear-gradient(#ffd8a8,#f59f00);box-shadow:0 7px 0 #b35c00;padding:10px;font-weight:800;font-size:19px;display:flex;flex-direction:column;align-items:center;gap:6px;color:#4a2c00}
+.bin:before{content:'🧺';font-size:34px}
+.bin .got{display:flex;flex-wrap:wrap;gap:4px;justify-content:center}
+.bin .got span{background:#fff;border-radius:9px;padding:0 8px;font-size:14px}
+.bin.hint{outline:6px solid #69db7c;outline-offset:3px}
+/* الأرقام */
+.numdisp{font-size:clamp(26px,7vw,42px);font-weight:900;text-align:center;min-height:72px;border-radius:18px;background:#f1f3f5;margin-bottom:12px;letter-spacing:3px;box-shadow:0 0 0 3px #dee2e6 inset;direction:ltr}
+.numdisp.ok{background:#d3f9d8}.numdisp.no{background:#ffe3e3}
+.pad{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;direction:ltr;max-width:460px;margin:0 auto}
+.pad button{min-height:62px;border-radius:16px;background:#fff;font-size:28px;font-weight:900;box-shadow:0 5px 0 #0003,0 0 0 2px #0000001a inset}
+.pad button:active{transform:translateY(3px)}
+.pad .k-ok{background:var(--ok);color:#fff}.pad .k-del{background:#ffe3e3}
+.expl{margin-top:14px;padding:10px 14px;border-radius:16px;background:#e7f5ff;font-size:18px;box-shadow:0 0 0 2px #74c0fc inset}
+.nextbar{position:fixed;inset:auto 0 0 0;z-index:40;padding:12px;display:flex;justify-content:center;background:linear-gradient(transparent,#fff 40%)}
+.nextbar .btn{min-width:240px}
+/* النتيجة */
+.result{text-align:center;padding:20px 8px}
+.result .big{font-size:90px;line-height:1.1;animation:pop2 .8s}
+@keyframes pop2{0%{transform:scale(.2) rotate(-20deg)}70%{transform:scale(1.15)}100%{transform:none}}
+.result .stars{font-size:62px}
+.result .stars span{display:inline-block;animation:pop2 .6s backwards}
+.result .stars span:nth-child(2){animation-delay:.25s}.result .stars span:nth-child(3){animation-delay:.5s}
+.result h2{margin:8px 0;font-size:28px}
+.feedback{position:fixed;top:40%;left:50%;transform:translate(-50%,-50%);z-index:60;font-size:34px;font-weight:900;background:#fff;border-radius:22px;padding:10px 26px;box-shadow:0 10px 0 #0002;pointer-events:none;animation:fb .9s forwards}
+@keyframes fb{0%{transform:translate(-50%,-50%) scale(.3)}20%{transform:translate(-50%,-50%) scale(1.1)}80%{opacity:1}100%{opacity:0;transform:translate(-50%,-70%)}}
+.conf{position:fixed;z-index:70;pointer-events:none;font-size:22px;top:-30px;animation:fall 1.6s linear forwards}
+@keyframes fall{to{transform:translateY(105vh) rotate(540deg)}}
+/* ملف الطالب */
+dialog{border:0;border-radius:26px;padding:18px;max-width:440px;width:92vw;box-shadow:0 20px 60px #0005}
+dialog::backdrop{background:#0006}
+dialog input{width:100%;font:inherit;font-size:22px;padding:10px 14px;border-radius:14px;border:3px solid #dee2e6;margin:8px 0}
+.avs{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:8px 0 14px}
+.avs button{aspect-ratio:1;border-radius:50%;font-size:28px;background:var(--bg)}
+.avs button[aria-pressed=true]{box-shadow:0 0 0 4px var(--a)}
+.foot{text-align:center;font-size:14px;opacity:.7;margin-top:30px}
+.toolbar{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:6px 0 14px}
+.toolbar .chip{min-height:40px;cursor:pointer}
+@media (max-width:520px){.qtext{font-size:21px}.opt{font-size:19px}.node{width:130px}.node .dot{width:76px;height:76px;font-size:32px}.ayah{font-size:26px}.bal{min-height:130px;font-size:18px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+body.calm .deco,body.calm .conf{display:none}
+</style></head>
+<body><main id="app"></main>
+<script>window.BOOK={"id":"socialp5","grade":"p5","subject":"social","edition":"الطبعة الحادية عشرة 1445هـ/2024م","units":[{"no":1,"title":"الوحدة الأولى: جغرافية وطننا العراق","lessons":[{"id":"u1-l1","title":"موقع وطننا العراق (عالمياً، إقليمياً، محلياً)","pages":"6-16","e":"🗺️","learn":[{"t":"p","x":"وطننا العراق أحد دول قارة آسيا، ويقع في الجزء الجنوبي الغربي منها. وهو أحد الدول العربية، ويحتل الجزء الشمالي الشرقي منها."},{"t":"list","title":"حدود العراق","items":["من الشمال: تركيا","من الشرق: إيران","من الغرب: سوريا والأردن","من الجنوب: الخليج العربي والكويت والسعودية"]},{"t":"list","title":"أهمية موقع العراق","items":["يقع في قلب العالم، وهو حلقة الوصل بين قارات العالم القديم: آسيا وأفريقيا وأوربا.","هو قديماً وحديثاً معبر لطرق النقل والتجارة الدولية."]},{"t":"rule","x":"يتكون وطننا العراق من ثماني عشرة (18) محافظة، وكل محافظة تتكون من أقضية ونواحٍ عدة. أصغر وحدة إدارية هي الناحية، وأكبرها المحافظة."},{"t":"word","w":"المحافظة","d":"وحدة إدارية لها خصائص جغرافية طبيعية وبشرية تميزها عن المحافظات الأخرى، وتضم أقضية ونواحي وقرى."},{"t":"p","x":"تختلف المحافظات في موقعها ومساحتها وطبيعة سطحها وعدد سكانها ونشاطها الاقتصادي. ومساحة المحافظة وحدودها قابلة للتغيير بالاتساع أو التقلص."},{"t":"rule","x":"خطوط الطول خطوط عمودية على شكل أنصاف دوائر، عددها 360 خطاً، نستفيد منها في تحديد التوقيتات بين الدول. دوائر العرض عددها 180 دائرة، نستفيد منها في تحديد نوع المناخ."},{"t":"rule","x":"الموقع الفلكي للعراق: بين خطي طول (38°-48°) شرقاً، أي شرق خط كرينتش، وبين دائرتي عرض (29°-37°) شمالاً، أي شمال خط الاستواء."},{"t":"p","x":"ينتمي العراق إلى الدول العربية التي تقع في الجانب الآسيوي، وبقية الدول العربية تقع في الجانب التابع لقارة أفريقيا. ورغم تنوع البيئة والعادات تبقى هويتنا العراقية واحدة."}],"q":[{"k":"mcq","q":"في أي قارة يقع وطننا العراق؟","o":["آسيا","أفريقيا","أوربا"],"a":0},{"k":"match","q":"صِل كل جهة بالدولة التي تحد العراق منها:","p":[["الشمال","تركيا"],["الشرق","إيران"],["الغرب","سوريا والأردن"],["الجنوب","الكويت والسعودية"]]},{"k":"tf","q":"يجاور وطننا العراق من جهة الشرق إيران.","a":true},{"k":"tf","q":"ينتمي العراق إلى الدول العربية التي تقع في الجانب الأفريقي.","a":false,"h":"العراق من الدول العربية في الجانب الآسيوي."},{"k":"mcq","q":"كم عدد محافظات وطننا العراق؟","o":["18","15","20"],"a":0},{"k":"mcq","q":"أصغر وحدة في التنظيم الإداري هي:","o":["الناحية","القضاء","المحافظة"],"a":0},{"k":"order","q":"رتّب الوحدات الإدارية من الأكبر إلى الأصغر:","o":["المحافظة","القضاء","الناحية"]},{"k":"fill","q":"يمتد وطننا العراق بين دائرتي عرض ___ شمالاً.","o":["29°-37°","38°-48°","10°-20°"],"a":0},{"k":"tf","q":"يمتد العراق بين خطي طول 38°-48° شرقاً.","a":true},{"k":"tf","q":"نستفيد من دوائر العرض في تحديد الاتجاهات.","a":false,"h":"نستفيد من دوائر العرض في تحديد نوع المناخ."},{"k":"match","q":"صِل كل خط بفائدته أو عدده:","p":[["خطوط الطول","تحديد التوقيتات"],["دوائر العرض","تحديد نوع المناخ"],["عدد خطوط الطول","360 خطاً"],["عدد دوائر العرض","180 دائرة"]]},{"k":"mcq","q":"يعد العراق حلقة الوصل بين قارات العالم القديم، وهي:","o":["آسيا وأفريقيا وأوربا","آسيا وأمريكا وأستراليا","أوربا وأمريكا وأفريقيا"],"a":0},{"k":"mcq","q":"يقع العراق بالنسبة إلى خط الاستواء:","o":["شماله","جنوبه","عليه"],"a":0},{"k":"tf","q":"مساحة المحافظة وحدودها قابلة للتغيير بالاتساع أو التقلص.","a":true}]},{"id":"u1-l2","title":"أسئلة الفصل الأول","pages":"17","e":"📝","learn":[{"t":"p","x":"نراجع في هذه الأسئلة موقع العراق وحدوده ومحافظاته وموقعه الفلكي."},{"t":"rule","x":"العراق: 18 محافظة، يحده من الشمال تركيا ومن الشرق إيران، ويمتد بين دائرتي عرض (29°-37°) شمالاً وخطي طول (38°-48°) شرقاً."}],"q":[{"k":"tf","q":"يجاور وطننا العراق من جهة الشرق إيران.","a":true},{"k":"tf","q":"ينتمي العراق إلى الدول العربية التي تقع في الجانب الأفريقي.","a":false},{"k":"tf","q":"رغم تنوع البيئة الجغرافية وتنوع العادات والتقاليد تبقى هويتنا واحدة على مر الزمن.","a":true},{"k":"tf","q":"يمتد العراق بين خطي طول 38°-48° شرقاً.","a":true},{"k":"tf","q":"نستفيد من دوائر العرض في تحديد الاتجاهات.","a":false},{"k":"fill","q":"عدد محافظات وطننا العراق ___ محافظة.","o":["18","16","12"],"a":0},{"k":"fill","q":"يجاور وطننا العراق من جهة الشمال ___.","o":["تركيا","الكويت","الأردن"],"a":0},{"k":"fill","q":"يطل العراق على الخليج العربي من خلال محافظة ___.","o":["البصرة","نينوى","الأنبار"],"a":0},{"k":"fill","q":"يمتد وطننا العراق بين خطي طول ___ شرقاً.","o":["38°-48°","29°-37°","20°-30°"],"a":0},{"k":"mcq","q":"من أهمية موقع العراق أنه:","o":["معبر لطرق النقل والتجارة الدولية","بعيد عن طرق التجارة","يقع في قارة أوربا"],"a":0}]},{"id":"u1-l3","title":"الظواهر الطبيعية: السطح (التضاريس)","pages":"18-25","e":"⛰️","learn":[{"t":"list","title":"الظواهر الطبيعية تشمل","items":["السطح","المناخ","النبات الطبيعي","الموارد المائية"]},{"t":"p","x":"امتداد العراق الكبير بين الشمال والجنوب والشرق والغرب أدى إلى تنوع تضاريسه: جبال وسهول وهضاب ومناطق متموجة. وساعد ذلك على تنوع النشاط الاقتصادي والثروات الطبيعية وتعدد المناطق السياحية."},{"t":"p","x":"المنطقة الجبلية: في القسم الشمالي الشرقي، وتشغل 6% من مساحة العراق. تمتد سلاسلها من الشمال الغربي إلى الجنوب الشرقي. أعلى سلسلة: جبال حصاروست، وأعلى قمة: هلكرد، وارتفاعها 3600 م."},{"t":"p","x":"من سهول المنطقة الجبلية: سهل السندي في محافظة دهوك، وسهل رانية وسهل شهرزور في محافظة السليمانية."},{"t":"p","x":"المنطقة المتموجة: جنوب المنطقة الجبلية، وتشغل 15% من مساحة العراق. من مرتفعاتها حمرين ومكحول وسنجار، وهي أقل ارتفاعاً من الجبال. ومن سهولها وهضابها: سهل مخمور وسهل أربيل وهضبتا كركوك والموصل."},{"t":"p","x":"السهل الرسوبي: في وسط العراق وجنوبه، ويشغل 24% من مساحته. سطحه منبسط وتربته خصبة ومياهه وافرة والتنقل فيه سهل. فيه الأنهار والبحيرات والأهوار، والنفط والغاز الطبيعي والمعادن."},{"t":"p","x":"الهضبة الغربية: في غرب العراق، وهي أكبر المناطق مساحة إذ تشغل 55%. أهم ما يميزها الطابع الصحراوي، وفيها الفوسفات والصخور التي تدخل في صناعة الإسمنت والزجاج."},{"t":"p","x":"المنطقة الجبلية فيها شلالات وينابيع وجداول، لذلك اختيرت مدينة أربيل عاصمة للسياحة العربية لعام 2014م. وتنتشر الأهوار في الأقسام الجنوبية ضمن السهل الرسوبي، وفيها الأسماك والطيور."}],"q":[{"k":"match","q":"صِل كل منطقة تضاريسية بنسبة مساحتها من العراق:","p":[["المنطقة الجبلية","6%"],["المنطقة المتموجة","15%"],["السهل الرسوبي","24%"],["الهضبة الغربية","55%"]]},{"k":"mcq","q":"أكبر المناطق التضاريسية في العراق مساحة هي:","o":["الهضبة الغربية","المنطقة الجبلية","السهل الرسوبي"],"a":0},{"k":"mcq","q":"أعلى قمة في سلسلة جبال حصاروست هي:","o":["هلكرد","حمرين","سنجار"],"a":0},{"k":"num","q":"كم متراً يبلغ ارتفاع قمة هلكرد؟","a":"3600"},{"k":"tf","q":"يرمز اللون البني في خريطة التضاريس إلى المنطقة الجبلية.","a":true},{"k":"tf","q":"تقع المنطقة المتموجة إلى الشمال من المنطقة الجبلية.","a":false,"h":"تقع المنطقة المتموجة إلى الجنوب من المنطقة الجبلية."},{"k":"tf","q":"يعد الطابع الصحراوي من أهم الظواهر الطبيعية المميزة للهضبة الغربية.","a":true},{"k":"tf","q":"تنتشر الأهوار في الأقسام الشمالية من العراق.","a":false,"h":"تنتشر الأهوار في الأقسام الجنوبية ضمن السهل الرسوبي."},{"k":"sort","q":"صنّف حسب المنطقة التي تقع فيها:","bins":["المنطقة الجبلية","المنطقة المتموجة"],"items":[["سهل السندي",0],["سهل شهرزور",0],["سهل رانية",0],["مرتفعات حمرين",1],["سهل مخمور",1],["هضبة الموصل",1]]},{"k":"mcq","q":"لماذا يعد السهل الرسوبي من أهم المناطق التضاريسية؟","o":["لانبساط سطحه وخصوبة تربته ووفرة مياهه","لكثرة جباله العالية","لطابعه الصحراوي"],"a":0},{"k":"fill","q":"اختيرت مدينة ___ عاصمة للسياحة العربية لعام 2014م.","o":["أربيل","البصرة","الموصل"],"a":0},{"k":"mcq","q":"من الثروات الاقتصادية في الهضبة الغربية:","o":["الفوسفات","الأسماك","الغابات"],"a":0},{"k":"fill","q":"تمتد السلاسل الجبلية من الشمال الغربي إلى ___.","o":["الجنوب الشرقي","الشمال الشرقي","الغرب"],"a":0}]},{"id":"u1-l4","title":"الظواهر الطبيعية: المناخ والنبات الطبيعي","pages":"25-30","e":"🌦️","learn":[{"t":"p","x":"تنوع سطح العراق أدى إلى اختلاف مناخه. المناطق الشمالية معتدلة المناخ ووفيرة الأمطار مقارنة بالوسط والجنوب، لذلك يسافر إليها الناس صيفاً للراحة."},{"t":"rule","x":"درجة الحرارة من عناصر المناخ الرئيسة، تختلف من منطقة إلى أخرى ومن شهر إلى آخر ومن فصل إلى آخر، وهي أكثر اعتدالاً صيفاً في المناطق الجبلية."},{"t":"rule","x":"الأمطار من عناصر المناخ الرئيسة، يزداد سقوطها في المناطق الجبلية، ويقتصر سقوطها في العراق على فصل الشتاء."},{"t":"list","title":"الأقاليم المناخية في العراق","items":["مناخ البحر المتوسط","المناخ شبه الصحراوي (السهوب)","المناخ الصحراوي الحار"]},{"t":"word","w":"النبات الطبيعي","d":"النبات الذي ينمو دون تدخل الإنسان في إنباته."},{"t":"list","title":"أقسام النبات الطبيعي في العراق","items":["نباتات المناطق الجبلية: غابات وأشجار، أكثف مناطق العراق إنباتاً، أهمها البلوط واللوز والجوز والصنوبر.","نباتات الحشائش القصيرة: في الأراضي المتموجة وشرق السهل الرسوبي، من أهم مناطق الرعي.","نباتات ضفاف الأنهار: قرب الأهوار والمستنقعات والأنهار، أهمها الصفصاف والقصب والبردي.","نباتات المنطقة الصحراوية: في الهضبة الغربية، تتحمل الجفاف والحرارة، أهمها الشوك والعاقول والصبار."]},{"t":"list","title":"أهمية النبات الطبيعي","items":["يلطف الجو.","يمنع انجراف التربة.","يدخل في بعض الصناعات الغذائية والصناعية.","يعطي جمالاً للبيئة.","يستخدم لرعي الحيوانات."]}],"q":[{"k":"tf","q":"يتركز سقوط الأمطار في وطننا العراق في فصل الصيف.","a":false,"h":"يقتصر سقوط الأمطار في العراق على فصل الشتاء."},{"k":"mcq","q":"أين يزداد سقوط الأمطار في العراق؟","o":["في المناطق الجبلية","في الهضبة الغربية","في السهل الرسوبي"],"a":0},{"k":"mcq","q":"كم إقليماً مناخياً يقسم إليه العراق؟","o":["ثلاثة","اثنان","خمسة"],"a":0,"h":"مناخ البحر المتوسط، والمناخ شبه الصحراوي (السهوب)، والمناخ الصحراوي الحار."},{"k":"mcq","q":"النبات الطبيعي هو النبات الذي:","o":["ينمو دون تدخل الإنسان","يزرعه الفلاح","ينمو في البيوت"],"a":0},{"k":"sort","q":"صنّف النباتات حسب منطقتها:","bins":["المناطق الجبلية","ضفاف الأنهار","المنطقة الصحراوية"],"items":[["البلوط",0],["الجوز",0],["الصفصاف",1],["البردي",1],["العاقول",2],["الصبار",2]]},{"k":"mcq","q":"أكثف مناطق العراق إنباتاً هي:","o":["المناطق الجبلية","المنطقة الصحراوية","الهضبة الغربية"],"a":0},{"k":"tf","q":"منطقة الحشائش القصيرة من أهم مناطق الرعي.","a":true},{"k":"tf","q":"النبات الطبيعي يساعد على انجراف التربة.","a":false,"h":"النبات الطبيعي يمنع انجراف التربة."},{"k":"fill","q":"تكون درجة الحرارة أكثر اعتدالاً في الصيف في المناطق ___.","o":["الجبلية","الجنوبية","الصحراوية"],"a":0},{"k":"mcq","q":"لماذا تتحمل نباتات الهضبة الغربية الظروف القاسية؟","o":["لقلة الأمطار وارتفاع الحرارة هناك","لكثرة الأنهار هناك","لبرودة الجو هناك"],"a":0},{"k":"tf","q":"يسافر كثير من الناس إلى المناطق الشمالية صيفاً لاعتدال مناخها.","a":true}]},{"id":"u1-l5","title":"الظواهر الطبيعية: الموارد المائية","pages":"31-33","e":"💧","learn":[{"t":"p","x":"المياه المصدر الأساسي للحياة، وقد ذكر الله عز وجل أهميتها في آيات قرآنية كثيرة."},{"t":"list","title":"مصادر المياه في العراق","items":["مياه الأمطار والثلوج: تسقط في الشتاء، وتزداد كلما اتجهنا نحو الشمال والشمال الشرقي.","المياه السطحية: تجري على سطح الأرض، مثل الأنهار والروافد والبحيرات والأهوار.","المياه الجوفية: مخزونة في باطن الأرض، وتخرج على شكل آبار وعيون."]},{"t":"p","x":"نهر دجلة: ينبع من جنوب شرق تركيا، ويدخل العراق عند قرية فيشخابور. روافده من الجانب الأيسر: الخابور والزاب الكبير والزاب الصغير والعظيم وديالى."},{"t":"p","x":"نهر الفرات: ينبع من شرق تركيا، ويدخل العراق عند مدينة حصيبة في القائم بمحافظة الأنبار، ويجري نحو الجنوب الشرقي."},{"t":"rule","x":"يلتقي دجلة والفرات في القرنة شمال مدينة البصرة ليكونا شط العرب، وطوله 190 كيلومتراً وعرضه 2 كيلومتر."},{"t":"p","x":"من البحيرات: الثرثار والحبانية والرزازة ودوكان، وهي لخزن المياه ومناطق سياحية. والأهوار والمستنقعات اليوم محميات طبيعية."},{"t":"list","title":"مشاكل المياه","items":["عوامل طبيعية: قلة الأمطار وزيادة التبخر بسبب ارتفاع الحرارة.","عوامل بشرية: بناء الدول المجاورة سدوداً كثيرة على دجلة والفرات."]},{"t":"list","title":"للمحافظة على المياه","items":["ترشيد الاستهلاك وعدم الإسراف.","عدم إلقاء النفايات في الأنهار والبحيرات.","عدم سقي الحدائق بمياه الشرب، واستخدام وسائل السقي الصحيحة."]}],"q":[{"k":"mcq","q":"يدخل نهر دجلة أراضي العراق عند:","o":["قرية فيشخابور","مدينة حصيبة","القرنة"],"a":0},{"k":"mcq","q":"يدخل نهر الفرات أراضي العراق عند:","o":["مدينة حصيبة في القائم","قرية فيشخابور","مدينة البصرة"],"a":0},{"k":"fill","q":"يلتقي دجلة والفرات في ___ ليكونا شط العرب.","o":["القرنة","الموصل","الرمادي"],"a":0},{"k":"num","q":"كم كيلومتراً يبلغ طول شط العرب؟","a":"190"},{"k":"sort","q":"صنّف حسب نوعها:","bins":["روافد نهر دجلة","بحيرات"],"items":[["الزاب الكبير",0],["ديالى",0],["العظيم",0],["الثرثار",1],["الحبانية",1],["الرزازة",1]]},{"k":"match","q":"صِل كل مصدر مياه بما يناسبه:","p":[["الأمطار والثلوج","تسقط في الشتاء"],["المياه السطحية","تجري على سطح الأرض"],["المياه الجوفية","تخرج آباراً وعيوناً"]]},{"k":"tf","q":"تزداد كميات الأمطار والثلوج كلما اتجهنا نحو الجنوب.","a":false,"h":"تزداد كلما اتجهنا نحو الشمال والشمال الشرقي."},{"k":"tf","q":"إنشاء الدول المجاورة للسدود على دجلة والفرات من العوامل البشرية لمشاكل المياه.","a":true},{"k":"tf","q":"سقي الحدائق بالمياه الصالحة للشرب سلوك صحيح.","a":false},{"k":"mcq","q":"أي سلوك يحافظ على المياه؟","o":["إغلاق صنبور المياه بعد الاستعمال","إلقاء النفايات في الأنهار","غسل السيارات بمياه الشرب"],"a":0},{"k":"tf","q":"تعد الأهوار والمستنقعات الآن من المحميات الطبيعية في العراق.","a":true},{"k":"fill","q":"تصب روافد نهر دجلة فيه من الجانب ___.","o":["الأيسر","الأيمن"],"a":0}]},{"id":"u1-l6","title":"الظواهر البشرية والنشاط الاقتصادي: السكان والزراعة","pages":"34-36","e":"🌾","learn":[{"t":"rule","x":"توزيع السكان: توزيع عدد السكان على مناطق العراق، وتؤثر فيه عوامل طبيعية وأخرى بشرية. وأهم أسباب زيادة السكان: زيادة الولادات والهجرة."},{"t":"p","x":"لا يتوزع السكان بالتساوي، فهم يتركزون في السهول ولا سيما ضفاف الأنهار (السهل الرسوبي)، لانبساط الأرض وملاءمتها للزراعة ووجود المياه والثروات."},{"t":"p","x":"للزراعة مكانة مهمة، فهي توفر الغذاء للسكان والمواد الأولية للصناعة. وأغلب أراضي العراق تصلح للزراعة إذا توافرت المياه والتربة الخصبة."},{"t":"list","title":"أهم المحاصيل الزراعية","items":["القمح والشعير","الرز","الذرة","التمور","القطن","التبغ","قصب السكر","الفواكه والخضروات"]},{"t":"p","x":"الثروة الحيوانية توفر اللحوم والحليب والبيض، وتدخل منتجاتها في صناعة الجلود والأسمدة. وتشمل الأغنام والأبقار والماعز والجاموس والجمال وحيوانات الركوب والدواجن والأسماك."}],"q":[{"k":"mcq","q":"من أهم أسباب الزيادة السكانية:","o":["زيادة الولادات والهجرة","قلة الأمطار","بناء السدود"],"a":0},{"k":"tf","q":"يتوزع السكان بالتساوي على جميع مناطق العراق.","a":false,"h":"يتركز السكان في السهول ولا سيما ضفاف الأنهار."},{"k":"mcq","q":"أين يتركز السكان في العراق أكثر؟","o":["في السهل الرسوبي على ضفاف الأنهار","في الهضبة الغربية","في قمم الجبال"],"a":0},{"k":"tf","q":"توفر الزراعة المواد الأولية التي تدخل في الصناعة.","a":true},{"k":"sort","q":"صنّف ما يأتي:","bins":["محاصيل زراعية","ثروة حيوانية"],"items":[["القمح",0],["التمور",0],["القطن",0],["الجاموس",1],["الدواجن",1],["الأسماك",1]]},{"k":"mcq","q":"تصلح أغلب أراضي العراق للزراعة إذا توافرت:","o":["المياه والتربة الخصبة","الجبال والثلوج","الرمال"],"a":0},{"k":"fill","q":"تدخل بعض منتجات الثروة الحيوانية في الصناعات ___ والأسمدة.","o":["الجلدية","النفطية","الزجاجية"],"a":0},{"k":"tf","q":"تنتشر الثروة الحيوانية في محافظات العراق جميعاً.","a":true},{"k":"mcq","q":"أي مما يأتي ليس من المحاصيل التي ذكرها الكتاب؟","o":["البن","قصب السكر","التبغ"],"a":0}]},{"id":"u1-l7","title":"الظواهر البشرية والنشاط الاقتصادي: الثروات والصناعة والنقل والسياحة","pages":"37-39","e":"🛢️","learn":[{"t":"p","x":"يحتل العراق مرتبة متقدمة في إنتاج النفط واحتياطه في العالم، وتتوزع حقوله في أغلب المحافظات."},{"t":"list","title":"حقول النفط","items":["الشمالية: بابا كركر وباي حسن وجمبور وعين زالة وبطمة والقيارة","الجنوبية: الرميلة والزبير والفكة ومجنون","الوسطى: الأحدب وبدرة ونفط خانة"]},{"t":"p","x":"من مشتقات النفط: البنزين والغاز الطبيعي والنفط الأبيض وزيت الغاز. ومن المصافي: مصفى الدورة في بغداد، ومصفى البصرة، ومصفى بيجي في صلاح الدين."},{"t":"list","title":"موارد معدنية أخرى","items":["الغاز الطبيعي: في الحقول القريبة من النفط، يدخل في الصناعات الكيمياوية والبتروكيمياوية.","الكبريت: للأسمدة والأدوية والورق، أهم حقوله المشراق في نينوى.","الفوسفات: للأسمدة الفوسفاتية، في عكاشات بالهضبة الغربية.","الحديد والنحاس والزئبق."]},{"t":"list","title":"الصناعات","items":["الغذائية","الإنشائية","المعدنية","الكيمياوية","الغزل والنسيج","الكهربائية والدوائية وغيرها"]},{"t":"list","title":"طرق النقل","items":["البرية: طرق السيارات والسكك الحديد.","المائية: النهرية (داخلية) في دجلة والفرات وشط العرب، والبحرية (خارجية) عبر موانئ أم قصر والمعقل والبصرة.","الجوية: مطارات بغداد وأربيل والبصرة والنجف الأشرف."]},{"t":"p","x":"من المصايف: صلاح الدين وسولاف وبيخال وشقلاوة ودوكان والحبانية. والسياحة الدينية لزيارة العتبات المقدسة أصبحت مورداً اقتصادياً بعد النفط، في النجف الأشرف وكربلاء المقدسة وبغداد وسامراء."}],"q":[{"k":"sort","q":"صنّف حقول النفط:","bins":["الحقول الشمالية","الحقول الجنوبية","الحقول الوسطى"],"items":[["بابا كركر",0],["عين زالة",0],["الرميلة",1],["مجنون",1],["الأحدب",2],["نفط خانة",2]]},{"k":"tf","q":"تنتشر حقول الكبريت في محافظة واسط.","a":false,"h":"أهم مناطق إنتاج الكبريت في محافظة نينوى، ومنها حقل المشراق."},{"k":"mcq","q":"أين تقع مناطق إنتاج الفوسفات؟","o":["عكاشات في الهضبة الغربية","المشراق في نينوى","القرنة في البصرة"],"a":0},{"k":"match","q":"صِل كل مصفى بمكانه:","p":[["مصفى الدورة","بغداد"],["مصفى بيجي","صلاح الدين"],["مصفى البصرة","البصرة"]]},{"k":"mcq","q":"من موانئ العراق المطلة على الخليج العربي:","o":["ميناء أم قصر","ميناء القائم","ميناء دهوك"],"a":0},{"k":"tf","q":"الطرق البحرية تسمى طرق النقل المائية الخارجية.","a":true},{"k":"tf","q":"الطرق النهرية في دجلة والفرات وشط العرب تسمى طرق النقل المائية الخارجية.","a":false,"h":"الطرق النهرية تسمى طرق النقل المائية الداخلية."},{"k":"fill","q":"يدخل الكبريت في صناعة الأسمدة والأدوية و___.","o":["الورق","الزجاج","النسيج"],"a":0},{"k":"mcq","q":"أي مما يأتي من المصايف في العراق؟","o":["شقلاوة","عكاشات","الرميلة"],"a":0},{"k":"tf","q":"أصبحت السياحة الدينية مورداً اقتصادياً بعد النفط.","a":true},{"k":"mcq","q":"نستخدم الطائرات أو البواخر عندما تكون المسافة:","o":["طويلة","قصيرة جداً","داخل البيت"],"a":0},{"k":"fill","q":"يدخل الغاز الطبيعي في الصناعات الكيمياوية و___.","o":["البتروكيمياوية","الجلدية","الغذائية"],"a":0}]},{"id":"u1-l8","title":"أسئلة الفصل الثاني","pages":"40","e":"📝","learn":[{"t":"p","x":"نراجع تضاريس العراق ومناخه ونباته الطبيعي وموارده المائية ونشاطه الاقتصادي."},{"t":"rule","x":"الجبلية 6%، المتموجة 15%، السهل الرسوبي 24%، الهضبة الغربية 55% من مساحة العراق."}],"q":[{"k":"tf","q":"يرمز اللون البني في الخريطة إلى المنطقة الجبلية.","a":true},{"k":"tf","q":"تقع المنطقة المتموجة إلى الشمال من المنطقة الجبلية.","a":false},{"k":"tf","q":"يعد الطابع الصحراوي من أهم الظواهر الطبيعية المميزة للهضبة الغربية.","a":true},{"k":"tf","q":"تنتشر الأهوار في الأقسام الشمالية من العراق.","a":false},{"k":"tf","q":"يتركز سقوط الأمطار في وطننا العراق في فصل الصيف.","a":false},{"k":"tf","q":"تنتشر حقول الكبريت في محافظة واسط.","a":false},{"k":"fill","q":"تشكل منطقة الهضبة الغربية حوالي ___ من مساحة العراق الكلية.","o":["55%","24%","6%"],"a":0},{"k":"fill","q":"تعد سلسلة جبال ___ أعلى سلسلة جبلية في العراق.","o":["حصاروست","حمرين","سنجار"],"a":0},{"k":"fill","q":"تنتشر في المنطقة الجبلية سهول كثيرة أشهرها سهل ___.","o":["السندي","مخمور","أربيل"],"a":0},{"k":"sort","q":"صنّف ما يأتي:","bins":["أهمية النبات الطبيعي","حلول للمحافظة على المياه"],"items":[["يلطف الجو",0],["يمنع انجراف التربة",0],["يعطي جمالاً للبيئة",0],["ترشيد الاستهلاك",1],["عدم رمي النفايات في الأنهار",1],["عدم السقي بمياه الشرب",1]]}]}]},{"no":2,"title":"الوحدة الثانية: تاريخنا.. حضارتنا.. هويتنا (١)","lessons":[{"id":"u2-l1","title":"بلاد الرافدين .. وطني","pages":"42-44","e":"🏺","learn":[{"t":"p","x":"عُرف وطننا العراق بأسماء عديدة، منها: بلاد الرافدين، وأرض بابل، وبلاد ما بين النهرين. وعُرف في العصور الإسلامية بأرض السواد لكثافة زراعته وكثرة خضرته."},{"t":"list","title":"أسماء أجزاء العراق قديماً","items":["الجزء الجنوبي: بلاد سومر (في العصر السومري)","الجزء الأوسط والجنوبي: بلاد سومر وأكد","الجزء الشمالي: بلاد آشور"]},{"t":"rule","x":"ارتبط اسم العراق بنهري دجلة والفرات حتى قيل إن بلادنا هبة الرافدين."},{"t":"p","x":"أرض العراق خصبة صالحة للزراعة، فاستوطنها الإنسان منذ أقدم الأزمان، وأنتج عليها حضارات عديدة: السومرية والأكدية والبابلية والآشورية والإسلامية."}],"q":[{"k":"mcq","q":"عُرف العراق في العصور الإسلامية باسم:","o":["أرض السواد","بلاد آشور","بلاد سومر"],"a":0},{"k":"fill","q":"سُمي العراق أرض السواد لكثافة ___ وكثرة خضرته.","o":["زراعته","سكانه","جباله"],"a":0},{"k":"match","q":"صِل كل جزء من العراق باسمه قديماً:","p":[["الجزء الجنوبي","بلاد سومر"],["الوسط والجنوب","بلاد سومر وأكد"],["الجزء الشمالي","بلاد آشور"]]},{"k":"tf","q":"قيل إن العراق هبة الرافدين دجلة والفرات.","a":true},{"k":"tf","q":"أطلق اسم بلاد آشور على الجزء الجنوبي من العراق.","a":false,"h":"بلاد آشور هو اسم الجزء الشمالي."},{"k":"sort","q":"صنّف ما يأتي:","bins":["أسماء للعراق","حضارات عراقية"],"items":[["بلاد الرافدين",0],["أرض بابل",0],["بلاد ما بين النهرين",0],["السومرية",1],["الأكدية",1],["الآشورية",1]]},{"k":"mcq","q":"لماذا استوطن الإنسان العراقي أرضه منذ أقدم الأزمان؟","o":["لأنها خصبة صالحة للزراعة","لأنها صحراء","لأنها جبلية كلها"],"a":0},{"k":"order","q":"رتّب الحضارات العراقية كما وردت في الكتاب من الأقدم:","o":["السومرية","الأكدية","البابلية","الآشورية","الإسلامية"]}]},{"id":"u2-l2","title":"العراقيون أول من اخترع الكتابة والتدوين","pages":"45-46","e":"📜","learn":[{"t":"rule","x":"سكان العراق أول من اخترع الكتابة وتدوين الأخبار والأحداث التاريخية."},{"t":"p","x":"ظهرت البدايات الأولى للكتابة في المعابد، حين احتاجوا إلى وسيلة لتدوين واردات المعابد وأملاكها."},{"t":"word","w":"الرُّقُم الطينية","d":"لوحات صغيرة من الطين الطري كتب عليها العراقي القديم، لأن الورق لم يكن معروفاً والصخور يصعب النقش عليها."},{"t":"word","w":"الكتابة المسمارية","d":"كتابة بقلم مثلث الرأس، نهاياتها تشبه المسامير."},{"t":"word","w":"الأختام الأسطوانية","d":"أسطوانات من الحجر طولها بين 2 سم و3.5 سم، منقوشة بصورة معكوسة، إذا دُحرجت على الطين الطري تركت الصورة الأصلية."},{"t":"p","x":"يُحفر على الختم منظر لمجموعات من الآلهة أو البشر أو الحيوانات، وقد يُكتب عليه اسم صاحبه وألقابه، ويعلق بخيط حول الرقبة أو المعصم. واستخدمه بعضهم حلياً في القلائد والأساور."}],"q":[{"k":"mcq","q":"أول من اخترع الكتابة هم:","o":["سكان العراق","سكان أوربا","سكان أمريكا"],"a":0},{"k":"mcq","q":"أين ظهرت البدايات الأولى للكتابة؟","o":["في المعابد","في الأسواق","في السفن"],"a":0},{"k":"fill","q":"كتب العراقيون القدماء على لوحات من الطين الطري تسمى ___.","o":["الرقم الطينية","الأختام","المسلات"],"a":0},{"k":"tf","q":"سميت الكتابة المسمارية بهذا الاسم لأن نهاياتها تشبه المسامير.","a":true},{"k":"tf","q":"كان الورق معروفاً عند العراقيين القدماء فكتبوا عليه.","a":false,"h":"لم يكن الورق معروفاً، فكتبوا على الرقم الطينية."},{"k":"mcq","q":"صُنعت الأختام الأسطوانية من:","o":["الحجر","الخشب","الحديد"],"a":0},{"k":"tf","q":"قد يكتب على الختم الأسطواني اسم صاحبه وألقابه.","a":true},{"k":"mcq","q":"كان القلم الذي كتب به العراقي القديم:","o":["مثلث الرأس","دائري الرأس","بلا رأس"],"a":0},{"k":"order","q":"رتّب خطوات استعمال الختم الأسطواني:","o":["نقش الصورة معكوسة على الحجر","دحرجة الختم على الطين الطري","ظهور طبعة الصورة الأصلية"]},{"k":"match","q":"صِل كل اختراع بما يناسبه:","p":[["الرقم الطينية","لوحات من الطين الطري"],["الكتابة المسمارية","رؤوس تشبه المسامير"],["الختم الأسطواني","أسطوانة حجرية منقوشة"]]}]},{"id":"u2-l3","title":"العراق مهد القوانين والتشريعات","pages":"47-48","e":"⚖️","learn":[{"t":"p","x":"ابتكر العراقيون القدماء شرائع وقوانين من أقدم الشرائع في التاريخ، وشملت نواحي الحياة الاقتصادية والسياسية والاجتماعية والدينية."},{"t":"list","title":"تؤكد هذه الشرائع على","items":["وجود مجتمع مزدهر ومنظم يسوده النظام والقانون.","احترام العراقيين القدماء للطقوس الدينية.","الإيمان بقيم العدالة وحماية الضعفاء واحترام المرأة والطفولة."]},{"t":"p","x":"أشهرها شريعة الملك البابلي حمورابي: لنشر العدل ومكافحة الفساد، ومنع القوي من اضطهاد الضعيف. وكانت غرامة السارق من أموال المعابد أو المال العام تصل إلى ثلاثين ضعفاً."},{"t":"rule","x":"نقش حمورابي شريعته المؤلفة من (282) مادة قانونية على مسلة من الحجر الأسود، باللغة البابلية وبالخط المسماري."},{"t":"p","x":"في أعلى المسلة نحت يمثل حمورابي واقفاً أمام إله الشمس (شمش) يتسلم الشرائع ورموز العدل. وتعد قوانين حمورابي من أنضج القوانين العراقية القديمة وأكملها."},{"t":"p","x":"صدر الدستور العراقي عام 2005م."}],"q":[{"k":"mcq","q":"من أشهر الشرائع العراقية القديمة شريعة:","o":["حمورابي","المنصور","المعتصم"],"a":0},{"k":"num","q":"كم مادة قانونية تضم شريعة حمورابي؟","a":"282"},{"k":"mcq","q":"على أي شيء نقش حمورابي شريعته؟","o":["مسلة من الحجر الأسود","رقم طيني صغير","جدار معبد"],"a":0},{"k":"fill","q":"كُتبت شريعة حمورابي باللغة البابلية وبالخط ___.","o":["المسماري","الكوفي","العربي"],"a":0},{"k":"tf","q":"كان حمورابي ملكاً بابلياً.","a":true},{"k":"tf","q":"كانت غرامة السارق في شريعة حمورابي تصل إلى ثلاثين ضعفاً من قيمة المال المسروق.","a":true},{"k":"tf","q":"هدفت شريعة حمورابي إلى أن يضطهد القوي الضعيف.","a":false,"h":"هدفت إلى منع القوي من اضطهاد الضعيف."},{"k":"mcq","q":"يظهر حمورابي في أعلى المسلة واقفاً أمام:","o":["إله الشمس شمش","الخليفة المنصور","ملك آشوري"],"a":0},{"k":"sort","q":"صنّف ما يأتي:","bins":["مما أكدت عليه الشرائع العراقية","ليس منها"],"items":[["حماية الضعفاء",0],["احترام المرأة والطفولة",0],["مجتمع يسوده القانون",0],["نشر الفساد",1],["سرقة المال العام",1]]},{"k":"mcq","q":"صدر الدستور العراقي عام:","o":["2005م","1948م","2013م"],"a":0}]},{"id":"u2-l4","title":"بلادنا مهد الديانات والمعابد","pages":"49-52","e":"🛕","learn":[{"t":"p","x":"بلادنا من أقدم البلدان التي ظهرت فيها الديانات وأنشئت فيها المعابد. وكان لكل مدينة سومرية معبد خاص بها."},{"t":"word","w":"الزقورات","d":"أماكن مرتفعة تُقام عليها المعابد لحمايتها من الفيضانات، يُصعد إليها بسلالم عريضة من الطابوق الكبير."},{"t":"p","x":"المعبد من أقدم المباني، وتركزت حوله أولى المستوطنات، وأصبح مركز القرية أو المدينة ومدار الحياة الدينية والاقتصادية والاجتماعية."},{"t":"list","title":"نوعا المعابد","items":["المعابد الكبيرة (معابد الدولة): واسعة كثيرة الغرف والكهنة والعمال.","المعابد الصغيرة: لعبادة إله واحد، وقد لا تتعدى مساحة بيت عادي."]},{"t":"p","x":"تذكر المصادر وجود (153) معبداً كبيراً في مدينة بابل وحدها. وبيوت العبادة (المنادي) للصابئة المندائيين من القصب والطين على ضفاف الأنهر، والديانة المندائية من أقدم الديانات التوحيدية في جنوب العراق."},{"t":"list","title":"كانت المعابد أيضاً","items":["تملك أراضي زراعية واسعة يعمل فيها مئات الفلاحين والصناع.","تملك محلات للحياكة وصنع المنسوجات وطحن الحبوب.","مراكز للعمل والإنتاج والتعليم (المدارس)."]},{"t":"p","x":"نص الدستور العراقي في المادة (2) على الحفاظ على الهوية الإسلامية لغالبية الشعب، وضمان الحقوق الدينية للجميع كالمسيحيين والإيزيديين والصابئة المندائيين. ونص في المادة (14) على المساواة أمام القانون، وفي المادة (16) على تكافؤ الفرص."},{"t":"p","x":"عهد الإمام علي بن أبي طالب (عليه السلام) لواليه على مصر مالك الأشتر يؤكد المساواة، ومن قوله فيه: «الناس صنفان إما أخ لك في الدين وإما نظير لك في الخلق». وقد سبق الإعلان العالمي لحقوق الإنسان (1948م) بمئات السنين."}],"q":[{"k":"mcq","q":"الأماكن المرتفعة التي أقيمت عليها المعابد تسمى:","o":["الزقورات","المنادي","المسلات"],"a":0},{"k":"mcq","q":"لماذا بُنيت المعابد على أماكن مرتفعة؟","o":["لحمايتها من الفيضانات","لتكون قريبة من الجبال","لتبرد في الصيف"],"a":0},{"k":"num","q":"كم معبداً كبيراً تذكر المصادر الأثرية في مدينة بابل وحدها؟","a":"153"},{"k":"tf","q":"المعابد الصغيرة اختصت بعبادة إله واحد فقط.","a":true},{"k":"tf","q":"الديانة المندائية من أقدم الديانات التوحيدية التي انتشرت في جنوب العراق.","a":true},{"k":"fill","q":"بيوت العبادة للصابئة المندائيين تسمى ___.","o":["المنادي","الزقورات","الخطط"],"a":0},{"k":"sort","q":"صنّف وظائف المعابد:","bins":["دينية","اقتصادية"],"items":[["العبادة",0],["إقامة الطقوس الدينية",0],["زراعة الأراضي",1],["الحياكة وصنع المنسوجات",1],["طحن الحبوب",1]]},{"k":"tf","q":"كانت المعابد أماكن للعبادة فقط.","a":false,"h":"كانت أيضاً مراكز للعمل والإنتاج والتعليم."},{"k":"match","q":"صِل كل مادة من الدستور العراقي بمضمونها:","p":[["المادة (2)","الحقوق الدينية للجميع"],["المادة (14)","المساواة أمام القانون"],["المادة (16)","تكافؤ الفرص"]]},{"k":"mcq","q":"كتب الإمام علي (عليه السلام) عهده المشهور لواليه على مصر:","o":["مالك الأشتر","سعد بن أبي وقاص","هاني بن عروة"],"a":0},{"k":"mcq","q":"أقرت الأمم المتحدة الإعلان العالمي لحقوق الإنسان سنة:","o":["1948م","2005م","1958م"],"a":0}]},{"id":"u2-l5","title":"أسئلة الفصل الأول","pages":"53","e":"📝","learn":[{"t":"p","x":"نراجع أسماء العراق وحضاراته، واختراع الكتابة، وشريعة حمورابي، والمعابد."},{"t":"rule","x":"العراقيون أول من اخترع الكتابة، واستخدموا الرقم الطينية بدلاً من الورق، وصنعوا الأختام الأسطوانية."}],"q":[{"k":"match","q":"صِل كل جملة بما يناسبها:","p":[["العراق","هبة الرافدين"],["على أرض بابل","قامت الحضارة البابلية"],["من أشهر الحضارات القديمة","السومرية والبابلية"],["عُرف وسط العراق وجنوبه","ببلاد سومر وأكد"]]},{"k":"fill","q":"استخدم العراقيون القدماء ___ بدلاً من الورق في كتابة أخبارهم.","o":["الرقم الطينية","الحجارة الكبيرة","جلود الحيوانات"],"a":0},{"k":"fill","q":"نستفيد من الكتابة في ___ أحداث تاريخنا والحفاظ على تراثنا.","o":["تدوين","نسيان","إخفاء"],"a":0},{"k":"mcq","q":"لماذا يشتغل عدد كبير من العمال والفلاحين في المعابد القديمة؟","o":["لأن المعابد تملك أراضي زراعية ومحلات صناعية","لأن المعابد كانت قصوراً للملوك","لأنها كانت أسواقاً"],"a":0},{"k":"match","q":"صِل كل مكوّن بمكان عبادته:","p":[["المسلمون","المسجد"],["الصابئة المندائيون","المندي"],["العراقيون القدماء","المعبد"]]},{"k":"tf","q":"صنع العراقيون القدماء الأختام لتكون خاصة بهم تحمل أسماءهم وألقابهم.","a":true},{"k":"tf","q":"بنى العراقيون القدماء معابدهم في أماكن منخفضة.","a":false,"h":"بنوها على أماكن مرتفعة (الزقورات) لحمايتها من الفيضانات."},{"k":"mcq","q":"مما أكدت عليه شريعة حمورابي:","o":["نشر العدل ومكافحة الفساد","إهمال الضعفاء","إلغاء العقوبات"],"a":0}]},{"id":"u2-l6","title":"الكوفة عاصمة للخلافة الإسلامية (36-41هـ)","pages":"54-56","e":"🕌","learn":[{"t":"p","x":"أصبح العراق مقراً للخلافة الإسلامية مرتين: الأولى في زمن خلافة الإمام علي بن أبي طالب (عليه السلام) حين اتخذ الكوفة عاصمة له، والثانية في عصر العباسيين الذين جعلوا بغداد وسامراء عاصمة لهم."},{"t":"rule","x":"الكوفة من الأمصار (المدن) الإسلامية التي أسسها العرب خارج شبه الجزيرة العربية، بنيت سنة 17هـ على يد القائد سعد بن أبي وقاص."},{"t":"list","title":"سبب تسميتها","items":["أغلب الآراء: من صفة تربتها، فكل رمل خالطه حصى فهو (كوفة).","نسبة إلى مرتفع صغير في وسطها يقال له (كوفان).","لاستدارتها أو لاجتماع الناس بها."]},{"t":"p","x":"تقع غرب نهر الفرات، قرب مدينة الحيرة عاصمة دولة المناذرة، وعلى طرف الصحراء لتأمين طرق المواصلات، ولجودة ظروفها الصحية والمناخية ومياه الفرات الصالحة للشرب."},{"t":"p","x":"بنى المسلمون فيها المسجد الجامع ودار الإمارة وبيت المال والأسواق، وخُصص لكل قبيلة محلة باسمها سميت (الخطط)."},{"t":"rule","x":"ازدهرت الكوفة بعد أن اتخذها الإمام علي (عليه السلام) عاصمة لخلافته سنة 36هـ، وكان يدير الدولة من جامعها الكبير."},{"t":"p","x":"نشأت فيها مدرسة للنحو العربي عُرفت بمدرسة الكوفة، وباسمها سُمي الخط الكوفي. وأنجبت علماء ومحدّثين وفقهاء وقرّاء وأدباء وشعراء، وتقع على طريق الحج إلى مكة المكرمة، ومن معالمها مسجد الكوفة ومرقد هاني بن عروة (رضي الله عنه)."}],"q":[{"k":"mcq","q":"مَن القائد الذي بنى الكوفة؟","o":["سعد بن أبي وقاص","الخليفة المنصور","الخليفة المعتصم"],"a":0},{"k":"mcq","q":"في أي سنة بنيت الكوفة؟","o":["17هـ","36هـ","145هـ"],"a":0},{"k":"mcq","q":"اتخذ الإمام علي (عليه السلام) الكوفة عاصمة لخلافته سنة:","o":["36هـ","17هـ","221هـ"],"a":0},{"k":"fill","q":"تقع الكوفة قرب مدينة ___ عاصمة دولة المناذرة.","o":["الحيرة","بابل","سامراء"],"a":0},{"k":"tf","q":"تقع الكوفة إلى الغرب من نهر الفرات.","a":true},{"k":"tf","q":"سُمي أحد أنواع الخط العربي باسم الكوفة، وهو الخط الكوفي.","a":true},{"k":"tf","q":"المحلات التي خُصصت لكل قبيلة في الكوفة سميت الزقورات.","a":false,"h":"سميت الخطط."},{"k":"mcq","q":"تقول أغلب الآراء إن اسم الكوفة مأخوذ من:","o":["صفات تربتها","اسم نهر","اسم ملك"],"a":0},{"k":"sort","q":"صنّف ما يأتي:","bins":["مما بناه المسلمون في الكوفة","أسباب اختيار موقعها"],"items":[["المسجد الجامع",0],["دار الإمارة",0],["بيت المال",0],["الماء الصالح للشرب",1],["تأمين طرق المواصلات",1],["الظروف المناخية الجيدة",1]]},{"k":"order","q":"رتّب الأحداث حسب زمنها:","o":["بناء الكوفة سنة 17هـ","اتخاذ الإمام علي الكوفة عاصمة سنة 36هـ","انتهاء الكوفة عاصمة سنة 41هـ"]}]},{"id":"u2-l7","title":"بغداد حاضرة الخلافة العباسية","pages":"56-59","e":"🏰","learn":[{"t":"list","title":"أسباب اتخاذ بغداد عاصمة للعباسيين","items":["موقعها وسط العراق على نهر دجلة الذي وفر مياه الشرب وإرواء الأراضي.","موقعها عند ملتقى الطرق التجارية.","تأمين مكان جديد للجند العباسيين.","اعتدال ظروفها المناخية."]},{"t":"p","x":"أرجع بعض الباحثين اسم بغداد إلى أصل بابلي أو آرامي. وسميت مدينة السلام (والسلام هو الله عز وجل)، ودار السلام (والسلام اسم لنهر دجلة). ولقبها: أم الدنيا وسيدة البلاد."},{"t":"rule","x":"سميت بغداد المدينة المدورة لشكلها الدائري، وأحيطت بسورين وأربعة أبواب: باب الكوفة وباب البصرة وباب خراسان وباب الشام. وهي أول مدينة عربية إسلامية بهذا الشكل."},{"t":"rule","x":"باشر الخليفة المنصور بناء بغداد سنة 145هـ على الجانب الغربي لدجلة، وانتهى من بنائها سنة 149هـ."},{"t":"p","x":"نقل المنصور الأسواق إلى الكرخ سنة 157هـ، وبنى قصراً سماه قصر الخلد. والرصافة على الجانب الشرقي لدجلة، اتخذها المهدي بن المنصور معسكراً لجنده سنة 152هـ."},{"t":"p","x":"كان سوق الثلاثاء من أعظم أسواق الرصافة، يعقد في أول يوم ثلاثاء من كل شهر، والمدرسة المستنصرية من أشهر مدارسها."},{"t":"p","x":"تضم بغداد مرقد الإمامين الجوادين (عليهما السلام) في الكاظمية (مقابر قريش)، ومرقد الإمام الأعظم أبي حنيفة النعمان (رضي الله عنه) في الأعظمية (مقابر الخيزران)."},{"t":"rule","x":"اختيرت بغداد عاصمة للثقافة العربية لسنة 2013م."}],"q":[{"k":"mcq","q":"مَن الخليفة الذي باشر ببناء بغداد؟","o":["المنصور","المعتصم","المعتمد"],"a":0},{"k":"num","q":"في أي سنة هجرية باشر المنصور بناء بغداد؟","a":"145"},{"k":"num","q":"في أي سنة هجرية انتهى بناء بغداد؟","a":"149"},{"k":"tf","q":"سميت بغداد المدينة المدورة لأنها اتخذت شكلاً دائرياً.","a":true},{"k":"mcq","q":"أي مما يأتي ليس من أبواب بغداد المدورة؟","o":["باب سامراء","باب الكوفة","باب خراسان"],"a":0},{"k":"fill","q":"بنى الخليفة المنصور قصره المسمى قصر ___.","o":["الخلد","الجوسق","العاشق"],"a":0},{"k":"fill","q":"كان سوق ___ من أعظم أسواق بغداد.","o":["الثلاثاء","الجمعة","الخميس"],"a":0},{"k":"tf","q":"بُنيت المدينة المدورة على الجانب الشرقي لنهر دجلة.","a":false,"h":"بنيت على الجانب الغربي لنهر دجلة، والرصافة على الجانب الشرقي."},{"k":"mcq","q":"اختيرت بغداد عاصمة للثقافة العربية لسنة:","o":["2013م","2014م","2005م"],"a":0},{"k":"match","q":"صِل كل مرقد بمكانه في بغداد:","p":[["الإمامان الجوادان","الكاظمية"],["أبو حنيفة النعمان","الأعظمية"],["الأسواق سنة 157هـ","الكرخ"]]},{"k":"spell","q":"رتّب الحروف لتكوّن اسماً لبغداد: مدينة ...","a":"السلام"},{"k":"sort","q":"صنّف ما يأتي:","bins":["أسماء بغداد","أبواب بغداد"],"items":[["مدينة السلام",0],["دار السلام",0],["المدينة المدورة",0],["باب الشام",1],["باب البصرة",1],["باب خراسان",1]]}]},{"id":"u2-l8","title":"مدينة سامراء عاصمة أخرى للخلافة العباسية","pages":"60-63","e":"🕌","learn":[{"t":"rule","x":"اتخذ الخليفة المعتصم العباسي مدينة سامراء سنة 221هـ عاصمة له ومقراً لجنده، وتعد سنة 223هـ بداية حياتها عاصمة للدولة العباسية."},{"t":"p","x":"بنى المعتصم فيها القصور والدور، وجلب البنائين الماهرين، واشترى الأشجار المثمرة من جميع البلدان، واستمر بناؤها من سنتين إلى ثلاث سنوات."},{"t":"p","x":"تقع سامراء القديمة في منطقة القاطول، نسبة إلى نهر يتفرع من دجلة. وتدل الآثار الفخارية أن موقعها يعود إلى عصور ما قبل التاريخ."},{"t":"p","x":"من أسمائها: سامرا وسومرا وسر من رأى وأخيراً سامراء. وقيل: لما انتقل إليها المعتصم سُرَّ هو وجنده برؤيتها، فسميت «سر من رأى»."},{"t":"p","x":"قسّمها المعتصم إلى أحياء يسمى كل منها «القطيعة»، وأشهر شوارعها شارع الخليج بمحاذاة دجلة، وأقام جسراً يربط جانبيها."},{"t":"p","x":"من قصورها: الجوسق والعاشق والمعشوق. ومن جوامعها المسجد الجامع ومئذنته الملوية: مخروطية على قاعدة مربعة، من خمسة أدوار، يصعد إليها عكس دوران الساعة، ارتفاعها 52 متراً، وبنيت على هيئة الزقورات."},{"t":"rule","x":"بقيت سامراء عاصمة نحو 58 عاماً، حكم فيها ثمانية من خلفاء بني العباس، آخرهم المعتمد بالله الذي عاد إلى بغداد سنة 279هـ."},{"t":"p","x":"تضم ضريحي الإمامين العسكريين (عليهما السلام): الإمام علي الهادي المتوفى سنة 254هـ، والإمام الحسن العسكري المتوفى سنة 260هـ، وعليهما أكبر قبة في العالم الإسلامي."}],"q":[{"k":"mcq","q":"مَن الخليفة الذي اتخذ سامراء عاصمة له؟","o":["المعتصم","المنصور","المهدي"],"a":0},{"k":"num","q":"في أي سنة هجرية اتخذ المعتصم سامراء عاصمة له؟","a":"221"},{"k":"num","q":"كم متراً يبلغ ارتفاع المئذنة الملوية؟","a":"52"},{"k":"fill","q":"سُميت سامراء «سر من رأى» لأن المعتصم وجنده ___ برؤيتها.","o":["سُرّوا","حزنوا","تعبوا"],"a":0},{"k":"tf","q":"تتكون المئذنة الملوية من خمسة أدوار.","a":true},{"k":"tf","q":"يتم الصعود إلى قمة الملوية باتجاه دوران الساعة.","a":false,"h":"يتم الصعود بصورة معاكسة لدوران الساعة."},{"k":"mcq","q":"من أشهر شوارع سامراء العباسية:","o":["شارع الخليج","شارع المتنبي","سوق الثلاثاء"],"a":0},{"k":"sort","q":"صنّف ما يأتي:","bins":["من قصور سامراء","من أبواب بغداد"],"items":[["الجوسق",0],["العاشق",0],["المعشوق",0],["باب الكوفة",1],["باب الشام",1]]},{"k":"mcq","q":"آخر الخلفاء العباسيين الذين تركوا سامراء وعادوا إلى بغداد هو:","o":["المعتمد بالله","المعتصم","المنصور"],"a":0},{"k":"num","q":"كم عاماً تقريباً بقيت سامراء عاصمة للخلافة العباسية؟","a":"58"},{"k":"match","q":"صِل كل إمام بسنة وفاته:","p":[["الإمام علي الهادي","254هـ"],["الإمام الحسن العسكري","260هـ"],["عودة المعتمد إلى بغداد","279هـ"]]},{"k":"tf","q":"الرأي السائد أن مئذنة الملوية بنيت على هيئة الزقورات العراقية القديمة.","a":true},{"k":"order","q":"رتّب الأحداث حسب زمنها:","o":["اتخاذ سامراء عاصمة 221هـ","بداية حياتها عاصمة 223هـ","عودة المعتمد إلى بغداد 279هـ"]}]}]},{"no":2,"title":"الوحدة الثانية: تاريخنا.. حضارتنا.. هويتنا (٢)","lessons":[{"id":"u2-l9","title":"أسئلة الفصل الثاني","pages":"63-64","e":"📝","learn":[{"t":"p","x":"من ديباجة الدستور العراقي (2005م): احترام القانون وتحقيق العدل والمساواة، والاهتمام بالمرأة والشيخ والطفل، وإشاعة ثقافة التنوع، ونزع فتيل الإرهاب."},{"t":"p","x":"لقي الإمام علي (عليه السلام) في الكوفة شيخاً مسيحياً فقيراً يستعطي الناس، فأخذه إلى بيت المال وجعل له مرتباً ثابتاً. فالفقير مهما كان دينه له حق في ميزانية الدولة."},{"t":"rule","x":"التسامح والحوار وقبول الآخر قيم أصيلة أكدتها الأديان السماوية كافة."}],"q":[{"k":"match","q":"صِل كل جملة بما يناسبها:","p":[["أول من خطط لبناء الكوفة","سعد بن أبي وقاص"],["اتخذ الإمام علي الكوفة مقراً","سنة 36هـ"],["سميت بأرض كوفان","نسبة إلى مرتفع صغير"],["بنيت الكوفة","سنة 17هـ"],["عاصمة دولة المناذرة","الحيرة"]]},{"k":"mcq","q":"عاصمة الثقافة العربية لسنة 2013م هي:","o":["بغداد","الكوفة","سامراء"],"a":0},{"k":"fill","q":"يحتوي سور بغداد على ___ أبواب.","o":["أربعة","ثلاثة","ستة"],"a":0},{"k":"fill","q":"من أشهر آثار سامراء الجامع الكبير ومئذنة ___.","o":["الملوية","الخلد","الكوفة"],"a":0},{"k":"tf","q":"أصبح العراق مقراً للخلافة الإسلامية مرتين.","a":true},{"k":"tf","q":"جعل الإمام علي (عليه السلام) للفقير المسيحي مرتباً ثابتاً من بيت المال.","a":true},{"k":"fill","q":"بغداد أم الدنيا وسيدة ___ ومدينة السلام.","o":["البلاد","البحار","الجبال"],"a":0},{"k":"tf","q":"العباسيون اتخذوا الكوفة عاصمة لهم.","a":false,"h":"اتخذ العباسيون بغداد وسامراء عاصمة لهم."}]},{"id":"u2-l10","title":"المدرسة النظامية","pages":"65-66","e":"🏫","learn":[{"t":"p","x":"اهتم العراقيون القدماء بالعلم، وخاصة الحساب والهندسة والطب والفلك. وفي الفترة الإسلامية صار العراق مركزاً للخلافة، فضمت مدنه المدارس ومراكز البحث العلمي وجذبت العلماء."},{"t":"rule","x":"ذكرت المصادر وجود أكثر من ثلاثين مدرسة ببغداد، أشهرها المدرستان النظامية والمستنصرية."},{"t":"p","x":"أخذت المدرسة النظامية اسمها من مؤسسها الوزير السلجوقي نظام الملك الطوسي، وهي من أولى المدارس في بغداد والعالم، واكتمل بناؤها سنة 459هـ."},{"t":"p","x":"فيها مساكن للطلاب والأساتذة وقاعات للدرس، ولها مدراء يسمون (النظار) ومشرفون وكتّاب. وكانت الدراسة على شكل حلقات يرأس كل حلقة أحد الفقهاء."},{"t":"list","title":"من العلوم التي درست فيها","items":["علوم القرآن","الحديث الشريف","الفقه","علم الكلام","النحو"]},{"t":"p","x":"كان الطلاب يتعلمون ويسكنون ويأكلون فيها مجاناً، وضمت مكتبتها (خزانتها) زهاء ستة آلاف مجلد من الكتب والمخطوطات النفيسة."}],"q":[{"k":"mcq","q":"مؤسس المدرسة النظامية هو:","o":["نظام الملك الطوسي","المستنصر بالله","هارون الرشيد"],"a":0},{"k":"num","q":"في أي سنة هجرية اكتمل بناء المدرسة النظامية؟","a":"459"},{"k":"fill","q":"كان المدراء في المدرسة النظامية يسمون ___.","o":["النظار","الولاة","القضاة"],"a":0},{"k":"tf","q":"كانت الدراسة في النظامية على شكل حلقات يرأس كل حلقة أحد الفقهاء.","a":true},{"k":"tf","q":"كان الطلاب في النظامية يدفعون ثمن الطعام والسكن.","a":false,"h":"كانوا يتعلمون ويسكنون ويأكلون فيها مجاناً."},{"k":"mcq","q":"كم مجلداً تقريباً ضمت مكتبة المدرسة النظامية؟","o":["ستة آلاف","ثمانين ألفاً","عشرة آلاف"],"a":0},{"k":"mcq","q":"ذكرت المصادر أن عدد المدارس ببغداد:","o":["أكثر من ثلاثين","خمس مدارس","مدرستان فقط"],"a":0},{"k":"tf","q":"كان نظام الملك الطوسي وزيراً سلجوقياً.","a":true},{"k":"sort","q":"صنّف حسب المدرسة:","bins":["المدرسة النظامية","المدرسة المستنصرية"],"items":[["نظام الملك الطوسي",0],["459هـ",0],["ستة آلاف مجلد",0],["المستنصر بالله",1],["631هـ",1],["ثمانون ألف كتاب",1]]}]},{"id":"u2-l11","title":"المدرسة المستنصرية","pages":"66-68","e":"🎓","learn":[{"t":"rule","x":"سميت المدرسة المستنصرية نسبة إلى الخليفة العباسي المستنصر بالله الذي بناها سنة 631هـ، وما زالت بنايتها قائمة في بغداد، وتعد أول جامعة إسلامية متخصصة في العالم بمفهوم الجامعة الحديث."},{"t":"p","x":"اهتمت بعلوم القرآن الكريم والسنة النبوية والفقه وعلوم اللغة العربية والطب والرياضيات والفرائض والتركات ومنافع الحيوان."},{"t":"list","title":"دورها (كلياتها) الأربع","items":["دار القرآن الكريم","دار السنة النبوية الشريفة","دار الفقه","دار الطب"]},{"t":"list","title":"تميزت بأمرين","items":["دفع الرواتب النقدية والعينية للطلاب والمدرسين والموظفين، وتضاعف في شهر رمضان.","تأسيس حمّام للاغتسال لخدمة الجميع، دليلاً على الاهتمام بالنظافة الشخصية."]},{"t":"p","x":"اختير طلابها من الفقهاء النابهين، ولم يتجاوز عددهم ثلاثمائة طالب، وانتُقي كبار المدرسين من العراق والبلدان الإسلامية المجاورة."},{"t":"p","x":"ضمت مستشفى تعليمياً لتعليم الطب ومعالجة المرضى مجاناً، وخزانة كتب أهدى إليها الخليفة المستنصر ثمانين ألف كتاب، ومساكن للطلبة والمدرسين (الأقسام الداخلية) يأكلون فيها مجاناً."}],"q":[{"k":"mcq","q":"سميت المدرسة المستنصرية نسبة إلى:","o":["الخليفة المستنصر بالله","الوزير نظام الملك","الخليفة المنصور"],"a":0},{"k":"num","q":"في أي سنة هجرية بنيت المدرسة المستنصرية؟","a":"631"},{"k":"num","q":"كم داراً (كلية) ضمت المدرسة المستنصرية؟","a":"4"},{"k":"num","q":"لم يتجاوز عدد طلاب المستنصرية كم طالباً؟","a":"300"},{"k":"tf","q":"تعد المدرسة المستنصرية أول جامعة إسلامية متخصصة في العالم بمفهوم الجامعة الحديث.","a":true},{"k":"tf","q":"كانت رواتب الطلاب في المستنصرية تقل في شهر رمضان.","a":false,"h":"كانت تضاعف لهم في شهر رمضان المبارك."},{"k":"mcq","q":"تأسيس الحمّام في المستنصرية دليل على الاهتمام بـ:","o":["النظافة الشخصية","التجارة","الزراعة"],"a":0},{"k":"mcq","q":"كم كتاباً أهدى الخليفة المستنصر إلى خزانة المدرسة؟","o":["ثمانين ألفاً","ستة آلاف","عشرة آلاف"],"a":0},{"k":"sort","q":"صنّف ما يأتي:","bins":["من دور المستنصرية","ليس من دورها"],"items":[["دار القرآن الكريم",0],["دار السنة النبوية",0],["دار الفقه",0],["دار الطب",0],["دار الإمارة",1],["دار الحكمة",1]]},{"k":"fill","q":"ضمت المستنصرية مستشفى ___ لتعليم الطب ومعالجة المرضى مجاناً.","o":["تعليمياً","عسكرياً","صغيراً للأطفال"],"a":0}]},{"id":"u2-l12","title":"بيت الحكمة ودور العلم","pages":"68-70","e":"📚","learn":[{"t":"p","x":"بيت الحكمة من المؤسسات العلمية والثقافية المهمة في بغداد، منذ أن شيدها الخليفة العباسي أبو جعفر المنصور سنة 145هـ، وكانت له خزانة فيها كتب الفلسفة والطب والهندسة والفلك."},{"t":"p","x":"تطور بيت الحكمة في زمن هارون الرشيد ليصبح مؤسسة للبحث والتأليف والترجمة، فيها مترجمون ونساخون ومجلدون وحفظة للكتب."},{"t":"list","title":"من أشهر المترجمين","items":["يوحنا بن ماسويه: وكان مسيحياً، أشرف على ترجمة الكتب الطبية إلى العربية، وهذا يؤكد التعايش السلمي بين الأديان.","الفضل بن نوبخت: أشرف على الترجمة من الفارسية إلى العربية."]},{"t":"p","x":"في خلافة المأمون تحولت الخزانة إلى مركز للبحث والترجمة والتأليف سمي بيت الحكمة، وصار مثالاً لمراكز أخرى، كدار الحكمة التي أسسها الفاطميون بالقاهرة."},{"t":"list","title":"دور العلم في العصر العباسي","items":["الموصل: أسسها جعفر بن حمدان سنة 333هـ، وجعلها وقفاً لطلبة العلم.","البصرة: أنشأها أبو علي بن سوار الكاتب سنة 372هـ.","بغداد (الرصافة): أسسها الوزير سابور بن أردشير سنة 383هـ، وضمت أكثر من عشرة آلاف كتاب، وكانت تجري فيها مناظرات علمية."]},{"t":"p","x":"يقع بيت الحكمة اليوم في بغداد على جانب الرصافة قرب جسر باب المعظم."}],"q":[{"k":"mcq","q":"شهد بيت الحكمة تطوراً جعله مؤسسة للبحث والترجمة في زمن الخليفة:","o":["هارون الرشيد","المعتصم","المستنصر"],"a":0},{"k":"mcq","q":"من أشهر المترجمين في العلوم الطبية ببيت الحكمة:","o":["يوحنا بن ماسويه","جابر بن حيان","المسعودي"],"a":0},{"k":"fill","q":"أشرف الفضل بن نوبخت على ترجمة الكتب من اللغة ___ إلى العربية.","o":["الفارسية","اليونانية","التركية"],"a":0},{"k":"match","q":"صِل كل دار علم بمؤسسها:","p":[["دار علم الموصل","جعفر بن حمدان"],["دار علم البصرة","أبو علي بن سوار"],["دار علم بغداد","سابور بن أردشير"]]},{"k":"match","q":"صِل كل حدث بسنته:","p":[["تأسيس دار علم الموصل","333هـ"],["تأسيس دار علم البصرة","372هـ"],["تأسيس دار علم سابور","383هـ"]]},{"k":"tf","q":"كانت تجري في دار علم سابور مناظرات علمية يحضرها العلماء والأدباء والشعراء.","a":true},{"k":"tf","q":"أسس الفاطميون دار الحكمة في بغداد.","a":false,"h":"أسس الفاطميون دار الحكمة بالقاهرة."},{"k":"mcq","q":"ضمت خزانة دار علم سابور:","o":["أكثر من عشرة آلاف كتاب","مئة كتاب فقط","ستة آلاف كتاب فقط"],"a":0},{"k":"tf","q":"كون يوحنا بن ماسويه مسيحياً يؤكد التعايش السلمي بين الأديان في الحضارة العربية الإسلامية.","a":true},{"k":"order","q":"رتّب دور العلم حسب سنة تأسيسها:","o":["دار علم الموصل","دار علم البصرة","دار علم سابور ببغداد"]},{"k":"mcq","q":"خزانة الكتب تعني اليوم:","o":["المكتبة","المصرف","المطبعة"],"a":0}]},{"id":"u2-l13","title":"علماء عراقيون: علماء الحقبة الإسلامية","pages":"71-74","e":"🔬","learn":[{"t":"p","x":"ظهر في العراق كثير من العلماء والمفكرين والأدباء والشعراء الذين أسهموا في الحضارة العربية والإسلامية والإنسانية."},{"t":"p","x":"أبو الأسود الدؤلي (ظالم بن عمرو الكناني): أول من وضع قواعد النحو العربي بالبصرة بعد أن رسم له الإمام علي (عليه السلام) شيئاً من أصوله، وأول من نقّط المصحف الشريف، وكان شاعراً. توفي بالبصرة سنة 69هـ."},{"t":"p","x":"جابر بن حيان الكوفي: واضع علم الكيمياء، تتلمذ على يد الإمام جعفر الصادق (عليه السلام)، واعتمد المنهج التجريبي. من كتبه: الميزان والإيضاح. توفي بحدود سنة 200هـ."},{"t":"list","title":"من إنجازات جابر بن حيان","items":["تحضير طلاء يمنع صدأ الحديد.","صناعة ورق غير قابل للاحتراق.","صبغ الجلود والشعر واستخدام الشب لتثبيت الألوان."]},{"t":"p","x":"أبو إسحاق الصابي (إبراهيم بن سنان): من الصابئة المندائيين، ولد في بغداد واشتغل بالطب والهندسة والفلك، كتب ثلاثة عشر كتاباً ومقالاً في الفلك أشهرها «رسالة في الإسطرلاب». توفي سنة 335هـ."},{"t":"p","x":"المسعودي (أبو الحسن علي بن الحسين): مؤرخ ورحالة ولد ببغداد، من كتبه «مروج الذهب ومعادن الجوهر» و«التنبيه والإشراف». توفي سنة 346هـ."},{"t":"p","x":"الحسن بن الهيثم البصري: من أشهر علماء البصريات، درس المرايا وامتزاج الألوان، وأشهر كتبه «المناظر»، وتحدث عن تشريح العين وقوس قزح وألوان الضوء السبعة. توفي سنة 430هـ."},{"t":"p","x":"شهدة بنت الأبري البغدادية الملقبة بفخر النساء: من أشهر راويات الحديث، يرتاد مجلسها الرجال والنساء، وعُرفت بجودة الخط العربي. توفيت في بغداد سنة 574هـ."}],"q":[{"k":"mcq","q":"أول من وضع قواعد النحو العربي هو:","o":["أبو الأسود الدؤلي","المسعودي","ابن الهيثم"],"a":0},{"k":"mcq","q":"واضع علم الكيمياء هو:","o":["جابر بن حيان","أبو إسحاق الصابي","المسعودي"],"a":0},{"k":"match","q":"صِل كل عالم بكتابه:","p":[["المسعودي","مروج الذهب"],["ابن الهيثم","المناظر"],["أبو إسحاق الصابي","رسالة في الإسطرلاب"],["جابر بن حيان","الميزان"]]},{"k":"match","q":"صِل كل عالم بعلمه:","p":[["جابر بن حيان","الكيمياء"],["ابن الهيثم","البصريات"],["المسعودي","التاريخ"],["شهدة البغدادية","رواية الحديث"]]},{"k":"tf","q":"أبو الأسود الدؤلي أول من نقّط المصحف الشريف.","a":true},{"k":"tf","q":"كانت شهدة البغدادية تلقب بفخر النساء.","a":true},{"k":"tf","q":"ابن الهيثم ولد في بغداد.","a":false,"h":"ولد ابن الهيثم في البصرة ونشأ بها."},{"k":"fill","q":"اعتمد جابر بن حيان المنهج ___ في الكيمياء.","o":["التجريبي","الحفظ فقط","الشعري"],"a":0},{"k":"mcq","q":"من إنجازات جابر بن حيان:","o":["تحضير طلاء يمنع صدأ الحديد","تأليف مروج الذهب","تنقيط المصحف"],"a":0},{"k":"order","q":"رتّب العلماء حسب سنة وفاتهم من الأقدم:","o":["أبو الأسود الدؤلي (69هـ)","جابر بن حيان (200هـ)","أبو إسحاق الصابي (335هـ)","المسعودي (346هـ)","ابن الهيثم (430هـ)"]},{"k":"num","q":"في أي سنة هجرية توفي ابن الهيثم؟","a":"430"},{"k":"tf","q":"كان أبو إسحاق الصابي من الصابئة المندائيين.","a":true}]},{"id":"u2-l14","title":"علماء عراقيون: في التاريخ المعاصر","pages":"74-78","e":"🎨","learn":[{"t":"p","x":"واصل العراقيون عطاءهم العلمي والفكري في تاريخهم المعاصر. فشاعر العرب الأكبر محمد مهدي الجواهري تغنى في غربته ببغداد ونهر دجلة، وعبّر عن حبه لوطنه العراق."},{"t":"p","x":"تغنى بحب العراق أيضاً: شاعر الجنوب بدر شاكر السياب، والشاعرة نازك الملائكة، والشاعر سركون بولص، والشاعر الكردي عبد الله كوران."},{"t":"p","x":"العلامة الدكتور عبد الجبار عبد الله من الصابئة المندائيين، لقب «سفير العراق العلمي»، من أشهر علماء الفيزياء والأنواء الجوية، وأول رئيس لجامعة بغداد بعد ثورة الرابع عشر من تموز عام 1958م."},{"t":"list","title":"علماء عراقيون آخرون","items":["الأب أنستاس الكرملي: عالم اللغة العربية","الدكتور مصطفى جواد: مؤرخ ولغوي","الدكتور كمال السامرائي: طبيب","محمد أمين زكي: مؤرخ كردي","الدكتور علي الوردي: عالم اجتماع","الدكتور حسين علي محفوظ: علامة موسوعي","زها حديد: معمارية"]},{"t":"p","x":"النحات جواد سليم (1921-1961م) من أشهر النحاتين في العراق المعاصر، أسس جماعة الفن الحديث، ومن أبرز أعماله نصب الحرية في ساحة التحرير ببغداد، الذي يمثل كفاح الشعب العراقي من أجل الحرية."},{"t":"p","x":"من قيمة العدالة: حكم الخليفة عمر بن الخطاب (رضي الله عنه) بالقصاص على جبلة بن الأيهم لأنه لطم أعرابياً، وقال: إن الإسلام ساوى بينكما."}],"q":[{"k":"mcq","q":"يلقب محمد مهدي الجواهري بـ:","o":["شاعر العرب الأكبر","شاعر الجنوب","سفير العراق العلمي"],"a":0},{"k":"mcq","q":"أول رئيس لجامعة بغداد بعد ثورة 14 تموز 1958م هو:","o":["عبد الجبار عبد الله","علي الوردي","مصطفى جواد"],"a":0},{"k":"mcq","q":"صمم نصب الحرية ببغداد الفنان:","o":["جواد سليم","سركون بولص","كمال السامرائي"],"a":0},{"k":"match","q":"انسب كل عالم إلى مجاله:","p":[["علي الوردي","علم الاجتماع"],["كمال السامرائي","الطب"],["زها حديد","العمارة"],["أنستاس الكرملي","اللغة العربية"],["عبد الجبار عبد الله","الفيزياء والأنواء الجوية"]]},{"k":"sort","q":"صنّف ما يأتي:","bins":["شعراء","علماء ومفكرون"],"items":[["بدر شاكر السياب",0],["نازك الملائكة",0],["عبد الله كوران",0],["مصطفى جواد",1],["حسين علي محفوظ",1],["محمد أمين زكي",1]]},{"k":"tf","q":"يقع نصب الحرية في ساحة التحرير ببغداد.","a":true},{"k":"tf","q":"بدر شاكر السياب يلقب بشاعر الجنوب.","a":true},{"k":"tf","q":"عاش جواد سليم بين عامي 1921 و1961م.","a":true},{"k":"tf","q":"يلقب عبد الجبار عبد الله بشاعر العرب الأكبر.","a":false,"h":"لقبه سفير العراق العلمي، أما شاعر العرب الأكبر فهو الجواهري."},{"k":"fill","q":"أسس جواد سليم جماعة الفن ___.","o":["الحديث","القديم","الشعبي"],"a":0},{"k":"mcq","q":"قال عمر بن الخطاب (رضي الله عنه) لجبلة بن الأيهم:","o":["إن الإسلام ساوى بينكما","أنت ملك فلا عقاب عليك","اذهب إلى أرض الروم"],"a":0}]},{"id":"u2-l15","title":"أسئلة الفصل الثالث","pages":"79-80","e":"📝","learn":[{"t":"p","x":"نراجع المدارس العراقية وبيت الحكمة ودور العلم والعلماء العراقيين."},{"t":"p","x":"نصت المادة (20) من الدستور العراقي على حق المواطنين رجالاً ونساءً في المشاركة في الشؤون العامة، والتمتع بالحقوق السياسية، ومنها التصويت والانتخاب والترشيح."}],"q":[{"k":"match","q":"صِل كل جملة بما يناسبها:","p":[["ضمت المدرسة المستنصرية","أربع دور (كليات)"],["ألحقت بالمستنصرية","مساكن للطلبة والمدرسين"],["مؤسس المدرسة النظامية","نظام الملك الطوسي"],["افتتحت المستنصرية","سنة 631هـ"],["تأسيس حمّام في المستنصرية","الاهتمام بالنظافة الشخصية"]]},{"k":"match","q":"صِل كل جملة بما يناسبها:","p":[["أول من وضع أسس النحو","أبو الأسود الدؤلي"],["صمم نصب الحرية","جواد سليم"],["مؤلف مروج الذهب","المسعودي"],["واضع علم الكيمياء","جابر بن حيان"],["أول رئيس لجامعة بغداد","عبد الجبار عبد الله"]]},{"k":"match","q":"اربط السنوات بالأحداث:","p":[["145هـ","تأسيس بيت الحكمة"],["333هـ","دار علم الموصل"],["372هـ","دار علم البصرة"],["383هـ","دار علم سابور"],["430هـ","وفاة ابن الهيثم"]]},{"k":"fill","q":"الخليفة العباسي الذي بنى المدرسة المستنصرية هو ___.","o":["المستنصر بالله","المأمون","المنصور"],"a":0},{"k":"fill","q":"بالإضافة إلى بيت الحكمة ببغداد، تأسست دار الحكمة في ___.","o":["القاهرة","البصرة","الموصل"],"a":0},{"k":"mcq","q":"الجامعة التي في بغداد اليوم وسميت تيمناً باسم مدرسة قديمة هي الجامعة:","o":["المستنصرية","النظامية","الكوفية"],"a":0},{"k":"tf","q":"اكتمل بناء المدرسة النظامية سنة 459هـ.","a":true},{"k":"tf","q":"نازك الملائكة شاعرة عراقية.","a":true}]}]},{"no":3,"title":"الوحدة الثالثة: التربية الوطنية والاجتماعية","lessons":[{"id":"u3-l1","title":"مجتمعنا العراقي","pages":"82-84","e":"🤝","learn":[{"t":"rule","x":"المجتمع: مجموعة من الأفراد يعيشون على أرض معينة تربطهم روابط عدة أهمها الوطن. والأسرة نواة المجتمع، وبتماسكها يتماسك المجتمع."},{"t":"list","title":"الروابط المشتركة التي تجمع أبناء المجتمع العراقي","items":["الوطن","المصير المشترك","الأهداف المشتركة","الحضارة والمصالح المشتركة"]},{"t":"p","x":"المجتمع العراقي متميز بعاداته وتقاليده وقيمه المدنية المشتركة. عاش أبناؤه متحابين من الشمال إلى الجنوب يجمعهم وطن واحد هو العراق دون تمييز، ولكل فرد الحق في ممارسة عاداته ومعتقداته وديانته."},{"t":"list","title":"مكونات المجتمع العراقي","items":["العرب","الكرد","التركمان","الكلدان","الآشوريون","السريان","الأرمن","الإيزيدية","الشبك","الصابئة"]},{"t":"rule","x":"أهم ما يجمع العراقيين على حب الوطن: المساواة والتعاون والعدالة والتضحية. والانتماء للوطن والاعتزاز به قيمة نغرسها منذ الصغر."},{"t":"p","x":"الأسرة من مكونات المجتمع الأساسية: الأب والأم والأبناء، وأحياناً الجد والجدة. كلما قويت العلاقات بين أفرادها زاد تماسكها وتماسك المجتمع."},{"t":"list","title":"نشاطات تعزز القيم","items":["أتعاون مع زملائي في الحفاظ على النظام في المدرسة والشارع.","أساعد جيراني وأقاربي وأزور المرضى.","أشارك أصدقائي أفراحهم وأحزانهم.","أحترم حقوق الآخرين ولا أعتدي عليهم."]}],"q":[{"k":"mcq","q":"أهم الروابط التي تربط أفراد المجتمع:","o":["الوطن","اللون","الطول"],"a":0},{"k":"tf","q":"المجتمع العراقي يتألف من مكونات عدة.","a":true},{"k":"tf","q":"حب الوطن من أهم القواسم المشتركة بين أبناء المجتمع العراقي.","a":true},{"k":"tf","q":"ليس لأفراد المجتمع العراقي الحق في ممارسة عاداتهم وديانتهم.","a":false,"h":"لكل فرد الحق في ممارسة عاداته ومعتقداته وديانته."},{"k":"sort","q":"صنّف ما يأتي:","bins":["من مكونات المجتمع العراقي","من الروابط المشتركة"],"items":[["الكرد",0],["التركمان",0],["الشبك",0],["الأرمن",0],["المصير المشترك",1],["الأهداف المشتركة",1]]},{"k":"fill","q":"تعد ___ نواة المجتمع.","o":["الأسرة","المدرسة","السوق"],"a":0},{"k":"mcq","q":"ماذا يحدث كلما قويت العلاقات بين أفراد الأسرة؟","o":["يزداد تماسك الأسرة والمجتمع","يتفرق المجتمع","لا يتغير شيء"],"a":0},{"k":"fill","q":"ينبغي أن يكون أفراد الأسرة الواحدة ___ لتحقيق تماسك المجتمع.","o":["متعاونين","متباعدين","متخاصمين"],"a":0},{"k":"mcq","q":"أي سلوك يعزز قيم المجتمع؟","o":["زيارة المرضى ومساعدة الجيران","الاعتداء على حقوق الآخرين","التفرقة بين الزملاء"],"a":0},{"k":"mcq","q":"تتكون الأسرة من:","o":["الأب والأم والأبناء","الجيران فقط","الزملاء في الصف"],"a":0}]},{"id":"u3-l2","title":"دولتنا: مفهوم الدولة","pages":"85-88","e":"🦅","learn":[{"t":"rule","x":"الدولة: مجموعة من المؤسسات السياسية والاجتماعية والاقتصادية والقضائية ذات علاقات منظمة مترابطة، تجمعها خدمة الوطن وأفراد مجتمعه."},{"t":"list","title":"أركان الدولة","items":["الوطن","الشعب","السلطات الاتحادية","السيادة"]},{"t":"list","title":"رموز دولتنا","items":["الاسم: جمهورية العراق","الشعار: النسر","العلم: علم العراق، ونقف له إجلالاً واحتراماً","النشيد الوطني: نقف إجلالاً عند سماعه"]},{"t":"p","x":"العراق دولة اتحادية ديمقراطية مستقلة ذات سيادة، نظام الحكم فيها جمهوري نيابي (برلماني) ديمقراطي اتحادي."},{"t":"list","title":"السلطات في العراق","items":["التشريعية: تسن القوانين، ويمثلها مجلس النواب.","التنفيذية: تنفذ القوانين، ويمثلها مجلس الوزراء.","القضائية: مستقلة تماماً، تحقق العدالة بإصدار الأحكام، ويمثلها مجلس القضاء الأعلى."]},{"t":"list","title":"من أشكال أنظمة الحكم","items":["النظام الجمهوري (البرلماني)","النظام الملكي"]}],"q":[{"k":"num","q":"كم ركناً لقيام الدولة؟","a":"4"},{"k":"sort","q":"صنّف ما يأتي:","bins":["من أركان الدولة","ليس من أركانها"],"items":[["الوطن",0],["الشعب",0],["السيادة",0],["السلطات الاتحادية",0],["السوق",1],["الملعب",1]]},{"k":"mcq","q":"شعار دولتنا العراق هو:","o":["النسر","الأسد","النخلة"],"a":0},{"k":"fill","q":"اسم دولتنا هو ___.","o":["جمهورية العراق","مملكة العراق","إمارة العراق"],"a":0},{"k":"match","q":"صِل كل سلطة بمن يمثلها:","p":[["السلطة التشريعية","مجلس النواب"],["السلطة التنفيذية","مجلس الوزراء"],["السلطة القضائية","مجلس القضاء الأعلى"]]},{"k":"match","q":"صِل كل سلطة بمهمتها:","p":[["التشريعية","سن القوانين"],["التنفيذية","تنفيذ القوانين"],["القضائية","إصدار الأحكام"]]},{"k":"tf","q":"يجب أن نقف إجلالاً واحتراماً عند رفع العلم العراقي وعند سماع النشيد الوطني.","a":true},{"k":"tf","q":"نظام الحكم في العراق ملكي.","a":false,"h":"نظام الحكم في العراق جمهوري نيابي (برلماني) ديمقراطي اتحادي."},{"k":"tf","q":"السلطة القضائية تتميز بالاستقلال التام.","a":true},{"k":"mcq","q":"العلم يرمز إلى:","o":["سيادة الوطن","الرياضة","التجارة"],"a":0}]},{"id":"u3-l3","title":"المواطنة بين الحقوق والواجبات","pages":"88-89","e":"🧑‍🤝‍🧑","learn":[{"t":"word","w":"المواطن","d":"الشخص الذي يعيش على أرض الدولة ويحمل جنسيتها، له حقوق يكفلها الدستور وعليه واجبات."},{"t":"rule","x":"المواطن الصالح: يحترم الأنظمة والقوانين والدستور، وهو عضو فعال في بناء الدولة، يسهم في تطوير وطنه بخدمته بإخلاص، ويحرص على احترام حقوق المواطنين الآخرين."},{"t":"list","title":"صفات المواطن الصالح","items":["يتفهم قدراته وإمكاناته ليحدد واجباته وحقوقه.","يتفهم مشكلات مجتمعه ويشارك في معالجتها.","يقدر مكانة وطنه في العالم.","يحترم حقوق المواطنين الآخرين ولا يتجاوز عليها.","يكون متفوقاً مخلصاً في واجباته تجاه وطنه."]},{"t":"word","w":"المواطنة","d":"صفة المواطن الذي يتمتع بالحقوق ويلتزم بالواجبات التي يفرضها عليه انتماؤه لوطنه، وهي مشتقة من الوطن."}],"q":[{"k":"mcq","q":"المواطن هو الشخص الذي:","o":["يعيش على أرض الدولة ويحمل جنسيتها","يزور الدولة أياماً","يعيش خارج وطنه دائماً"],"a":0},{"k":"tf","q":"المواطن الصالح يحترم حقوق المواطنين الآخرين ولا يتجاوز عليها.","a":true},{"k":"tf","q":"المواطن الصالح لا يهتم بمشكلات مجتمعه.","a":false,"h":"المواطن الصالح يتفهم مشكلات مجتمعه ويشارك في معالجتها."},{"k":"fill","q":"صفة المواطنة مشتقة من كلمة ___.","o":["الوطن","المدينة","الدولة"],"a":0},{"k":"sort","q":"صنّف السلوك:","bins":["من صفات المواطن الصالح","ليس من صفاته"],"items":[["يخدم وطنه بإخلاص",0],["يقدر مكانة وطنه",0],["يشارك في حل المشكلات",0],["يتجاوز على حقوق غيره",1],["يهمل واجباته",1]]},{"k":"mcq","q":"المواطنة تعني أن يتمتع المواطن بالحقوق و:","o":["يلتزم بالواجبات","يترك الواجبات","يأخذ حقوق غيره"],"a":0},{"k":"tf","q":"الدفاع عن الوطن واجب وطني مقدس.","a":true},{"k":"mcq","q":"مَن يكفل حقوق المواطن وامتيازاته؟","o":["الدستور","الجيران","الأصدقاء"],"a":0}]},{"id":"u3-l4","title":"حقوق المواطن","pages":"90-93","e":"🏥","learn":[{"t":"p","x":"حرصاً على راحة المواطن أنشأت الدولة مؤسسات حكومية خدمية تقدم الخدمات اللازمة لأفراد المجتمع."},{"t":"list","title":"من الخدمات","items":["التربية والتعليم: مجاناً لجميع المراحل، عبر وزارتي التربية والتعليم العالي والبحث العلمي.","الخدمات الصحية: مجاناً عبر مستشفيات ومستوصفات ومراكز وزارة الصحة.","الأمن: عبر الجيش والشرطة في وزارتي الدفاع والداخلية، والحشد الشعبي الذي تشكل بناءً على فتوى الجهاد الكفائي."]},{"t":"p","x":"تقدم وزارة النقل والمواصلات خدمات النقل، وتوفر وزارة العمل والشؤون الاجتماعية الدعم والرعاية للمسنين والأيتام والأرامل. ومن الوزارات الأخرى: التجارة والإسكان والمالية والكهرباء والتخطيط والنفط والزراعة."},{"t":"rule","x":"شرطي المرور يحافظ على نظام السير في الشارع، وعلينا احترام عمله لأنه وُجد لخدمتنا."}],"q":[{"k":"match","q":"صِل كل خدمة بالجهة التي تقدمها:","p":[["التعليم","وزارة التربية"],["العلاج","وزارة الصحة"],["رعاية الأيتام والمسنين","وزارة العمل والشؤون الاجتماعية"],["النقل","وزارة النقل والمواصلات"]]},{"k":"tf","q":"تقدم الدولة خدمات التربية والتعليم مجاناً.","a":true},{"k":"mcq","q":"الجهة المسؤولة عن حفظ الأمن في وطننا العراق:","o":["الشرطة","المدرسة","المسجد"],"a":0},{"k":"fill","q":"الجهة المسؤولة عن رعاية الأيتام والمسنين والأرامل هي وزارة ___.","o":["العمل والشؤون الاجتماعية","الداخلية","النقل والمواصلات"],"a":0},{"k":"tf","q":"تشكل الحشد الشعبي بناءً على فتوى الجهاد الكفائي.","a":true},{"k":"tf","q":"الخدمات الصحية في المستشفيات الحكومية تقدم بأسعار عالية.","a":false,"h":"تقدم الدولة الخدمات الصحية مجاناً."},{"k":"sort","q":"صنّف ما يأتي:","bins":["أجهزة أمنية","مؤسسات صحية"],"items":[["الجيش",0],["الشرطة",0],["الحشد الشعبي",0],["المستشفى",1],["المستوصف",1],["مركز الرعاية الصحية",1]]},{"k":"mcq","q":"يتبع الجيش وزارة:","o":["الدفاع","الصحة","التجارة"],"a":0},{"k":"mcq","q":"يحافظ شرطي المرور على:","o":["نظام السير في الشارع","نظافة المدرسة","الحدائق العامة"],"a":0}]},{"id":"u3-l5","title":"واجبات المواطن تجاه وطنه","pages":"94-99","e":"🌳","learn":[{"t":"list","title":"واجبات المواطن","items":["حب الوطن والتضحية في سبيله.","الالتزام بالأنظمة والقوانين.","المحافظة على الممتلكات العامة.","الحفاظ على البيئة."]},{"t":"p","x":"احترام الأنظمة والقوانين ينظم حياة المجتمع ويحميه، ويحقق العدالة والمساواة. وهناك علاقة قوية بين الالتزام بالقوانين وتقدم الشعوب."},{"t":"p","x":"الممتلكات العامة ملك لجميع أفراد المجتمع، فلا نعبث بالأثاث المدرسي، ونرشّد استهلاك الماء والكهرباء، ونحافظ على الحدائق والمتنزهات."},{"t":"word","w":"البيئة","d":"المكان الذي يعيش فيه الإنسان، وتشمل الأرض وما حولها من ماء وهواء وتراب ومخلوقات حية."},{"t":"list","title":"مخاطر تهدد البيئة","items":["تلوث المياه","تلوث الهواء","تلوث التربة"]},{"t":"p","x":"من أسبابها: النمو السكاني والتطور العمراني والصناعي وعدم الالتزام بالقوانين. وتراكم النفايات ينشر الأمراض والأوبئة. والعيش في بيئة سليمة حق لكل مواطن."},{"t":"table","title":"أعرف حقوقي وواجباتي","head":["حقوقي","واجباتي"],"rows":[["الحصول على الغذاء","اتباع العادات الصحية في الأكل"],["الحصول على الحماية والأمان","الالتزام بالأنظمة والقوانين"],["أن أختار سكني","احترام جيراني والحفاظ على نظافة الحي"],["أن أتعلم","أن أجتهد في دراستي وأحافظ على مدرستي"],["الحصول على الرعاية الصحية","ممارسة العادات الصحية السليمة"],["العيش في بيئة سليمة ونظيفة","المحافظة على بيئتنا من التلوث"],["الحصول على العمل","أن أخلص في عملي وأجتهد فيه"]]}],"q":[{"k":"sort","q":"صنّف السلوك:","bins":["سلوك صحيح","سلوك خاطئ"],"items":[["أحافظ على أثاث مدرستي",0],["أساعد في نظافة شارعنا",0],["أعتني بحديقة مدرستي",0],["أقطع الأزهار من الحدائق العامة",1],["أكتب على جدران المدرسة",1],["أسرف في استخدام الماء والكهرباء",1]]},{"k":"tf","q":"الممتلكات العامة ملك لجميع أفراد المجتمع.","a":true},{"k":"tf","q":"تعد الممتلكات الخاصة ملكاً لجميع أفراد المجتمع.","a":false,"h":"الممتلكات العامة هي ملك لجميع أفراد المجتمع."},{"k":"tf","q":"التزامك بالنظام يضمن حقوقك وحقوق الآخرين.","a":true},{"k":"match","q":"صِل كل حق بالواجب المقابل له:","p":[["أن أتعلم","أجتهد في دراستي"],["الحصول على العمل","أخلص في عملي"],["العيش في بيئة نظيفة","أحافظ على البيئة من التلوث"],["الحصول على الغذاء","العادات الصحية في الأكل"]]},{"k":"mcq","q":"من مخاطر البيئة:","o":["تلوث الهواء","زراعة الأشجار","ترشيد الماء"],"a":0},{"k":"mcq","q":"تراكم النفايات يؤدي إلى:","o":["انتشار الأمراض والأوبئة","نظافة المدينة","زيادة الأشجار"],"a":0},{"k":"tf","q":"منع سيارة الإسعاف من المرور سلوك مقبول.","a":false},{"k":"fill","q":"هناك علاقة قوية بين الالتزام بالأنظمة والقوانين و___ الشعوب.","o":["تقدم","تأخر","فقر"],"a":0},{"k":"sort","q":"صنّف ما يأتي:","bins":["ممتلكات عامة","ممتلكات خاصة"],"items":[["المدارس",0],["الحدائق العامة",0],["إشارات المرور",0],["المنزل",1],["السيارة",1],["الدراجة الهوائية",1]]},{"k":"mcq","q":"العيش في بيئة سليمة:","o":["حق لكل مواطن","لا يهم أحداً","خاص بالأغنياء"],"a":0}]},{"id":"u3-l6","title":"أسئلة الوحدة الثالثة","pages":"100-101","e":"📝","learn":[{"t":"p","x":"نراجع المجتمع العراقي والدولة والمواطنة والحقوق والواجبات."},{"t":"rule","x":"المجتمع العراقي من مكونات عدة، وأركان الدولة أربعة، والدفاع عن الوطن واجب وطني مقدس."}],"q":[{"k":"tf","q":"إن المجتمع العراقي يتألف من مكونات عدة.","a":true},{"k":"tf","q":"التزام التلميذ بنظام المدرسة يدل على سلوكه الحضاري.","a":true},{"k":"tf","q":"تسعى الدولة إلى تحقيق العدل والمساواة بين أفراد المجتمع العراقي.","a":true},{"k":"tf","q":"الدفاع عن الوطن واجب وطني مقدس.","a":true},{"k":"mcq","q":"اختر الجملة المفيدة التي تدل على وظيفة المدرسة:","o":["تغرس المدرسة فينا الأخلاق والعادات الحسنة","المدرسة الأخلاق فينا تغرس","الحسنة تغرس والعادات"],"a":0},{"k":"match","q":"أكمل كل جملة بما يناسبها:","p":[["في المدرسة نتعلم","المعرفة والعلوم"],["تؤكد المدرسة فينا","حب الوطن"],["الجيش والشرطة","يدافعان عن الوطن"]]},{"k":"fill","q":"الطلاب في المدرسة يتعلمون ___.","o":["النظام","الإهمال","الفوضى"],"a":0},{"k":"fill","q":"يتكون المجتمع العراقي من ___.","o":["عدة مكونات","مكون واحد","مكونين"],"a":0},{"k":"fill","q":"أركان قيام الدولة ___ أركان.","o":["أربعة","ثلاثة","اثنان"],"a":0},{"k":"mcq","q":"الجهة المسؤولة عن رعاية الأيتام والمسنين والأرامل:","o":["وزارة العمل والشؤون الاجتماعية","وزارة الداخلية","وزارة النقل والمواصلات"],"a":0},{"k":"tf","q":"تعد الممتلكات الخاصة ملكاً لجميع أفراد المجتمع.","a":false,"h":"الصواب: الممتلكات العامة."}]}]}],"title":"الاجتماعيات","color":"#a0522d","color2":"#1098ad","soft":"#fff4e6","gradeName":"الصف الخامس الابتدائي","digits":"ar"};</script>
+<script>/* Copyright (c) 2026 Prof. Dr. Imad Mohammed Farhan Aldulaimi (GitHub: imadmfas). All rights reserved.
+ * حقوق الملكية الفكرية محفوظة © 2026 — المؤلف والمطوّر: أ.د. عماد محمد فرحان الدليمي
+ * محرك كتب الألعاب للصفوف الابتدائية (الثاني إلى الخامس) في «اللوح المحاور».
+ * البيانات في window.BOOK، والتقدّم في localStorage على مفتاح kg-prog-<id> بالصيغة التي تقرؤها البوابة. */
+(() => {
+'use strict';
+const B = window.BOOK;
+const $ = (s, r = document) => r.querySelector(s);
+const el = (t, c, h) => { const e = document.createElement(t); if (c) e.className = c; if (h != null) e.innerHTML = h; return e; };
+const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const IND = B.digits !== 'latin';
+const dg = (s) => (IND ? String(s).replace(/[0-9]/g, (d) => '٠١٢٣٤٥٦٧٨٩'[d]) : String(s));
+const AR = (n) => String(n).replace(/[0-9]/g, (d) => '٠١٢٣٤٥٦٧٨٩'[d]);
+const latin = (s) => /[A-Za-z]/.test(s || '') && !/[؀-ۿ]/.test(s || '');
+const T = (s) => { const t = dg(esc(s)); return latin(s) ? `<span class="en">${t}</span>` : t; };
+const shuffle = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const EN = B.subject === 'english';
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} },
+};
+const PK = 'kg-prog-' + B.id, SK = 'pg-settings', CK = 'pg-coins';
+let prog = store.get(PK, {});
+let sets = Object.assign({ sound: true, voice: true, calm: false, big: false }, store.get(SK, {}));
+const saveSets = () => { store.set(SK, sets); document.body.classList.toggle('calm', sets.calm); document.body.classList.toggle('big', sets.big); };
+const AVATARS = [['🦁', '#ffe8cc'], ['🐯', '#fff3bf'], ['🐼', '#e9ecef'], ['🦊', '#ffe3e3'], ['🐰', '#f3d9fa'], ['🐢', '#d3f9d8'], ['🦉', '#e5dbff'], ['🐬', '#d0ebff'], ['🐝', '#fff9db'], ['🦋', '#c5f6fa'], ['🚀', '#dbe4ff'], ['⭐', '#fff0f6']];
+let profile = store.get('allawh-profile', null);
+
+/* ---------- الأصوات ---------- */
+let AC = null;
+const beep = (f, d = 0.12, type = 'sine', vol = 0.12, to = null, delay = 0) => {
+  if (!sets.sound) return;
+  try {
+    AC = AC || new (window.AudioContext || window.webkitAudioContext)();
+    const o = AC.createOscillator(), g = AC.createGain(), t = AC.currentTime + delay;
+    o.type = type; o.frequency.setValueAtTime(f, t); if (to) o.frequency.exponentialRampToValueAtTime(to, t + d);
+    g.gain.setValueAtTime(vol, t); g.gain.exponentialRampToValueAtTime(0.001, t + d);
+    o.connect(g); g.connect(AC.destination); o.start(t); o.stop(t + d + 0.02);
+  } catch (e) {}
+};
+const SFX = {
+  tap: () => beep(660, 0.06, 'triangle', 0.07),
+  ok: () => [784, 988, 1319].forEach((f, i) => beep(f, 0.16, 'sine', 0.1, null, i * 0.07)),
+  no: () => { beep(220, 0.18, 'sawtooth', 0.05, 150); },
+  pop: () => { beep(900, 0.08, 'square', 0.05, 200); },
+  win: () => [523, 659, 784, 1047, 1319, 1568].forEach((f, i) => beep(f, 0.22, 'triangle', 0.09, null, i * 0.1)),
+  coin: () => { beep(988, 0.08, 'square', 0.05); beep(1319, 0.2, 'square', 0.05, null, 0.08); },
+  whoosh: () => beep(300, 0.25, 'sine', 0.05, 1200),
+};
+// نطق النصوص بصوت الجهاز. الآيات لا تُنطق آليًا أبدًا: لها تسجيل الشيخ عبد الباسط عبد الصمد.
+const Voice = {
+  audio: new Audio(),
+  stop() { try { speechSynthesis.cancel(); } catch (e) {} try { this.audio.pause(); } catch (e) {} },
+  say(text, lang) {
+    if (!sets.voice || !text || !window.speechSynthesis) return;
+    this.stop();
+    const clean = String(text).replace(/___+/g, lang === 'en' ? ' blank ' : ' فراغ ').replace(/[﴿﴾«»]/g, '');
+    const u = new SpeechSynthesisUtterance(clean);
+    u.lang = lang === 'en' ? 'en-US' : 'ar-SA';
+    const vs = speechSynthesis.getVoices();
+    const v = vs.find((x) => x.lang && x.lang.toLowerCase().startsWith(lang === 'en' ? 'en' : 'ar') && /female|zira|salma|laila|hoda|mariam|samantha|google/i.test(x.name)) || vs.find((x) => x.lang && x.lang.toLowerCase().startsWith(lang === 'en' ? 'en' : 'ar'));
+    if (v) u.voice = v;
+    u.rate = lang === 'en' ? 0.85 : 0.9;
+    try { speechSynthesis.speak(u); } catch (e) {}
+  },
+  auto(text) { this.say(text, latin(text) ? 'en' : 'ar'); },
+  file(src) { this.stop(); this.audio.src = src; const p = this.audio.play(); if (p && p.catch) p.catch(() => {}); },
+};
+try { speechSynthesis.getVoices(); speechSynthesis.onvoiceschanged = () => {}; } catch (e) {}
+
+/* ---------- التقدّم ---------- */
+const lessons = [];
+B.units.forEach((u, ui) => u.lessons.forEach((l, li) => { l._u = ui; l._i = li; lessons.push(l); }));
+const starsOf = (id) => ((prog[id] && prog[id].stars) || []).length;
+const totalStars = () => Object.values(prog).reduce((n, x) => n + ((x && x.stars) || []).length, 0);
+const maxStars = () => (lessons.length + B.units.length) * 3;
+const coins = () => store.get(CK, 0);
+const addCoins = (n) => store.set(CK, coins() + n);
+const level = () => 1 + Math.floor(totalStars() / 12);
+function record(id, stars) {
+  const old = starsOf(id);
+  if (stars > old) prog[id] = { stars: Array(stars).fill(1), t: Date.now() };
+  else prog[id] = Object.assign(prog[id] || {}, { t: Date.now(), stars: (prog[id] && prog[id].stars) || [] });
+  store.set(PK, prog);
+  return Math.max(0, stars - old);
+}
+const nextLesson = () => lessons.find((l) => !starsOf(l.id)) || null;
+
+/* ---------- العوالم ---------- */
+const WORLDS = [
+  { n: 'الغابة المسحورة', e: '🌳', bg: 'linear-gradient(160deg,#d3f9d8,#8ce99a)', c: '#2b8a3e', d: ['🌲', '🍄', '🦋', '🌼'] },
+  { n: 'مملكة البحر', e: '🐠', bg: 'linear-gradient(160deg,#d0ebff,#74c0fc)', c: '#1971c2', d: ['🐚', '🐙', '🫧', '🐳'] },
+  { n: 'مدينة الفضاء', e: '🚀', bg: 'linear-gradient(160deg,#dbe4ff,#9775fa)', c: '#5f3dc4', d: ['🪐', '⭐', '🌙', '☄️'] },
+  { n: 'واحة الصحراء', e: '🐪', bg: 'linear-gradient(160deg,#fff3bf,#ffc078)', c: '#d9480f', d: ['🌴', '🏜️', '☀️', '🦂'] },
+  { n: 'مملكة الحلوى', e: '🍭', bg: 'linear-gradient(160deg,#fff0f6,#faa2c1)', c: '#c2255c', d: ['🍬', '🧁', '🍩', '🍓'] },
+  { n: 'القلعة الملكية', e: '🏰', bg: 'linear-gradient(160deg,#f3f0ff,#b197fc)', c: '#6741d9', d: ['👑', '🛡️', '🗝️', '🚩'] },
+  { n: 'جبال الثلج', e: '⛄', bg: 'linear-gradient(160deg,#e3fafc,#99e9f2)', c: '#0c8599', d: ['❄️', '🏔️', '🐧', '🎿'] },
+  { n: 'وادي الديناصورات', e: '🦕', bg: 'linear-gradient(160deg,#ebfbee,#c0eb75)', c: '#5c940d', d: ['🦖', '🌋', '🥚', '🌿'] },
+  { n: 'جزيرة الكنز', e: '🏝️', bg: 'linear-gradient(160deg,#fff9db,#ffe066)', c: '#e67700', d: ['💰', '🦜', '⚓', '🗺️'] },
+  { n: 'مدينة العلوم', e: '🔭', bg: 'linear-gradient(160deg,#e7f5ff,#a5d8ff)', c: '#1864ab', d: ['🔬', '🧪', '⚙️', '💡'] },
+  { n: 'حديقة الأزهار', e: '🌷', bg: 'linear-gradient(160deg,#fff5f5,#ffc9c9)', c: '#e03131', d: ['🌸', '🐞', '🌻', '🐝'] },
+  { n: 'جزر السحاب', e: '☁️', bg: 'linear-gradient(160deg,#f8f9fa,#d0bfff)', c: '#7048e8', d: ['🌈', '🎈', '🕊️', '☁️'] },
+];
+const QUIET = B.subject === 'islamic';
+const worldOf = (ui) => WORLDS[(ui + (B.worldShift || 0)) % WORLDS.length];
+
+/* ---------- الواجهة العامة ---------- */
+const app = $('#app');
+function topbar(title, back) {
+  return `<div class="top">${back ? `<button class="ib" data-go="${back}" aria-label="رجوع">➡️</button>` : ''}<span class="ttl">${esc(title)}</span>
+  <span class="chip st">⭐ ${AR(totalStars())}</span><span class="chip co">🪙 ${AR(coins())}</span>
+  <button class="ib" id="snd" aria-label="الصوت">${sets.voice ? '🔊' : '🔇'}</button><button class="ib" id="opt" aria-label="الإعدادات">⚙️</button></div>`;
+}
+function bindTop() {
+  app.querySelectorAll('[data-go]').forEach((b) => (b.onclick = () => { SFX.tap(); Voice.stop(); location.hash = b.dataset.go; }));
+  const s = $('#snd'); if (s) s.onclick = () => { sets.voice = !sets.voice; sets.sound = sets.voice; saveSets(); s.textContent = sets.voice ? '🔊' : '🔇'; if (!sets.voice) Voice.stop(); };
+  const o = $('#opt'); if (o) o.onclick = openSettings;
+}
+function avHTML() {
+  const [e, bg] = AVATARS[(profile && profile.av) || 0] || AVATARS[0];
+  return `<span class="av" style="--bg:${bg}">${e}</span>`;
+}
+function confetti(n = 26) {
+  if (sets.calm || QUIET) return;
+  const E = ['🎉', '⭐', '✨', '🎈', '🌟', '💫', '🍬'];
+  for (let i = 0; i < n; i++) {
+    const c = el('span', 'conf', E[i % E.length]);
+    c.style.left = Math.random() * 100 + 'vw'; c.style.animationDelay = Math.random() * 0.5 + 's'; c.style.fontSize = 16 + Math.random() * 20 + 'px';
+    document.body.appendChild(c); setTimeout(() => c.remove(), 2400);
+  }
+}
+function flash(text, col) { const f = el('div', 'feedback', text); if (col) f.style.color = col; document.body.appendChild(f); setTimeout(() => f.remove(), 950); }
+const PRAISE = EN ? ['Great!', 'Well done!', 'Super!', 'Excellent!'] : ['أحسنت!', 'رائع!', 'ممتاز!', 'بطل!', 'مذهل!'];
+const TRY = EN ? 'Try again' : 'حاول مرة أخرى';
+
+/* ---------- الخريطة ---------- */
+function viewMap() {
+  const nx = nextLesson();
+  const ts = totalStars(), lv = level();
+  let h = topbar(B.title + ' — ' + B.gradeName, '');
+  h += `<div class="hero">${avHTML()}<div style="flex:1;position:relative;z-index:1"><h1>${profile ? 'أهلًا ' + esc(profile.name) : 'أهلًا بك يا بطل'}!</h1>
+    <p>${esc(B.title)} · ${esc(B.gradeName)}</p>
+    <div class="lv"><span class="chip">🏅 المستوى ${AR(lv)}</span><span class="chip st">⭐ ${AR(ts)} من ${AR(maxStars())}</span></div>
+    <div class="xpbar"><i style="width:${Math.min(100, Math.round((ts / maxStars()) * 100))}%"></i></div></div></div>
+    <div class="row" style="margin-top:0">${nx ? `<button class="btn go" data-go="#/s/${nx.id}">▶ تابع: ${esc(nx.title)}</button>` : '<span class="chip st">🏆 أنهيت كل المراحل!</span>'}<button class="btn alt" data-go="#/bag">🎒 حقيبتي</button>${profile ? '' : '<button class="btn alt" id="mkp">✏️ اكتب اسمك</button>'}</div>`;
+  B.units.forEach((u, ui) => {
+    const w = worldOf(ui);
+    const done = u.lessons.filter((l) => starsOf(l.id)).length;
+    h += `<section class="world" style="--wbg:${w.bg}" id="w${ui}">
+      ${w.d.map((d, i) => `<span class="deco" style="top:${15 + ((i * 23) % 70)}%;${i % 2 ? 'left' : 'right'}:${4 + ((i * 7) % 12)}%;animation-delay:${i * 0.7}s">${d}</span>`).join('')}
+      <div class="wh"><span class="we">${w.e}</span><div><b>${esc(u.title)}</b><small>${w.n}</small></div><span class="ring">${AR(done)} / ${AR(u.lessons.length)}</span></div>
+      <div class="path">`;
+    u.lessons.forEach((l, li) => {
+      const s = starsOf(l.id), off = [0, 60, 0, -60][li % 4];
+      const isNext = nx && nx.id === l.id;
+      h += `<a class="node ${s ? 'done' : ''} ${isNext ? 'cur' : ''}" href="#/s/${l.id}" style="--nc:${w.c};transform:translateX(${off}px)">
+        ${isNext ? `<span class="me">${AVATARS[(profile && profile.av) || 0][0]}</span>` : ''}
+        <span class="dot"><span class="n">${AR(li + 1)}</span>${l.e || w.e}</span>
+        <span class="stars">${[1, 2, 3].map((k) => `<span class="${k <= s ? 'on' : ''}">★</span>`).join('')}</span>
+        <span class="nt">${T(l.title)}</span></a>`;
+    });
+    const bs = starsOf('boss' + ui);
+    h += `<a class="node boss ${bs ? 'done' : ''}" href="#/b/${ui}" style="--nc:#e67700"><span class="dot">${bs ? '🏆' : '👑'}</span>
+      <span class="stars">${[1, 2, 3].map((k) => `<span class="${k <= bs ? 'on' : ''}">★</span>`).join('')}</span><span class="nt">تحدّي ${esc(w.n)}</span></a></div></section>`;
+  });
+  h += `<p class="foot">${esc(B.sourceNote || '')}<br>إعداد البروفيسور عماد محمد فرحان، باستعمال المساعد الذكي كلاود (Claude)</p>`;
+  app.innerHTML = h; bindTop();
+  const m = $('#mkp'); if (m) m.onclick = openProfile;
+  app.querySelectorAll('.path').forEach(drawPath);
+  if (nx && !sessionStorage.getItem('pg-scrolled-' + B.id)) { sessionStorage.setItem('pg-scrolled-' + B.id, 1); const n = app.querySelector('.node.cur'); if (n) setTimeout(() => n.scrollIntoView({ block: 'center', behavior: 'smooth' }), 300); }
+}
+function drawPath(p) {
+  const nodes = [...p.querySelectorAll('.dot')]; if (nodes.length < 2) return;
+  const r0 = p.getBoundingClientRect();
+  const pts = nodes.map((d) => { const r = d.getBoundingClientRect(); return [r.left - r0.left + r.width / 2, r.top - r0.top + r.height / 2]; });
+  let d = `M${pts[0][0]} ${pts[0][1]}`;
+  for (let i = 1; i < pts.length; i++) { const [x0, y0] = pts[i - 1], [x1, y1] = pts[i]; const my = (y0 + y1) / 2; d += ` C${x0} ${my} ${x1} ${my} ${x1} ${y1}`; }
+  const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); s.setAttribute('class', 'line');
+  s.innerHTML = `<path d="${d}" fill="none" stroke="#ffffffcc" stroke-width="14" stroke-linecap="round"/><path d="${d}" fill="none" stroke="#00000030" stroke-width="5" stroke-dasharray="2 14" stroke-linecap="round"/>`;
+  p.prepend(s);
+}
+
+/* ---------- الحقيبة: الملصقات والكؤوس ---------- */
+function viewBag() {
+  let h = topbar('🎒 حقيبتي', '#/');
+  const got = lessons.filter((l) => starsOf(l.id));
+  h += `<div class="hero">${avHTML()}<div style="position:relative;z-index:1"><h1>حقيبة ${profile ? esc(profile.name) : 'البطل'}</h1><p>${AR(got.length)} ملصقًا من ${AR(lessons.length)} · ${AR(B.units.filter((u, ui) => starsOf('boss' + ui)).length)} كأسًا من ${AR(B.units.length)}</p></div></div>`;
+  B.units.forEach((u, ui) => {
+    const w = worldOf(ui), bs = starsOf('boss' + ui);
+    h += `<div class="card"><h3>${w.e} ${esc(u.title)}</h3><div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px">${u.lessons.map((l) => {
+      const s = starsOf(l.id);
+      return `<a href="#/s/${l.id}" title="${esc(l.title)}" style="width:64px;height:64px;border-radius:16px;display:grid;place-items:center;font-size:34px;background:${s ? '#fff9db' : '#f1f3f5'};box-shadow:0 4px 0 ${s ? '#f0c419' : '#dee2e6'};${s ? '' : 'filter:grayscale(1);opacity:.45'}">${l.e || w.e}</a>`;
+    }).join('')}<a href="#/b/${ui}" style="width:64px;height:64px;border-radius:16px;display:grid;place-items:center;font-size:34px;background:${bs ? '#ffe066' : '#f1f3f5'};${bs ? '' : 'filter:grayscale(1);opacity:.45'}">🏆</a></div></div>`;
+  });
+  app.innerHTML = h; bindTop(); window.scrollTo(0, 0);
+}
+
+/* ---------- المرحلة: تعلّم ---------- */
+function learnCard(c) {
+  const say = (t, lang) => `<button class="say" data-say="${esc(t)}" data-lang="${lang || (latin(t) ? 'en' : 'ar')}" aria-label="استمع">🔊</button>`;
+  switch (c.t) {
+    case 'ayah': {
+      const txt = c.text || '';
+      return `<div class="card ayah">${txt}<button class="say" data-ayah="${esc((c.files || []).join(','))}" aria-label="استمع إلى التلاوة">🔊</button><span class="rec">${esc(c.ref || '')} — بصوت الشيخ عبد الباسط عبد الصمد</span></div>`;
+    }
+    case 'word': return `<div class="card word">${say(c.w + '. ' + (c.d || ''))}<b>${T(c.w)}</b><span>${T(c.d || '')}</span></div>`;
+    case 'rule': return `<div class="card rule p">${say(c.x)}${T(c.x)}</div>`;
+    case 'eg': return `<div class="card eg p">${say(c.x)}${T(c.x)}</div>`;
+    case 'en': return `<div class="card en p">${say(c.x, 'en')}<span class="en">${esc(c.x)}</span>${c.ar ? `<span class="ar">${T(c.ar)}</span>` : ''}</div>`;
+    case 'list': return `<div class="card list p">${say((c.title || '') + '. ' + (c.items || []).join('. '))}${c.title ? `<h3>${T(c.title)}</h3>` : ''}<ul>${(c.items || []).map((x) => `<li>${T(x)}</li>`).join('')}</ul></div>`;
+    case 'table': return `<div class="card tablec">${c.title ? `<h3>${T(c.title)}</h3>` : ''}<table>${c.head ? `<tr>${c.head.map((x) => `<th>${T(x)}</th>`).join('')}</tr>` : ''}${(c.rows || []).map((r) => `<tr>${r.map((x) => `<td>${T(x)}</td>`).join('')}</tr>`).join('')}</table></div>`;
+    case 'h': return `<h3 style="margin:16px 4px 8px;font-size:21px">${T(c.x)}</h3>`;
+    default: return `<div class="card p">${say(c.x || '')}${T(c.x || '')}</div>`;
+  }
+}
+function bindSay(root) {
+  root.querySelectorAll('[data-say]').forEach((b) => (b.onclick = (e) => { e.stopPropagation(); SFX.tap(); Voice.say(b.dataset.say, b.dataset.lang); }));
+  root.querySelectorAll('[data-ayah]').forEach((b) => (b.onclick = (e) => {
+    e.stopPropagation(); const fs = b.dataset.ayah.split(',').filter(Boolean); let i = 0;
+    const next = () => { if (i >= fs.length) return; Voice.file('audio/' + fs[i++]); Voice.audio.onended = next; };
+    Voice.audio.onended = null; next();
+  }));
+}
+function viewStage(id, tab) {
+  const l = lessons.find((x) => x.id === id); if (!l) return viewMap();
+  const w = worldOf(l._u), s = starsOf(l.id);
+  const hasLearn = l.learn && l.learn.length;
+  tab = tab || (hasLearn ? 'learn' : 'play');
+  let h = topbar(B.title, '#/');
+  h += `<div class="stagehead"><span class="em">${l.e || w.e}</span><div><h2>${T(l.title)}</h2><small>${esc(B.units[l._u].title)}${l.pages ? ' · صفحات الكتاب ' + dg(l.pages) : ''}</small>
+    <div class="stars">${[1, 2, 3].map((k) => `<span class="${k <= s ? 'on' : ''}">★</span>`).join('')}</div></div></div>`;
+  if (hasLearn) h += `<div class="tabs"><button aria-pressed="${tab === 'learn'}" data-tab="learn">📖 تعلّم</button><button aria-pressed="${tab === 'play'}" data-tab="play">🎮 العب (${AR(l.q.length)})</button></div>`;
+  if (tab === 'learn') {
+    h += `<div id="learn">${l.learn.map(learnCard).join('')}</div><div class="row"><button class="btn go" id="toPlay">🎮 هيا نلعب</button></div>`;
+  } else {
+    h += `<div class="card" style="text-align:center"><div style="font-size:60px">${w.e}</div><b style="font-size:22px">${AR(l.q.length)} ${l.q.length > 10 ? 'تحديًا' : 'تحديات'} في ${esc(w.n)}</b>
+      <p style="margin:6px 0">أجب من المحاولة الأولى لتجمع ثلاث نجوم ⭐⭐⭐</p><button class="btn go" id="start">▶ ابدأ اللعب</button></div>`;
+  }
+  app.innerHTML = h; bindTop(); bindSay(app);
+  app.querySelectorAll('[data-tab]').forEach((b) => (b.onclick = () => { SFX.tap(); Voice.stop(); viewStage(id, b.dataset.tab); }));
+  const tp = $('#toPlay'); if (tp) tp.onclick = () => { SFX.whoosh(); Voice.stop(); play(l.q, { id: l.id, title: l.title, back: '#/s/' + l.id, next: true, l }); };
+  const st = $('#start'); if (st) st.onclick = () => { SFX.whoosh(); play(l.q, { id: l.id, title: l.title, back: '#/s/' + l.id, next: true, l }); };
+  window.scrollTo(0, 0);
+}
+function viewBoss(ui) {
+  const u = B.units[ui]; if (!u) return viewMap();
+  const pool = shuffle(u.lessons.flatMap((l) => l.q.filter((q) => q.k !== 'match' && q.k !== 'sort')));
+  const qs = pool.slice(0, Math.min(10, pool.length));
+  play(qs, { id: 'boss' + ui, title: 'تحدّي ' + worldOf(ui).n, back: '#/', boss: true });
+}
+
+/* ---------- اللعب ---------- */
+let run = null;
+function play(qs, meta) {
+  run = { qs, meta, i: 0, perfect: 0, wrong: 0 };
+  location.hash = '#/p';
+}
+function viewPlay() {
+  if (!run) return viewMap();
+  const { qs, i } = run;
+  if (i >= qs.length) return finish();
+  const q = qs[i];
+  let h = topbar(run.meta.title, run.meta.back);
+  h += `<div class="playtop"><div class="prog"><i style="width:${Math.round((i / qs.length) * 100)}%"></i></div><b>${AR(i + 1)} / ${AR(qs.length)}</b></div><div class="qbox" id="qb"></div><div class="nextbar hide" id="nx"><button class="btn go">${EN ? 'Next ◀' : 'التالي ◀'}</button></div>`;
+  app.innerHTML = h; bindTop();
+  const box = $('#qb');
+  const ctx = { tries: 0, box, done: (first) => answered(q, first) };
+  (TPL[q.k] || TPL.mcq)(q, box, ctx);
+  bindSay(box);
+  if (sets.voice) setTimeout(() => { const qt = q.say || q.q; if (qt && run && run.qs[run.i] === q) Voice.auto(qt); }, 350);
+  window.scrollTo(0, 0);
+}
+function answered(q, first) {
+  if (first) { run.perfect++; SFX.ok(); flash(PRAISE[Math.floor(Math.random() * PRAISE.length)], '#2b8a3e'); confetti(10); }
+  else { run.wrong++; SFX.ok(); }
+  if (q.h) { const e = el('div', 'expl', '💡 ' + T(q.h)); $('#qb').appendChild(e); }
+  const nx = $('#nx'); nx.classList.remove('hide');
+  nx.querySelector('button').onclick = () => { SFX.tap(); Voice.stop(); run.i++; viewPlay(); };
+}
+function finish() {
+  const { qs, perfect, meta } = run;
+  const miss = qs.length - perfect;
+  const stars = miss <= Math.max(1, Math.round(qs.length * 0.1)) ? 3 : miss <= Math.round(qs.length * 0.35) ? 2 : 1;
+  const gained = record(meta.id, stars);
+  const c = stars * 5 + gained * 5 + (meta.boss ? 10 : 0); addCoins(c);
+  const nl = meta.l ? lessons[lessons.indexOf(meta.l) + 1] : null;
+  let h = topbar(meta.title, '#/');
+  h += `<div class="result"><div class="big">${meta.boss ? '🏆' : stars === 3 ? '🥇' : stars === 2 ? '🥈' : '🥉'}</div>
+    <div class="stars">${[1, 2, 3].map((k) => `<span class="${k <= stars ? 'on' : ''}">★</span>`).join('')}</div>
+    <h2>${stars === 3 ? 'مذهل! ثلاث نجوم' : stars === 2 ? 'رائع! نجمتان' : 'أحسنت! نجمة'}${profile ? ' يا ' + esc(profile.name) : ''}</h2>
+    <p>أجبت ${AR(perfect)} من ${AR(qs.length)} من المحاولة الأولى · ربحت 🪙 ${AR(c)}</p>
+    ${meta.l && meta.l.e ? `<div class="card" style="display:inline-block;padding:10px 26px"><span style="font-size:48px">${meta.l.e}</span><br><b>ملصق جديد في حقيبتك</b></div>` : ''}
+    <div class="row">${nl ? `<button class="btn go" data-go="#/s/${nl.id}">▶ المرحلة التالية</button>` : ''}<button class="btn alt" id="again">🔁 العب مرة أخرى</button><button class="btn alt" data-go="#/">🗺️ الخريطة</button></div></div>`;
+  app.innerHTML = h; bindTop(); SFX.win(); confetti(40);
+  if (sets.voice) Voice.say(stars === 3 ? 'مذهل! ثلاث نجوم' : 'أحسنت!', 'ar');
+  $('#again').onclick = () => { run = { qs: shuffle(qs), meta, i: 0, perfect: 0, wrong: 0 }; viewPlay(); };
+  run = null; history.replaceState(null, '', '#/r');
+}
+
+/* ---------- القوالب ---------- */
+const qHead = (q, tag) => `<span class="qtag">${tag}</span><button class="say" data-say="${esc(q.say || q.q || '')}" data-lang="${latin(q.say || q.q) ? 'en' : 'ar'}" aria-label="استمع">🔊</button>${q.q ? `<div class="qtext ${latin(q.q) ? 'en' : ''}">${T(q.q)}</div>` : ''}`;
+const COLORS = ['#e64980', '#4c6ef5', '#12b886', '#fd7e14', '#7950f2', '#f59f00'];
+function wrongFx(node, ctx) { ctx.tries++; SFX.no(); node.classList.add('shake'); setTimeout(() => node.classList.remove('shake'), 460); if (ctx.tries === 1) flash(TRY, '#c92a2a'); }
+const TPL = {
+  mcq(q, box, ctx) {
+    const skin = q.o.every((o) => String(o).length <= 18) && q.o.length <= 4 ? ['bal', 'cards', 'chest'][Math.floor(Math.random() * 3)] : 'cards';
+    const tag = skin === 'bal' ? '🎈 فرقع البالون الصحيح' : skin === 'chest' ? '💎 افتح الصندوق الصحيح' : '👆 اختر الجواب';
+    box.innerHTML = qHead(q, EN ? (skin === 'bal' ? '🎈 Pop the right balloon' : '👆 Choose') : tag);
+    const order = shuffle(q.o.map((o, i) => i));
+    const wrap = el('div', skin === 'bal' ? 'balloons' : 'opts');
+    order.forEach((oi, k) => {
+      const b = el('button', skin === 'bal' ? 'bal' : skin === 'chest' ? 'chest' : 'opt' + (latin(q.o[oi]) ? ' en' : ''), T(q.o[oi]));
+      if (skin === 'bal') b.style.background = COLORS[k % COLORS.length];
+      b.onclick = () => {
+        if (ctx.over) return;
+        Voice.stop();
+        if (oi === q.a) { ctx.over = true; b.classList.add('ok'); if (skin === 'bal') SFX.pop(); ctx.done(ctx.tries === 0); wrap.querySelectorAll('button').forEach((x) => (x.disabled = true)); }
+        else { b.classList.add('no'); b.disabled = true; wrongFx(b, ctx); if (ctx.tries >= 2) { const c = [...wrap.children][order.indexOf(q.a)]; c.classList.add('hint'); } }
+      };
+      wrap.appendChild(b);
+    });
+    box.appendChild(wrap);
+  },
+  tf(q, box, ctx) {
+    box.innerHTML = qHead(q, EN ? '✔️ True or False?' : '🚪 صح أم خطأ؟');
+    const w = el('div', 'tf');
+    [[true, EN ? 'True' : 'صح', '✅', 't'], [false, EN ? 'False' : 'خطأ', '❌', 'f']].forEach(([v, lab, ic, c]) => {
+      const b = el('button', 'opt ' + c, `<span>${ic}</span>${lab}`);
+      b.onclick = () => {
+        if (ctx.over) return;
+        if (v === q.a) { ctx.over = true; b.classList.add('ok'); ctx.done(ctx.tries === 0); }
+        else { b.classList.add('no'); wrongFx(b, ctx); ctx.tries = 2; ctx.over = true; [...w.children].find((x) => x !== b).classList.add('ok'); ctx.done(false); }
+      };
+      w.appendChild(b);
+    });
+    box.appendChild(w);
+  },
+  match(q, box, ctx) {
+    const mem = q.p.length >= 3 && q.p.length <= 5 && q.p.every((p) => String(p[0]).length < 24 && String(p[1]).length < 24) && Math.random() < 0.35;
+    if (mem) return TPL.memory(q, box, ctx);
+    box.innerHTML = qHead(q, EN ? '🔗 Match' : '🔗 صِل كل كلمة بما يناسبها');
+    const m = el('div', 'match'), L = el('div', 'col'), R = el('div', 'col');
+    const left = shuffle(q.p.map((p, i) => i)), right = shuffle(q.p.map((p, i) => i));
+    let sel = null, left_ok = 0;
+    const mk = (i, side) => {
+      const b = el('button', 'opt' + (latin(q.p[i][side]) ? ' en' : ''), T(q.p[i][side])); b.dataset.i = i; b.dataset.s = side;
+      b.onclick = () => {
+        if (b.classList.contains('ok')) return;
+        SFX.tap(); Voice.auto(q.p[i][side]);
+        if (!sel || sel.dataset.s === b.dataset.s) { if (sel) sel.classList.remove('sel'); sel = b; b.classList.add('sel'); return; }
+        if (sel.dataset.i === b.dataset.i) {
+          [sel, b].forEach((x) => { x.classList.remove('sel'); x.classList.add('ok'); x.style.background = ['#d3f9d8', '#d0ebff', '#fff3bf', '#f3d9fa', '#ffe8cc', '#c5f6fa'][left_ok % 6]; });
+          sel = null; left_ok++; SFX.coin();
+          if (left_ok === q.p.length) ctx.done(ctx.tries <= 1);
+        } else { const s0 = sel; sel.classList.remove('sel'); sel = null; wrongFx(b, ctx); wrongFx(s0, { tries: 5 }); }
+      };
+      return b;
+    };
+    left.forEach((i) => L.appendChild(mk(i, 0))); right.forEach((i) => R.appendChild(mk(i, 1)));
+    m.append(L, R); box.appendChild(m);
+  },
+  memory(q, box, ctx) {
+    box.innerHTML = qHead(q, EN ? '🧠 Memory: find the pairs' : '🧠 لعبة الذاكرة: اقلب بطاقتين متناسبتين');
+    const cards = shuffle(q.p.flatMap((p, i) => [[i, 0], [i, 1]]));
+    const g = el('div', 'mem'); let open = [], found = 0, busy = false;
+    cards.forEach(([i, s]) => {
+      const b = el('button', 'opt back' + (latin(q.p[i][s]) ? ' en' : ''), T(q.p[i][s]));
+      b.onclick = () => {
+        if (busy || !b.classList.contains('back')) return;
+        SFX.tap(); b.classList.remove('back'); Voice.auto(q.p[i][s]); open.push([b, i]);
+        if (open.length === 2) {
+          busy = true;
+          const [[b1, i1], [b2, i2]] = open; open = [];
+          if (i1 === i2 && b1 !== b2) { setTimeout(() => { b1.classList.add('ok'); b2.classList.add('ok'); SFX.coin(); busy = false; found++; if (found === q.p.length) ctx.done(ctx.tries <= q.p.length); }, 350); }
+          else { ctx.tries++; setTimeout(() => { b1.classList.add('back'); b2.classList.add('back'); busy = false; }, 900); }
+        }
+      };
+      g.appendChild(b);
+    });
+    box.appendChild(g);
+  },
+  order(q, box, ctx) {
+    box.innerHTML = qHead(q, EN ? '🚂 Put in order' : '🚂 رتّب عربات القطار');
+    const slots = el('div', 'slots train'), pool = el('div', 'pool');
+    slots.innerHTML = `<span class="ph">🚂</span>`;
+    const picked = [];
+    const items = shuffle(q.o.map((o, i) => i));
+    const check = () => {
+      if (picked.length < q.o.length) return;
+      if (picked.every((v, k) => q.o[v] === q.o[k])) { ctx.over = true; slots.querySelectorAll('.opt').forEach((x) => x.classList.add('ok')); ctx.done(ctx.tries === 0); }
+      else {
+        wrongFx(slots, ctx);
+        if (ctx.tries >= 2) { ctx.over = true; slots.innerHTML = '<span class="ph">🚂</span>' + q.o.map((o) => `<span class="opt ok">${T(o)}</span>`).join(''); pool.innerHTML = ''; ctx.done(false); }
+        else setTimeout(() => { picked.length = 0; slots.querySelectorAll('.opt').forEach((x) => x.remove()); pool.querySelectorAll('.opt').forEach((x) => x.classList.remove('used')); }, 600);
+      }
+    };
+    items.forEach((i) => {
+      const b = el('button', 'opt' + (latin(q.o[i]) ? ' en' : ''), T(q.o[i]));
+      b.onclick = () => {
+        if (ctx.over || b.classList.contains('used')) return;
+        SFX.tap(); b.classList.add('used'); picked.push(i);
+        const c = el('button', 'opt' + (latin(q.o[i]) ? ' en' : ''), T(q.o[i]));
+        c.onclick = () => { if (ctx.over) return; const k = picked.indexOf(i); if (k >= 0) picked.splice(k, 1); c.remove(); b.classList.remove('used'); };
+        slots.appendChild(c); check();
+      };
+      pool.appendChild(b);
+    });
+    box.append(slots, pool);
+  },
+  fill(q, box, ctx) {
+    const parts = String(q.q).split(/_{3,}/);
+    const qq = Object.assign({}, q, { q: '' });
+    box.innerHTML = qHead(Object.assign(qq, { say: q.q }), EN ? '✏️ Fill in the blank' : '✏️ أكمل الفراغ');
+    const s = el('div', 'sentence' + (latin(q.q) ? ' en' : ''), T(parts[0]) + '<span class="blank">؟</span>' + T(parts.slice(1).join(' ')));
+    const pool = el('div', 'pool');
+    const order = shuffle(q.o.map((o, i) => i));
+    order.forEach((oi) => {
+      const b = el('button', 'opt' + (latin(q.o[oi]) ? ' en' : ''), T(q.o[oi]));
+      b.onclick = () => {
+        if (ctx.over) return;
+        if (oi === q.a) { ctx.over = true; const bl = s.querySelector('.blank'); bl.innerHTML = T(q.o[oi]); bl.classList.add('ok'); b.classList.add('ok'); ctx.done(ctx.tries === 0); }
+        else { b.classList.add('no'); b.disabled = true; wrongFx(b, ctx); if (ctx.tries >= 2) [...pool.children][order.indexOf(q.a)].classList.add('hint'); }
+      };
+      pool.appendChild(b);
+    });
+    box.append(s, pool);
+  },
+  sort(q, box, ctx) {
+    box.innerHTML = qHead(q, EN ? '🧺 Sort into baskets' : '🧺 ضع كل بطاقة في سلّتها');
+    const items = shuffle(q.items.map((x, i) => i));
+    const cur = el('div', 'sortq'), bins = el('div', 'bins');
+    let k = 0, miss = 0, wrongHere = 0;
+    const show = () => {
+      if (k >= items.length) { ctx.done(miss === 0); return; }
+      const it = q.items[items[k]]; wrongHere = 0;
+      cur.innerHTML = `<span class="opt${latin(it[0]) ? ' en' : ''}">${T(it[0])}</span>`;
+      if (sets.voice) Voice.auto(it[0]);
+    };
+    q.bins.forEach((bn, bi) => {
+      const b = el('button', 'bin', `${T(bn)}<span class="got"></span>`);
+      b.onclick = () => {
+        if (k >= items.length) return;
+        const it = q.items[items[k]];
+        if (it[1] === bi) { SFX.coin(); b.querySelector('.got').insertAdjacentHTML('beforeend', `<span>${T(it[0])}</span>`); bins.querySelectorAll('.bin').forEach((x) => x.classList.remove('hint')); k++; show(); }
+        else { wrongHere++; if (wrongHere === 1) miss++; ctx.tries++; SFX.no(); b.classList.add('shake'); setTimeout(() => b.classList.remove('shake'), 460); if (wrongHere >= 2) bins.children[it[1]].classList.add('hint'); }
+      };
+      bins.appendChild(b);
+    });
+    box.append(cur, bins); show();
+  },
+  num(q, box, ctx) {
+    box.innerHTML = qHead(q, EN ? '🔢 Type the answer' : '🔢 اكتب الجواب');
+    const ans = String(q.a).replace(/[٠-٩]/g, (d) => '٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/\s/g, '');
+    const disp = el('div', 'numdisp', '&nbsp;'); let v = '';
+    const extra = [...new Set(ans.replace(/[0-9]/g, '').split(''))];
+    const keys = ['7', '8', '9', 'del', '4', '5', '6', ...extra.slice(0, 1), '1', '2', '3', 'ok', '0', ...extra.slice(1, 3)];
+    if (!extra.length) keys.splice(7, 0, '');
+    const pad = el('div', 'pad');
+    const paint = () => { disp.textContent = v ? dg(v) : ' '; };
+    keys.forEach((k) => {
+      if (k === '') { pad.appendChild(el('span')); return; }
+      const b = el('button', k === 'ok' ? 'k-ok' : k === 'del' ? 'k-del' : '', k === 'ok' ? '✔' : k === 'del' ? '⌫' : dg(k));
+      if (k === 'ok') b.style.gridRow = 'span 2';
+      b.onclick = () => {
+        if (ctx.over) return; SFX.tap();
+        if (k === 'del') v = v.slice(0, -1);
+        else if (k === 'ok') {
+          if (!v) return;
+          if (v === ans || (+v === +ans && !isNaN(+ans))) { ctx.over = true; disp.classList.add('ok'); ctx.done(ctx.tries === 0); }
+          else { disp.classList.add('no'); wrongFx(disp, ctx); setTimeout(() => disp.classList.remove('no'), 500); v = ''; if (ctx.tries >= 2) { ctx.over = true; v = ans; paint(); disp.classList.add('ok'); ctx.done(false); return; } }
+        } else if (v.length < 14) v += k;
+        paint();
+      };
+      pad.appendChild(b);
+    });
+    paint(); box.append(disp, pad);
+  },
+  spell(q, box, ctx) {
+    box.innerHTML = qHead(q, EN ? '🔤 Spell the word' : '🔤 رتّب الحروف');
+    const word = String(q.a), letters = [...word.replace(/\s/g, '')];
+    const slots = el('div', 'slots' + (latin(word) ? ' en' : '')), pool = el('div', 'pool');
+    if (latin(word)) { slots.style.direction = 'ltr'; pool.style.direction = 'ltr'; }
+    const picked = [];
+    shuffle(letters.map((c, i) => i)).forEach((i) => {
+      const b = el('button', 'opt' + (latin(word) ? ' en' : ''), esc(letters[i]));
+      b.onclick = () => {
+        if (ctx.over || b.classList.contains('used')) return;
+        SFX.tap(); b.classList.add('used'); picked.push(i);
+        const c = el('span', 'opt', esc(letters[i])); slots.appendChild(c);
+        if (picked.length === letters.length) {
+          const got = picked.map((j) => letters[j]).join('');
+          if (got === letters.join('')) { ctx.over = true; slots.querySelectorAll('.opt').forEach((x) => x.classList.add('ok')); Voice.auto(word); ctx.done(ctx.tries === 0); }
+          else {
+            wrongFx(slots, ctx);
+            if (ctx.tries >= 2) { ctx.over = true; slots.innerHTML = letters.map((x) => `<span class="opt ok">${esc(x)}</span>`).join(''); ctx.done(false); }
+            else setTimeout(() => { picked.length = 0; slots.innerHTML = ''; pool.querySelectorAll('.opt').forEach((x) => x.classList.remove('used')); }, 600);
+          }
+        }
+      };
+      pool.appendChild(b);
+    });
+    box.append(slots, pool);
+  },
+};
+
+/* ---------- ملف الطالب والإعدادات ---------- */
+function openProfile() {
+  const d = el('dialog'); let pick = profile ? profile.av : 0;
+  d.innerHTML = `<h2 style="margin:0">اختر اسمك وصورتك</h2><input id="pn" maxlength="20" placeholder="اسمك" value="${esc(profile ? profile.name : '')}">
+    <div class="avs">${AVATARS.map((a, i) => `<button type="button" style="--bg:${a[1]}" data-i="${i}" aria-pressed="${i === pick}">${a[0]}</button>`).join('')}</div>
+    <div class="row"><button class="btn go" id="pok">حفظ</button><button class="btn alt" id="pno">إلغاء</button></div>`;
+  document.body.appendChild(d); d.showModal();
+  d.querySelector('.avs').onclick = (e) => { const b = e.target.closest('button'); if (!b) return; pick = +b.dataset.i; d.querySelectorAll('.avs button').forEach((x) => x.setAttribute('aria-pressed', x === b)); };
+  d.querySelector('#pok').onclick = () => { const n = d.querySelector('#pn').value.trim(); if (!n) return; profile = { name: n, av: pick, since: (profile && profile.since) || Date.now() }; store.set('allawh-profile', profile); d.close(); d.remove(); route(); };
+  d.querySelector('#pno').onclick = () => { d.close(); d.remove(); };
+}
+function openSettings() {
+  const d = el('dialog');
+  const row = (k, lab) => `<label style="display:flex;align-items:center;gap:10px;margin:10px 0;font-size:19px"><input type="checkbox" data-k="${k}" ${sets[k] ? 'checked' : ''} style="width:26px;height:26px;margin:0">${lab}</label>`;
+  d.innerHTML = `<h2 style="margin:0 0 6px">الإعدادات</h2>${row('voice', 'قراءة الأسئلة بصوت مسموع')}${row('sound', 'المؤثرات الصوتية')}${row('calm', 'هدوء: بلا قصاصات ولا زينة متحركة')}${row('big', 'تكبير الخط')}
+    <div class="row"><button class="btn alt" id="prof">✏️ اسمي وصورتي</button><button class="btn go" id="sok">تم</button></div>`;
+  document.body.appendChild(d); d.showModal();
+  d.querySelectorAll('[data-k]').forEach((c) => (c.onchange = () => { sets[c.dataset.k] = c.checked; saveSets(); }));
+  d.querySelector('#sok').onclick = () => { d.close(); d.remove(); route(); };
+  d.querySelector('#prof').onclick = () => { d.close(); d.remove(); openProfile(); };
+}
+
+/* ---------- التوجيه ---------- */
+function route() {
+  profile = store.get('allawh-profile', null); prog = store.get(PK, {});
+  const h = location.hash.replace(/^#\/?/, '').split('/');
+  if (h[0] === 's' && h[1]) return viewStage(decodeURIComponent(h[1]));
+  if (h[0] === 'b' && h[1] != null) return viewBoss(+h[1]);
+  if (h[0] === 'p') return viewPlay();
+  if (h[0] === 'r') return;
+  if (h[0] === 'bag') return viewBag();
+  Voice.stop(); viewMap();
+}
+document.documentElement.style.setProperty('--a', B.color || '#e5484d');
+document.documentElement.style.setProperty('--b', B.color2 || '#3aa0e0');
+document.documentElement.style.setProperty('--soft', B.soft || '#fff5f5');
+saveSets();
+window.addEventListener('hashchange', route);
+route();
+// للاختبار الآلي: يحلّ السؤال الحالي
+window.__pg = { B, TPL, get run() { return run; }, lessons };
+})();
+</script>
+</body></html>
